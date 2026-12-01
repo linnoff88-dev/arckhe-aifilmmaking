@@ -9,7 +9,7 @@
 ## Identidade
 - **Curso:** AI FILMMAKING ê¢â¬â Do Conceito ao Filme Final
 - **Emoji:** ê°Å¸Å½Â¬
-- **Repo / Pages:** `https://linnoff88-dev.github.io/
+- **Repo / Pages:** `https://linnoff88-dev.github.io/arckhe-aifilmmaking/
 - **Estrutura:** 7 trilhas (= blocos), 31 mêÂ³dulos no roadmap (= liêÂ§êÂµes). ConteêÂºdo real escrito p/ ~22; restantes entram como cards "EM CONSTRUêâ¡êÆO".
 
 ## Mapa de cores das 7 trilhas
@@ -24,7 +24,7 @@
 | 6 | Som, EdiêÂ§êÂ£o e PêÂ³s-ProduêÂ§êÂ£o | emerald | `text-emerald-400` `bg-emerald-500/20` `border-emerald-500/30` `from-emerald-900/30` | `#059669` rgb `5,150,105` | `#34d399` / `#10b981` / `#0e2018` |
 | 7 | ProduêÂ§êÂ£o e Carreira | purple | `text-purple-400` `bg-purple-500/20` `border-purple-500/30` `from-purple-900/30` | `#7c3aed` rgb `124,58,237` | `#c084fc` / `#a855f7` / `#1a1230` |
 
-Cor secundêÂ¡ria dos SVGs = ciano `#38bdf8` (sempre). BotêÂµes "Ver Completo"/CTA usam `bg-<cor>-600 hover:bg-<cor>-500`.
+Cor secundêÂ¡ria dos SVGs = ciano `#697B93` (sempre). BotêÂµes "Ver Completo"/CTA usam `bg-<cor>-600 hover:bg-<cor>-500`.
 
 ## NAV global (IDêÅ NTICO em todas as pêÂ¡ginas, sêÂ³ muda o caminho e a trilha ativa)
 

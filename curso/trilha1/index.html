@@ -2,13 +2,14 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Trilha 1 ê¢â¬â Fundamentos do CARCKHê | AI FILMMAKING</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -30,7 +31,7 @@
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
 
     /* acento das 7 trilhas (nav) + principal (amber) */
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .text-orange-400 { color: #c2410c; }
     html:not(.dark) .text-rose-400 { color: #9f1239; }
     html:not(.dark) .text-blue-400 { color: #2563eb; }
@@ -47,23 +48,52 @@
     html:not(.dark) .hover\:bg-teal-500\/10:hover { background-color: rgba(13,148,136,.08); }
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,.08); }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,.08); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
     html:not(.dark) svg[role="img"] { filter: saturate(.82) brightness(.96); }
 
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
-  </style>
-<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
+<link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha1/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <!-- NAV -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -101,33 +131,33 @@
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden max-w-3xl">
 <svg aria-label="IntenêÂ§êÂ£o do diretor êÂ© traduzida em decisêÂµes de cêÂ¢mera que a IA executa" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
-<lineargradient id="t1h-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop></lineargradient>
+<lineargradient id="t1h-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#AA85B1"></stop><stop offset="1" stop-color="#6C67BD"></stop></lineargradient>
 <filter height="180%" id="t1h-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
-<pattern height="32" id="t1h-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.12" r="1.3"></circle></pattern>
-<marker id="t1h-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path></marker>
-<marker id="t1h-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<pattern height="32" id="t1h-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.12" r="1.3"></circle></pattern>
+<marker id="t1h-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path></marker>
+<marker id="t1h-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#t1h-grid)" height="200" width="1000" x="0" y="0"></rect>
-<g fill="none" opacity="0.6" stroke="#fbbf24" stroke-width="2">
+<g fill="none" opacity="0.6" stroke="#AA85B1" stroke-width="2">
 <path d="M214,100 C320,100 340,50 452,50" marker-end="url(#t1h-ah)"></path>
 <path d="M214,100 L452,100" marker-end="url(#t1h-ah)"></path>
 <path d="M214,100 C320,100 340,150 452,150" marker-end="url(#t1h-ah)"></path>
 </g>
-<g fill="none" opacity="0.5" stroke="#38bdf8" stroke-width="1.8">
+<g fill="none" opacity="0.5" stroke="#697B93" stroke-width="1.8">
 <path d="M604,50 C710,50 730,100 800,100" marker-end="url(#t1h-ahc)"></path>
 <path d="M604,100 L800,100" marker-end="url(#t1h-ahc)"></path>
 <path d="M604,150 C710,150 730,100 800,100" marker-end="url(#t1h-ahc)"></path>
 </g>
 <g filter="url(#t1h-glow)"><rect fill="#1f1604" height="64" rx="14" stroke="url(#t1h-grad)" stroke-width="2" width="170" x="44" y="68"></rect></g>
-<text fill="#fbbf24" font-family="Inter,sans-serif" font-size="18" font-weight="600" text-anchor="middle" x="129" y="95">IntenêÂ§êÂ£o</text>
+<text fill="#AA85B1" font-family="Inter,sans-serif" font-size="18" font-weight="600" text-anchor="middle" x="129" y="95">IntenêÂ§êÂ£o</text>
 <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="129" y="116">o que sentir</text>
 <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-<g><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="152" x="452" y="34"></rect><text fill="#bfe6ff" text-anchor="middle" x="528" y="55">êÂ¢ngulo</text></g>
-<g><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="152" x="452" y="84"></rect><text fill="#bfe6ff" text-anchor="middle" x="528" y="105">movimento</text></g>
-<g><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="152" x="452" y="134"></rect><text fill="#bfe6ff" text-anchor="middle" x="528" y="155">luz êÂ· duraêÂ§êÂ£o</text></g>
+<g><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="152" x="452" y="34"></rect><text fill="#bfe6ff" text-anchor="middle" x="528" y="55">êÂ¢ngulo</text></g>
+<g><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="152" x="452" y="84"></rect><text fill="#bfe6ff" text-anchor="middle" x="528" y="105">movimento</text></g>
+<g><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="152" x="452" y="134"></rect><text fill="#bfe6ff" text-anchor="middle" x="528" y="155">luz êÂ· duraêÂ§êÂ£o</text></g>
 </g>
 <g filter="url(#t1h-glow)"><rect fill="#1f1604" height="64" rx="14" stroke="url(#t1h-grad)" stroke-width="2" width="160" x="800" y="68"></rect></g>
-<text fill="#fbbf24" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="880" y="95">IA executa</text>
+<text fill="#AA85B1" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="middle" x="880" y="95">IA executa</text>
 <text fill="#fcd9a0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="880" y="116">a cena</text>
 </svg>
 </div>
