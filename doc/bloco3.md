@@ -6,7 +6,7 @@
 
 **12:23**
 
-A qualidade cARCKHêtogrêÂ¡fica nêÂ£o vem da IA em si.  
+A qualidade cARCKHÉtogrêÂ¡fica nêÂ£o vem da IA em si.  
 Ela depende de como vocêÂª constrêÂ³i e controla a linguagem visual.
 
 ## Fatores Centrais
@@ -71,9 +71,9 @@ Cria tensêÂ£o.
 
 Deve ser usado de forma intencional e com moderaêÂ§êÂ£o.
 
-## 4. O Que Torna um Quadro CARCKHêtogrêÂ¡fico
+## 4. O Que Torna um Quadro CARCKHÉtogrêÂ¡fico
 
-Visuais cARCKHêtogrêÂ¡ficos vêÂªm da estrutura, nêÂ£o de efeitos aleatêÂ³rios.
+Visuais cARCKHÉtogrêÂ¡ficos vêÂªm da estrutura, nêÂ£o de efeitos aleatêÂ³rios.
 
 ### Elementos-chave
 
@@ -89,7 +89,7 @@ LêÂ³gica visual estêÂ¡vel
 
 ### Ideia-chave
 
-Estilo cARCKHêtogrêÂ¡fico = clareza + controle
+Estilo cARCKHÉtogrêÂ¡fico = clareza + controle
 
 ## 5. Ferramentas de IA no Pipeline
 
@@ -121,7 +121,7 @@ SincronizaêÂ§êÂ£o de êÂ¡udio e vêÂ­deo
 
 Movimento realista
 
-Comportamento cARCKHêtogrêÂ¡fico de cêÂ¢mera
+Comportamento cARCKHÉtogrêÂ¡fico de cêÂ¢mera
 
 Forte renderizaêÂ§êÂ£o atmosfêÂ©rica
 
@@ -153,7 +153,7 @@ A ferramenta certa foi usada para cada tarefa?
 
 ## Insight Final
 
-Qualidade cARCKHêtogrêÂ¡fica êÂ© um sistema:
+Qualidade cARCKHÉtogrêÂ¡fica êÂ© um sistema:
 
 Frame ê¢â â direciona a atenêÂ§êÂ£o
 
@@ -163,12 +163,12 @@ EdiêÂ§êÂ£o ê¢â â constrêÂ³i fluidez
 
 IA ê¢â â apoia o processo
 
-A IA nêÂ£o torna seu vêÂ­deo cARCKHêtogrêÂ¡fico.  
+A IA nêÂ£o torna seu vêÂ­deo cARCKHÉtogrêÂ¡fico.  
 VocêÂª torna.
 
 ## Tarefa
 
-Crie um vêÂ­deo cARCKHêtogrêÂ¡fico curto com IA usando uma ferramenta de sua escolha:
+Crie um vêÂ­deo cARCKHÉtogrêÂ¡fico curto com IA usando uma ferramenta de sua escolha:
 
 Freepik, Seedance, Kling, Luma ou Runway.
 
@@ -180,7 +180,7 @@ Como vocêÂª controlou a composiêÂ§êÂ£o?
 
 Como vocêÂª gerenciou movimento, cor e atenêÂ§êÂ£o?
 
-O que ajudou vocêÂª a alcanêÂ§ar um resultado cARCKHêtogrêÂ¡fico?
+O que ajudou vocêÂª a alcanêÂ§ar um resultado cARCKHÉtogrêÂ¡fico?
 
 ---
 
@@ -192,7 +192,7 @@ O que ajudou vocêÂª a alcanêÂ§ar um resultado cARCKHêtogrêÂ¡fi
 
 https://www.freepik.com/pikaso/spaces/a1969068-bec9-4506-a4d7-ea1daa300519/invite?payload=eyJpdiI6IkplUEU1bmgvRlBCNXdsUXl0S0h4M3c9PSIsInZhbHVlIjoiU2F3Si84S01NM1EzWU10dW0yNDF5bjRnRDFWdmplYXBHbTNtWFlpL3p1YmdTRkx0QW1wZEpiQlo3YU0wc1pRUTE2WEsyTlJSUkQzUmh5QzcycFNFTzhTTlV5dThWbjVtMTZ2VEgrazYrQmpYTzR1K0liN0ZwWDlwQ3NkK21CblgiLCJtYWMiOiI1NjZlYTQ4MzlkZTc1ZmMzNjE0OWExNjk4YzA1MzY3MmIxOTQ0YzcwMGM2M2IxZDY5ZWM2YzY2OTNlNGVmZDkwIiwidGFnIjoiIn0%3D
 
-Abra para explorar o fluxo de trabalho completo baseado em nêÂ³s usado para construir um storyboard cARCKHêtogrêÂ¡fico estruturado no Freepik.
+Abra para explorar o fluxo de trabalho completo baseado em nêÂ³s usado para construir um storyboard cARCKHÉtogrêÂ¡fico estruturado no Freepik.
 
 ## ê°Å¸Å½Â¯ Sobre o Que êâ° Esta Etapa
 
@@ -218,7 +218,7 @@ Crie uma identidade visual para seu protagonista usando o Gerador de Imagens.
 
 Gere esboêÂ§os brutos de composiêÂ§êÂ£o ê¢â¬â foque em enquadramento, bloqueio de cena e ritmo, nêÂ£o em detalhes.
 
-### ETAPA 4 ê¢â¬â Render CARCKHêtogrêÂ¡fico ê¢â¬â Segundo Assistente
+### ETAPA 4 ê¢â¬â Render CARCKHÉtogrêÂ¡fico ê¢â¬â Segundo Assistente
 
 Traduza os esboêÂ§os em frames realistas, coloridos e renderizados ê¢â¬â como uma etapa de prêÂ©-visualizaêÂ§êÂ£o.
 
@@ -264,7 +264,7 @@ A sequêÂªncia expressa solidêÂ£o, determinaêÂ§êÂ£o e avanê�
 
 Crie seu prêÂ³prio storyboard seguindo o mesmo pipeline:
 
-**HistêÂ³ria ê¢â â Personagem ê¢â â Storyboard em EsboêÂ§o ê¢â â Render CARCKHêtogrêÂ¡fico**
+**HistêÂ³ria ê¢â â Personagem ê¢â â Storyboard em EsboêÂ§o ê¢â â Render CARCKHÉtogrêÂ¡fico**
 
 Use o link do projeto anexado para todos os prompts ê¢â¬â sinta-se livre para reutilizar e adaptar.
 
@@ -276,7 +276,7 @@ Nos vemos na prêÂ³xima aula.
 
 ## Roteiro
 
-SequêÂªncia de storyboard cARCKHêtogrêÂ¡fico, exatamente 6 imagens separadas, nem mais, nem menos. Cada imagem deve ser gerada individualmente. Todos os planos em proporêÂ§êÂ£o 16:9. Color grading frio e dessaturado em tons azul-acinzentados, granulaêÂ§êÂ£o sutil de filme, iluminaêÂ§êÂ£o de alto contraste, realismo cARCKHêtogrêÂ¡fico. O personagem deve ser fictêÂ­cio, genêÂ©rico, sem se parecer com qualquer pessoa real identificêÂ¡vel.
+SequêÂªncia de storyboard cARCKHÉtogrêÂ¡fico, exatamente 6 imagens separadas, nem mais, nem menos. Cada imagem deve ser gerada individualmente. Todos os planos em proporêÂ§êÂ£o 16:9. Color grading frio e dessaturado em tons azul-acinzentados, granulaêÂ§êÂ£o sutil de filme, iluminaêÂ§êÂ£o de alto contraste, realismo cARCKHÉtogrêÂ¡fico. O personagem deve ser fictêÂ­cio, genêÂ©rico, sem se parecer com qualquer pessoa real identificêÂ¡vel.
 
 ## PLANO 1
 
@@ -304,13 +304,13 @@ Plano aêÂ©reo aberto em êÂ¢ngulo alto. O carro avanêÂ§a em alta v
 
 ## Regras de Estilo
 
-CARCKHêtogrêÂ¡fico, iluminaêÂ§êÂ£o realista, still de filme, sem texto, sem logos, sem marca dê¢â¬â¢êÂ¡gua, sem frames extras, sem layout em grade, sem colagem, sem painêÂ©is de quadrinhos, sem mêÂºltiplas cenas em uma êÂºnica imagem.
+CARCKHÉtogrêÂ¡fico, iluminaêÂ§êÂ£o realista, still de filme, sem texto, sem logos, sem marca dê¢â¬â¢êÂ¡gua, sem frames extras, sem layout em grade, sem colagem, sem painêÂ©is de quadrinhos, sem mêÂºltiplas cenas em uma êÂºnica imagem.
 
 ---
 
 # Personagem
 
-Plano cARCKHêtogrêÂ¡fico de corpo inteiro de um homem robusto de 40 anos em pêÂ©, olhando diretamente para a cêÂ¢mera, em uma postura forte e firme, com os pêÂ©s afastados na largura dos ombros, postura relaxada, mas sêÂ³lida. Sua linguagem corporal transmite dureza, resiliêÂªncia e intensidade silenciosa.
+Plano cARCKHÉtogrêÂ¡fico de corpo inteiro de um homem robusto de 40 anos em pêÂ©, olhando diretamente para a cêÂ¢mera, em uma postura forte e firme, com os pêÂ©s afastados na largura dos ombros, postura relaxada, mas sêÂ³lida. Sua linguagem corporal transmite dureza, resiliêÂªncia e intensidade silenciosa.
 
 Seu rosto estêÂ¡ parcialmente coberto por uma mêÂ¡scara respiradora pesada de metal desgastado, usada completamente sobre o nariz e a boca, nêÂ£o pendurada. A mêÂ¡scara êÂ© arranhada, envelhecida e levemente enferrujada pelo longo uso. As êÂ¡reas visêÂ­veis do rosto, como olhos e testa, mostram sujeira, pequenos hematomas e danos causados pelo sol.
 
@@ -328,15 +328,15 @@ Um vasto deserto pêÂ³s-apocalêÂ­ptico com uma estrada empoeirada e rac
 
 ## CêÂ¢mera e ComposiêÂ§êÂ£o
 
-Plano cARCKHêtogrêÂ¡fico em êÂ¢ngulo baixo, ligeiramente abaixo do nêÂ­vel do peito, enquadramento de corpo inteiro com os pêÂ©s claramente visêÂ­veis. ComposiêÂ§êÂ£o centralizada, forte presenêÂ§a vertical, separaêÂ§êÂ£o limpa da silhueta em relaêÂ§êÂ£o ao fundo.
+Plano cARCKHÉtogrêÂ¡fico em êÂ¢ngulo baixo, ligeiramente abaixo do nêÂ­vel do peito, enquadramento de corpo inteiro com os pêÂ©s claramente visêÂ­veis. ComposiêÂ§êÂ£o centralizada, forte presenêÂ§a vertical, separaêÂ§êÂ£o limpa da silhueta em relaêÂ§êÂ£o ao fundo.
 
 ## Lente e Realismo
 
-Lente cARCKHêtogrêÂ¡fica de 35mm, perspectiva natural, sem distorêÂ§êÂ£o. Profundidade de campo realista ê¢â¬â sujeito nêÂ­tido, fundo suavemente desfocado com nêÂ©voa atmosfêÂ©rica. GranulaêÂ§êÂ£o sutil de filme, sem excesso de processamento.
+Lente cARCKHÉtogrêÂ¡fica de 35mm, perspectiva natural, sem distorêÂ§êÂ£o. Profundidade de campo realista ê¢â¬â sujeito nêÂ­tido, fundo suavemente desfocado com nêÂ©voa atmosfêÂ©rica. GranulaêÂ§êÂ£o sutil de filme, sem excesso de processamento.
 
 ## IluminaêÂ§êÂ£o
 
-IluminaêÂ§êÂ£o cARCKHêtogrêÂ¡fica fisicamente precisa. Luz principal direcional criando destaques definidos e sombras profundas e controladas. Luz de recorte sutil separando a figura do fundo empoeirado.
+IluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica fisicamente precisa. Luz principal direcional criando destaques definidos e sombras profundas e controladas. Luz de recorte sutil separando a figura do fundo empoeirado.
 
 ## Cor e Tom
 
@@ -358,7 +358,7 @@ VocêÂª êÂ© um artista profissional de storyboard.
 
 ## Tarefa
 
-Crie uma êÂºnica imagem de storyboard cARCKHêtogrêÂ¡fico contendo exatamente 6 frames organizados em um layout rêÂ­gido de grade 2x3.
+Crie uma êÂºnica imagem de storyboard cARCKHÉtogrêÂ¡fico contendo exatamente 6 frames organizados em um layout rêÂ­gido de grade 2x3.
 
 ## Layout
 
@@ -370,13 +370,13 @@ Crie uma êÂºnica imagem de storyboard cARCKHêtogrêÂ¡fico contendo e
 
 ## REGRA CRêÂTICA DE LAYOUT ê¢â¬â Prioridade MêÂ¡xima
 
-Cada painel deve conter um verdadeiro frame cARCKHêtogrêÂ¡fico widescreen 16:9 dentro dele, em estilo letterbox.
+Cada painel deve conter um verdadeiro frame cARCKHÉtogrêÂ¡fico widescreen 16:9 dentro dele, em estilo letterbox.
 
 ê¢âÂ A imagem visêÂ­vel dentro de cada painel deve ser horizontal, ampla, nêÂ£o quadrada
 
 ê¢âÂ Os painêÂ©is podem incluir margens vazias acima e abaixo, como letterbox
 
-ê¢âÂ O conteêÂºdo cARCKHêtogrêÂ¡fico nêÂ£o deve preencher o painel como um quadrado
+ê¢âÂ O conteêÂºdo cARCKHÉtogrêÂ¡fico nêÂ£o deve preencher o painel como um quadrado
 
 ê¢âÂ Cada frame deve parecer um still de filme widescreen colocado dentro de um painel de storyboard
 
@@ -410,7 +410,7 @@ Cada frame deve:
 
 ê¢âÂ preservar composiêÂ§êÂ£o, aêÂ§êÂ£o e clima
 
-ê¢âÂ ser composto como um still cARCKHêtogrêÂ¡fico, com sensaêÂ§êÂ£o anamêÂ³rfica e enquadramento horizontal
+ê¢âÂ ser composto como um still cARCKHÉtogrêÂ¡fico, com sensaêÂ§êÂ£o anamêÂ³rfica e enquadramento horizontal
 
 ## Estilo
 
@@ -420,7 +420,7 @@ Cada frame deve:
 
 ê¢âÂ alto contraste, linhas expressivas
 
-ê¢âÂ composiêÂ§êÂ£o cARCKHêtogrêÂ¡fica
+ê¢âÂ composiêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
 
 ê¢âÂ sem cor
 
@@ -456,23 +456,23 @@ Cada frame deve:
 
 ## Objetivo
 
-Criar uma folha limpa de storyboard cARCKHêtogrêÂ¡fico com 6 painêÂ©is, 3 em cima e 3 embaixo, onde cada painel contêÂ©m um verdadeiro plano cARCKHêtogrêÂ¡fico widescreen 16:9, seguindo rigorosamente o roteiro.
+Criar uma folha limpa de storyboard cARCKHÉtogrêÂ¡fico com 6 painêÂ©is, 3 em cima e 3 embaixo, onde cada painel contêÂ©m um verdadeiro plano cARCKHÉtogrêÂ¡fico widescreen 16:9, seguindo rigorosamente o roteiro.
 
 ## ReforêÂ§o Adicional
 
-Widescreen anamêÂ³rfico, frames de filme em letterbox dentro dos painêÂ©is, composiêÂ§êÂ£o cARCKHêtogrêÂ¡fica horizontal, sem imagens quadradas, sem enquadramento 1:1.
+Widescreen anamêÂ³rfico, frames de filme em letterbox dentro dos painêÂ©is, composiêÂ§êÂ£o cARCKHÉtogrêÂ¡fica horizontal, sem imagens quadradas, sem enquadramento 1:1.
 
 ---
 
 # Storyboard Renderizado
 
-Crie uma sequêÂªncia de storyboard cARCKHêtogrêÂ¡fico fotorrealista usando **@sketch** como referêÂªncia de composiêÂ§êÂ£o e **@character** como referêÂªncia de personagem.
+Crie uma sequêÂªncia de storyboard cARCKHÉtogrêÂ¡fico fotorrealista usando **@sketch** como referêÂªncia de composiêÂ§êÂ£o e **@character** como referêÂªncia de personagem.
 
 O resultado deve parecer stills reais de filme live-action ê¢â¬â nêÂ£o ilustraêÂ§êÂ£o, nêÂ£o concept art, nêÂ£o renderizaêÂ§êÂ£o estilizada.
 
 ## OBJETIVO CRêÂTICO
 
-Recriar o storyboard de **@sketch** com a maior precisêÂ£o possêÂ­vel, preservando composiêÂ§êÂ£o, êÂ¢ngulos de cêÂ¢mera e relaêÂ§êÂµes espaciais, enquanto renderiza tudo com qualidade cARCKHêtogrêÂ¡fica realista.
+Recriar o storyboard de **@sketch** com a maior precisêÂ£o possêÂ­vel, preservando composiêÂ§êÂ£o, êÂ¢ngulos de cêÂ¢mera e relaêÂ§êÂµes espaciais, enquanto renderiza tudo com qualidade cARCKHÉtogrêÂ¡fica realista.
 
 ## ESTRUTURA
 
@@ -492,7 +492,7 @@ NêÂ£o:
 
 ## FORMATO ê¢â¬â RêÂGIDO
 
-Todas as imagens devem ser frames cARCKHêtogrêÂ¡ficos widescreen:
+Todas as imagens devem ser frames cARCKHÉtogrêÂ¡ficos widescreen:
 
 ê¢âÂ composiêÂ§êÂ£o horizontal
 
@@ -690,7 +690,7 @@ Apenas aumente o realismo, nêÂ£o redesenhe o layout.
 
 ê¢âÂ fotorrealista
 
-ê¢âÂ iluminaêÂ§êÂ£o cARCKHêtogrêÂ¡fica
+ê¢âÂ iluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
 
 ê¢âÂ materiais realistas ê¢â¬â ferrugem, poeira, couro, metal, pele
 
@@ -708,7 +708,7 @@ Evite estilizaêÂ§êÂ£o.
 
 ê¢âÂ um plano por imagem
 
-ê¢âÂ enquadramento cARCKHêtogrêÂ¡fico widescreen
+ê¢âÂ enquadramento cARCKHÉtogrêÂ¡fico widescreen
 
 ê¢âÂ sem texto
 
@@ -716,7 +716,7 @@ Evite estilizaêÂ§êÂ£o.
 
 ## REGRA FINAL
 
-O resultado deve parecer que o storyboard original de **@sketch** foi traduzido diretamente para imagens cARCKHêtogrêÂ¡ficas reais, sem alterar composiêÂ§êÂ£o, enquadramento ou direêÂ§êÂ£o.
+O resultado deve parecer que o storyboard original de **@sketch** foi traduzido diretamente para imagens cARCKHÉtogrêÂ¡ficas reais, sem alterar composiêÂ§êÂ£o, enquadramento ou direêÂ§êÂ£o.
 
 ---
 
@@ -724,7 +724,7 @@ O resultado deve parecer que o storyboard original de **@sketch** foi traduzido 
 
 **13:51**
 
-Esta aula explica como controlar o movimento na geraêÂ§êÂ£o de vêÂ­deo usando a mentalidade de um diretor de cARCKHê.
+Esta aula explica como controlar o movimento na geraêÂ§êÂ£o de vêÂ­deo usando a mentalidade de um diretor de cARCKHÉ.
 
 Um diretor nêÂ£o adivinha ê¢â¬â ele observa, mede, sequencia e testa.
 
@@ -930,13 +930,13 @@ Mostre tudo atravêÂ©s do movimento e do timing.
 
 **13:42**
 
-## ê¢Å¡Â¡ê¯Â¸Â Movimento de CêÂ¢mera CARCKHêtogrêÂ¡fico ê¢â¬â AnêÂ¡lise Profissional
+## ê¢Å¡Â¡ê¯Â¸Â Movimento de CêÂ¢mera CARCKHÉtogrêÂ¡fico ê¢â¬â AnêÂ¡lise Profissional
 
-OlêÂ¡, pessoal. Hoje vamos analisar de forma estruturada e profissional o movimento de cêÂ¢mera cARCKHêtogrêÂ¡fico e como aplicêÂ¡-lo com intenêÂ§êÂ£o.
+OlêÂ¡, pessoal. Hoje vamos analisar de forma estruturada e profissional o movimento de cêÂ¢mera cARCKHÉtogrêÂ¡fico e como aplicêÂ¡-lo com intenêÂ§êÂ£o.
 
 Nesta aula, vocêÂª vai entender nêÂ£o apenas a diferenêÂ§a têÂ©cnica entre **dolly**, **zoom** e **dolly zoom**, mas ê¢â¬â mais importante ainda ê¢â¬â o propêÂ³sito narrativo de cada um.
 
-O objetivo nêÂ£o êÂ© apenas saber o que usar, mas quando e por que usar, para alcanêÂ§ar resultados verdadeiramente cARCKHêtogrêÂ¡ficos.
+O objetivo nêÂ£o êÂ© apenas saber o que usar, mas quando e por que usar, para alcanêÂ§ar resultados verdadeiramente cARCKHÉtogrêÂ¡ficos.
 
 ## ê°Å¸Å½Â¬ PrincêÂ­pio Central
 
@@ -951,7 +951,7 @@ Isso cria distorêÂ§êÂ£o espacial, frequentemente usada para provocar t
 
 ## ê°Å¸ââ° Regra de Ouro
 
-Use **dolly** para criar imersêÂ£o e profundidade cARCKHêtogrêÂ¡fica.
+Use **dolly** para criar imersêÂ£o e profundidade cARCKHÉtogrêÂ¡fica.
 
 Use **zoom** para enquadramento observacional ou com estilo documental.
 
@@ -961,7 +961,7 @@ Use **dolly zoom** para introduzir desorientaêÂ§êÂ£o e tensêÂ£o e
 
 Uma anêÂ¡lise completa de mais de 25 movimentos de cêÂ¢mera, como dolly, truck, pan, tilt, crane, orbit e outros.
 
-A intenêÂ§êÂ£o cARCKHêtogrêÂ¡fica por trêÂ¡s de cada movimento e como ele êÂ© usado no cARCKHê profissional.
+A intenêÂ§êÂ£o cARCKHÉtogrêÂ¡fica por trêÂ¡s de cada movimento e como ele êÂ© usado no cARCKHÉ profissional.
 
 Como o movimento de cêÂ¢mera molda a percepêÂ§êÂ£o emocional:
 
@@ -977,7 +977,7 @@ Como a paralaxe aumenta a profundidade por meio da separaêÂ§êÂ£o entre
 
 A distinêÂ§êÂ£o crêÂ­tica entre movimento de cêÂ¢mera e movimento de lente.
 
-TêÂ©cnicas para alcanêÂ§ar uma aparêÂªncia cARCKHêtogrêÂ¡fica premium em vêÂ­deos gerados por IA.
+TêÂ©cnicas para alcanêÂ§ar uma aparêÂªncia cARCKHÉtogrêÂ¡fica premium em vêÂ­deos gerados por IA.
 
 ## ê°Å¸Å½Â¥ Sistema de DemonstraêÂ§êÂ£o
 
@@ -991,7 +991,7 @@ Movimento relativo dos objetos
 
 Comportamento do fundo
 
-PercepêÂ§êÂ£o cARCKHêtogrêÂ¡fica geral
+PercepêÂ§êÂ£o cARCKHÉtogrêÂ¡fica geral
 
 ## ê°Å¸Å½Â¬ Guia PrêÂ¡tico de ReferêÂªncia
 
@@ -1003,7 +1003,7 @@ Para revelar verticalmente, de baixo para cima ê¢â â **tilt up**
 
 Para conectar elementos visuais ê¢â â **rack focus**
 
-Para alcanêÂ§ar uma sensaêÂ§êÂ£o cARCKHêtogrêÂ¡fica premium ê¢â â **arc shot**
+Para alcanêÂ§ar uma sensaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica premium ê¢â â **arc shot**
 
 Para introduzir realismo ou energia documental ê¢â â **handheld**
 
@@ -1029,7 +1029,7 @@ Explique seu raciocêÂ­nio:
 
 Por que esse movimento?
 
-Qual propêÂ³sito emocional ou cARCKHêtogrêÂ¡fico ele serve?
+Qual propêÂ³sito emocional ou cARCKHÉtogrêÂ¡fico ele serve?
 
 ê°Å¸Å½Â¬ Foque na intencionalidade ê¢â¬â nêÂ£o apenas em como o plano parece, mas por que exatamente aquele movimento foi escolhido.
 
@@ -1071,7 +1071,7 @@ PeêÂ§a uma ficha completa de personagem para garantir consistêÂªncia:
 
 ê°Å¸âÂ¬ **Exemplo:**
 
-ê¢â¬ÅEi, vamos criar nosso personagem principal... cowboy cARCKHêtogrêÂ¡fico e fotorrealista... inêÂ­cio dos 40 anos... aparêÂªncia rêÂºstica...
+ê¢â¬ÅEi, vamos criar nosso personagem principal... cowboy cARCKHÉtogrêÂ¡fico e fotorrealista... inêÂ­cio dos 40 anos... aparêÂªncia rêÂºstica...
 
 ficha de corpo inteiro com vistas frontal, lateral e traseira... mesmo rosto, mesma roupa...ê¢â¬Â
 
@@ -1081,7 +1081,7 @@ ficha de corpo inteiro com vistas frontal, lateral e traseira... mesmo rosto, me
 
 ê¢âÂ Guie passo a passo ê¢â¬â a iteraêÂ§êÂ£o êÂ© essencial
 
-## ê°Å¸Å½Â¬ Etapa 2: Dirija um Plano CARCKHêtogrêÂ¡fico
+## ê°Å¸Å½Â¬ Etapa 2: Dirija um Plano CARCKHÉtogrêÂ¡fico
 
 Agora pense como um diretor:
 
@@ -1117,7 +1117,7 @@ Depois refine:
 
 ê¢âÂ ê¢â¬ÅDeixe o salto mais realistaê¢â¬Â
 
-ê¢âÂ ê¢â¬ÅMelhore o fluxo cARCKHêtogrêÂ¡ficoê¢â¬Â
+ê¢âÂ ê¢â¬ÅMelhore o fluxo cARCKHÉtogrêÂ¡ficoê¢â¬Â
 
 ê°Å¸âÂ¥ VocêÂª pode comparar resultados, por exemplo, **Kling vs Ray 3.14**, e escolher o que melhor se encaixa na sua visêÂ£o.
 
@@ -1141,6 +1141,6 @@ FaêÂ§a estas trêÂªs coisas com o assistente:
 
 1ê¢ÆÂ£ Crie sua ficha de personagem
 
-2ê¢ÆÂ£ Gere um plano cARCKHêtogrêÂ¡fico
+2ê¢ÆÂ£ Gere um plano cARCKHÉtogrêÂ¡fico
 
 3ê¢ÆÂ£ Anime o plano

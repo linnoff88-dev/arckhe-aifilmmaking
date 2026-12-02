@@ -6,7 +6,7 @@
 
 **7:41**
 
-OlêÂ¡, pessoal! Hoje exploramos como cenas cARCKHêtogrêÂ¡ficas de diêÂ¡logo parecem reais.
+OlêÂ¡, pessoal! Hoje exploramos como cenas cARCKHÉtogrêÂ¡ficas de diêÂ¡logo parecem reais.
 
 ## ê°Å¸âÂ¡ ObservaêÂ§êÂ£o Importante
 
@@ -29,7 +29,7 @@ Esta aula nêÂ£o êÂ© sobre escrever mais diêÂ¡logo.
 
 ## ê°Å¸Å½Â¯ Ideia Central
 
-No cARCKHê, as pessoas raramente dizem exatamente o que sentem.  
+No cARCKHÉ, as pessoas raramente dizem exatamente o que sentem.  
 Cenas de diêÂ¡logo realmente fortes sêÂ£o sempre construêÂ­das atravêÂ©s de:
 
 ê°Å¸ÅÅ  EmoêÂ§êÂ£o por baixo das palavras
@@ -73,7 +73,7 @@ Onde vocêÂª posiciona a cêÂ¢mera muda completamente o significado emoc
 
 ê¢Å¡Â ê¯Â¸Â Se os personagens explicam tudo o que sentem, a cena perde toda a tensêÂ£o.
 
-O diêÂ¡logo cARCKHêtogrêÂ¡fico forte funciona atravêÂ©s de emoêÂ§êÂ£o, subtexto, reaêÂ§êÂ£o, silêÂªncio e conflito.
+O diêÂ¡logo cARCKHÉtogrêÂ¡fico forte funciona atravêÂ©s de emoêÂ§êÂ£o, subtexto, reaêÂ§êÂ£o, silêÂªncio e conflito.
 
 ## ê°Å¸âÂ Tarefa
 
@@ -89,21 +89,21 @@ Boa sorte!
 
 ê°Å¸ââ¹ OlêÂ¡, pessoal!
 
-Hoje vamos analisar 6 mecêÂ¢nicas poderosas de performance de personagem com IA usadas no filmmaking cARCKHêtogrêÂ¡fico e na geraêÂ§êÂ£o de vêÂ­deo com IA de alto nêÂ­vel. ê°Å¸Å½Â¬ê°Å¸Â¤â
+Hoje vamos analisar 6 mecêÂ¢nicas poderosas de performance de personagem com IA usadas no filmmaking cARCKHÉtogrêÂ¡fico e na geraêÂ§êÂ£o de vêÂ­deo com IA de alto nêÂ­vel. ê°Å¸Å½Â¬ê°Å¸Â¤â
 
-Muitos criadores iniciantes acreditam que personagens de IA convincentes vêÂªm de grêÂ¡ficos realistas, animaêÂ§êÂ£o suave ou iluminaêÂ§êÂ£o cARCKHêtogrêÂ¡fica. Mas, na realidade, a maioria dos personagens de IA falha por um motivo simples: a performance parece emocionalmente vazia.
+Muitos criadores iniciantes acreditam que personagens de IA convincentes vêÂªm de grêÂ¡ficos realistas, animaêÂ§êÂ£o suave ou iluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica. Mas, na realidade, a maioria dos personagens de IA falha por um motivo simples: a performance parece emocionalmente vazia.
 
-Um personagem pode parecer realista, se mover corretamente e existir dentro de um belo enquadramento cARCKHêtogrêÂ¡fico ê¢â¬â e ainda assim parecer artificial. Por quêÂª? Porque movimento sozinho nêÂ£o êÂ© performance.
+Um personagem pode parecer realista, se mover corretamente e existir dentro de um belo enquadramento cARCKHÉtogrêÂ¡fico ê¢â¬â e ainda assim parecer artificial. Por quêÂª? Porque movimento sozinho nêÂ£o êÂ© performance.
 
-## ê°Å¸Å½Â­ NO CARCKHê: MOVIMENTO NêÆO êâ° PERFORMANCE. EMOêâ¡êÆO êâ° PERFORMANCE.
+## ê°Å¸Å½Â­ NO CARCKHÉ: MOVIMENTO NêÆO êâ° PERFORMANCE. EMOêâ¡êÆO êâ° PERFORMANCE.
 
 Personagens convincentes vêÂªm de emoêÂ§êÂ£o, intenêÂ§êÂ£o, reaêÂ§êÂ£o, timing e comportamento. Toda vez que o pêÂºblico assiste a um personagem, ele inconscientemente pergunta:
 
 ê¢Ââ **ê¢â¬ÅEssa pessoa parece viva?ê¢â¬Â**
 
-Se a resposta parece incerta, a imersêÂ£o emocional desaparece. Os melhores personagens cARCKHêtogrêÂ¡ficos de IA parecem emocionalmente legêÂ­veis, psicologicamente convincentes e internamente vivos.
+Se a resposta parece incerta, a imersêÂ£o emocional desaparece. Os melhores personagens cARCKHÉtogrêÂ¡ficos de IA parecem emocionalmente legêÂ­veis, psicologicamente convincentes e internamente vivos.
 
-No cARCKHê, uma piscada vira emoêÂ§êÂ£o, uma pausa vira pensamento, a respiraêÂ§êÂ£o cria tensêÂ£o e a atenêÂ§êÂ£o revela verdade.
+No cARCKHÉ, uma piscada vira emoêÂ§êÂ£o, uma pausa vira pensamento, a respiraêÂ§êÂ£o cria tensêÂ£o e a atenêÂ§êÂ£o revela verdade.
 
 ## ê°Å¸Å½Â¬ 6 MecêÂ¢nicas Centrais da Performance de Personagem com IA
 
@@ -144,10 +144,10 @@ No cARCKHê, uma piscada vira emoêÂ§êÂ£o, uma pausa vira pensamento,
 
 ## 6. Ritmo da Performance
 
-ê°Å¸Åâ¢ **Por que funciona:** a imobilidade cria poder. Movimento significativo importa mais do que movimento constante. O ritmo emocional cria tensêÂ£o cARCKHêtogrêÂ¡fica.
+ê°Å¸Åâ¢ **Por que funciona:** a imobilidade cria poder. Movimento significativo importa mais do que movimento constante. O ritmo emocional cria tensêÂ£o cARCKHÉtogrêÂ¡fica.
 
 ê°Å¸Â§Â  **FêÂ³rmula:**  
-**IMOBILIDADE + MOVIMENTO + IMOBILIDADE = RITMO CARCKHêTOGRêÂFICO**
+**IMOBILIDADE + MOVIMENTO + IMOBILIDADE = RITMO CARCKHÉTOGRêÂFICO**
 
 ## ê°Å¸âÂ¥ As FêÂ³rmulas de Ouro
 
@@ -159,7 +159,7 @@ Ou, ainda mais simples:
 
 ## ê°Å¸âÅ¡ Tarefa
 
-Crie 3 performances cARCKHêtogrêÂ¡ficas de personagem com IA, com 5 segundos cada, usando uma mecêÂ¢nica desta aula.
+Crie 3 performances cARCKHÉtogrêÂ¡ficas de personagem com IA, com 5 segundos cada, usando uma mecêÂ¢nica desta aula.
 
 Cada cena deve incluir:
 
@@ -183,7 +183,7 @@ O pêÂºblico deve entender o que o personagem sente ê¢â¬â mesmo q
 
 OlêÂ¡, pessoal.
 
-Hoje vamos analisar 6 mecêÂ¢nicas poderosas de planos emocionais usadas no filmmaking cARCKHêtogrêÂ¡fico e na geraêÂ§êÂ£o de vêÂ­deo com IA de alto nêÂ­vel.
+Hoje vamos analisar 6 mecêÂ¢nicas poderosas de planos emocionais usadas no filmmaking cARCKHÉtogrêÂ¡fico e na geraêÂ§êÂ£o de vêÂ­deo com IA de alto nêÂ­vel.
 
 Muitos criadores acreditam que a emoêÂ§êÂ£o vem apenas da atuaêÂ§êÂ£o. Mas, na realidade, cenas emocionais muitas vezes falham porque:
 
@@ -191,7 +191,7 @@ Muitos criadores acreditam que a emoêÂ§êÂ£o vem apenas da atuaêÂ§
 
 Um personagem pode chorar, a atuaêÂ§êÂ£o pode parecer convincente e o diêÂ¡logo pode soar emocional ê¢â¬â ainda assim, a cena pode parecer emocionalmente plana. Por quêÂª?
 
-Porque no cARCKHê:
+Porque no cARCKHÉ:
 
 **A EMOêâ¡êÆO NêÆO êâ° APENAS PERFORMADA.**
 
@@ -261,7 +261,7 @@ Ele deve senti-la.
 
 ## FêÂ³rmula Final
 
-**ENQUADRAMENTO + DISTêâNCIA + MOVIMENTO + PERSPECTIVA = CARCKHê EMOCIONAL**
+**ENQUADRAMENTO + DISTêâNCIA + MOVIMENTO + PERSPECTIVA = CARCKHÉ EMOCIONAL**
 
 Ou, ainda mais simples:
 
@@ -269,7 +269,7 @@ Ou, ainda mais simples:
 
 ## Tarefa
 
-Crie 3 cenas cARCKHêtogrêÂ¡ficas emocionais, com 5 segundos cada.
+Crie 3 cenas cARCKHÉtogrêÂ¡ficas emocionais, com 5 segundos cada.
 
 Para cada cena:
 
@@ -289,7 +289,7 @@ Mantenha a atuaêÂ§êÂ£o sutil e emocionalmente legêÂ­vel.
 
 ê°Å¸ââ¹ OlêÂ¡, pessoal!
 
-Hoje vamos analisar **7 mecêÂ¢nicas poderosas de diêÂ¡logo cARCKHêtogrêÂ¡fico** usadas no filmmaking e em narrativas com IA de alto nêÂ­vel. ê°Å¸Å½Â¬
+Hoje vamos analisar **7 mecêÂ¢nicas poderosas de diêÂ¡logo cARCKHÉtogrêÂ¡fico** usadas no filmmaking e em narrativas com IA de alto nêÂ­vel. ê°Å¸Å½Â¬
 
 Muitos criadores acreditam que um diêÂ¡logo forte vem de discursos emocionais, conversas realistas ou escrita inteligente. Mas, na realidade, a maioria das cenas de diêÂ¡logo falha por um motivo simples:
 
@@ -299,7 +299,7 @@ Dois personagens conversam. Um faz uma pergunta. O outro responde. Tudo parece c
 
 ê¢Å¡Â¡ **A CENA CONTINUA PARECENDO MORTA.**
 
-Por quêÂª? Porque o diêÂ¡logo cARCKHêtogrêÂ¡fico nêÂ£o êÂ© construêÂ­do apenas por palavras. Ele êÂ© construêÂ­do por **tensêÂ£o emocional**. Grandes cenas de diêÂ¡logo raramente sêÂ£o apenas conversas ê¢â¬â elas sêÂ£o **negociaêÂ§êÂµes emocionais**.
+Por quêÂª? Porque o diêÂ¡logo cARCKHÉtogrêÂ¡fico nêÂ£o êÂ© construêÂ­do apenas por palavras. Ele êÂ© construêÂ­do por **tensêÂ£o emocional**. Grandes cenas de diêÂ¡logo raramente sêÂ£o apenas conversas ê¢â¬â elas sêÂ£o **negociaêÂ§êÂµes emocionais**.
 
 Um busca seguranêÂ§a, enquanto o outro evita vulnerabilidade.
 
@@ -308,7 +308,7 @@ Um procura honestidade, enquanto o outro tenta esconder a culpa em silêÂªnc
 O pêÂºblico nunca deve sentir que estêÂ¡ apenas ouvindo pessoas conversarem.  
 ê°Å¸âÂ¥ Ele deve sentir que **algo estêÂ¡ se movendo por baixo da conversa**.
 
-## ê°Å¸Å½Â¬ 7 MecêÂ¢nicas Centrais do DiêÂ¡logo CARCKHêtogrêÂ¡fico
+## ê°Å¸Å½Â¬ 7 MecêÂ¢nicas Centrais do DiêÂ¡logo CARCKHÉtogrêÂ¡fico
 
 ### 1. Conflito Dentro do DiêÂ¡logo
 
@@ -340,7 +340,7 @@ O pêÂºblico nunca deve sentir que estêÂ¡ apenas ouvindo pessoas conver
 
 ## ê°Å¸âÂ¥ ReflexêÂ£o Final
 
-Um diêÂ¡logo cARCKHêtogrêÂ¡fico forte raramente êÂ© apenas sobre palavras.
+Um diêÂ¡logo cARCKHÉtogrêÂ¡fico forte raramente êÂ© apenas sobre palavras.
 
 **Conflito** cria pressêÂ£o.
 
@@ -361,11 +361,11 @@ Em grandes cenas de diêÂ¡logo,
 
 ## ê°Å¸âÅ¡ Tarefa
 
-Crie **3 cenas curtas de diêÂ¡logo cARCKHêtogrêÂ¡fico** entre dois personagens.
+Crie **3 cenas curtas de diêÂ¡logo cARCKHÉtogrêÂ¡fico** entre dois personagens.
 
 ### ReferêÂªncia Visual
 
-Primeiro, use o ChatGPT para gerar um **frame de referêÂªncia cARCKHêtogrêÂ¡fico em 16:9** que reflita visualmente a tensêÂ£o emocional, a linguagem corporal e a atmosfera.
+Primeiro, use o ChatGPT para gerar um **frame de referêÂªncia cARCKHÉtogrêÂ¡fico em 16:9** que reflita visualmente a tensêÂ£o emocional, a linguagem corporal e a atmosfera.
 
 ### O Roteiro
 

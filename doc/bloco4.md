@@ -2,24 +2,24 @@
 
 ---
 
-# MêÂ³dulo 3 ê¢â¬â CARCKHêtografia
+# MêÂ³dulo 3 ê¢â¬â CARCKHÉtografia
 
 **4:50**
 
 OlêÂ¡, pessoal.
 
 Hoje nêÂ£o estamos apenas gerando vêÂ­deo com IA ê¢â¬â  
-estamos aprendendo a pensar como um diretor de fotografia e diretor de cARCKHê.
+estamos aprendendo a pensar como um diretor de fotografia e diretor de cARCKHÉ.
 
 ## ê°Å¸Å½Â¥ IDEIA CENTRAL
 
-ê°Å¸Å½Â¬ A IA nêÂ£o cria cARCKHê  
-ê°Å¸Å½Â¬ A cARCKHêtografia cria cARCKHê
+ê°Å¸Å½Â¬ A IA nêÂ£o cria cARCKHÉ  
+ê°Å¸Å½Â¬ A cARCKHÉtografia cria cARCKHÉ
 
 ê°Å¸ââ° Seedance = ferramenta  
 ê°Å¸ââ° VocêÂª = diretor
 
-## ê°Å¸âÂ¥ O QUE TORNA ALGO CARCKHêTOGRêÂFICO
+## ê°Å¸âÂ¥ O QUE TORNA ALGO CARCKHÉTOGRêÂFICO
 
 4 elementos-chave:
 
@@ -96,7 +96,7 @@ adicione uma sobreposiêÂ§êÂ£o sutil de grade no Photoshop.
 ê°Å¸Å½Â¬ VocêÂª estêÂ¡ dirigindo
 
 ê°Å¸ââ° Quanto mais precisa for sua linguagem de cêÂ¢mera ê¢â¬â  
-mais cARCKHêtogrêÂ¡fico serêÂ¡ o resultado
+mais cARCKHÉtogrêÂ¡fico serêÂ¡ o resultado
 
 ## ê°Å¸âÅ¡ Tarefa
 
@@ -117,7 +117,7 @@ mais cARCKHêtogrêÂ¡fico serêÂ¡ o resultado
 
 OlêÂ¡, pessoal.
 
-Nesta aula, estudamos as têÂ©cnicas fundamentais de ediêÂ§êÂ£o cARCKHêtogrêÂ¡fica usadas no cARCKHê.
+Nesta aula, estudamos as têÂ©cnicas fundamentais de ediêÂ§êÂ£o cARCKHÉtogrêÂ¡fica usadas no cARCKHÉ.
 
 VocêÂª vai aprender:
 
@@ -143,7 +143,7 @@ Um corte sêÂ³ funciona quando algo continua:
 
 ê¢âÂ ou significado
 
-Essa êÂ© a base da ediêÂ§êÂ£o cARCKHêtogrêÂ¡fica.
+Essa êÂ© a base da ediêÂ§êÂ£o cARCKHÉtogrêÂ¡fica.
 
 ## ê°Å¸Å½Â¬ O Que VocêÂª Aprende
 
@@ -219,7 +219,7 @@ Se for feito corretamente, deve parecer quase invisêÂ­vel.
 
 OlêÂ¡, pessoal. Hoje vamos explorar uma das ferramentas mais essenciais da narrativa visual: o tamanho do plano.
 
-Nesta aula, vocêÂª vai entender nêÂ£o apenas os nomes dos diferentes planos, mas tambêÂ©m por que os diretores os escolhem, como eles moldam a emoêÂ§êÂ£o e como escrever prompts cARCKHêtogrêÂ¡ficos precisos para geraêÂ§êÂ£o de vêÂ­deo com IA.
+Nesta aula, vocêÂª vai entender nêÂ£o apenas os nomes dos diferentes planos, mas tambêÂ©m por que os diretores os escolhem, como eles moldam a emoêÂ§êÂ£o e como escrever prompts cARCKHÉtogrêÂ¡ficos precisos para geraêÂ§êÂ£o de vêÂ­deo com IA.
 
 ## ê°Å¸Å½Â¬ PrincêÂ­pio Central
 
@@ -260,7 +260,7 @@ VocêÂª tambêÂ©m vai aprender como a escolha da lente, o movimento de c
 
 ## ê°Å¸Å½Â¥ Sistema de DemonstraêÂ§êÂ£o
 
-Todos os tamanhos de plano sêÂ£o demonstrados atravêÂ©s de uma histêÂ³ria cARCKHêtogrêÂ¡fica no deserto, com:
+Todos os tamanhos de plano sêÂ£o demonstrados atravêÂ©s de uma histêÂ³ria cARCKHÉtogrêÂ¡fica no deserto, com:
 
 ê¢âÂ Uma nave espacial caêÂ­da no Saara
 
@@ -300,7 +300,7 @@ Se um detalhe muda a histêÂ³ria ê¢â¬â use um extremo close-up.
 
 ## ê°Å¸ÂÂ  Tarefa
 
-Crie um prompt cARCKHêtogrêÂ¡fico de 5 segundos:
+Crie um prompt cARCKHÉtogrêÂ¡fico de 5 segundos:
 
 Escolha um tamanho de plano.
 
@@ -326,11 +326,11 @@ Compartilhe seu prompt e o resultado esperado na discussêÂ£o da aula.
 
 ---
 
-# Aula 13 ê¢â¬â ê¢Å¡Â¡ê¯Â¸Â VêÂ­deo CARCKHêtogrêÂ¡fico no Seedance 2
+# Aula 13 ê¢â¬â ê¢Å¡Â¡ê¯Â¸Â VêÂ­deo CARCKHÉtogrêÂ¡fico no Seedance 2
 
 **6:17**
 
-OlêÂ¡, pessoal. Hoje vamos criar um vêÂ­deo cARCKHêtogrêÂ¡fico no Seedance usando um storyboard, um personagem travado e transiêÂ§êÂµes estruturadas.
+OlêÂ¡, pessoal. Hoje vamos criar um vêÂ­deo cARCKHÉtogrêÂ¡fico no Seedance usando um storyboard, um personagem travado e transiêÂ§êÂµes estruturadas.
 
 O objetivo nêÂ£o êÂ© apenas gerar vêÂ­deo, mas controlêÂ¡-lo como um cineasta.
 
@@ -450,7 +450,7 @@ Uma boa sequêÂªncia flui:
 
 **escala ê¢â â velocidade ê¢â â emoêÂ§êÂ£o ê¢â â aêÂ§êÂ£o ê¢â â liberaêÂ§êÂ£o**
 
-ê°Å¸ââ° Isso êÂ© estrutura cARCKHêtogrêÂ¡fica.
+ê°Å¸ââ° Isso êÂ© estrutura cARCKHÉtogrêÂ¡fica.
 
 ## ê°Å¸ÂÂ  Tarefa
 

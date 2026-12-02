@@ -16,7 +16,7 @@ Define como a cena êÂ© sentida:
 
 ê¢âÂ Movimento de cêÂ¢mera ê¢â â energia
 
-ê°Å¸ââ° Resultado: nêÂ£o êÂ© estêÂ¡tico, mas sim movimento cARCKHêtogrêÂ¡fico controlado.
+ê°Å¸ââ° Resultado: nêÂ£o êÂ© estêÂ¡tico, mas sim movimento cARCKHÉtogrêÂ¡fico controlado.
 
 ## 2. Ambiente = HistêÂ³ria Sem Palavras
 
@@ -68,7 +68,7 @@ NêÂ£o êÂ© um êÂºnico plano ê¢â¬â êÂ© uma progress
 
 ê°Å¸ââ° O espectador descobre, nêÂ£o apenas recebe a informaêÂ§êÂ£o.
 
-## Por Que Parece CARCKHêtogrêÂ¡fico
+## Por Que Parece CARCKHÉtogrêÂ¡fico
 
 Porque usa:
 
@@ -108,9 +108,9 @@ Crie sua prêÂ³pria versêÂ£o:
 
 ---
 
-# ê°Å¸Å½Â¬ Aula 4 ê¢â¬â ComposiêÂ§êÂ£o para CARCKHê
+# ê°Å¸Å½Â¬ Aula 4 ê¢â¬â ComposiêÂ§êÂ£o para CARCKHÉ
 
-OlêÂ¡, pessoal. Hoje vamos criar um vêÂ­deo cARCKHêtogrêÂ¡fico no CapCut usando o Seedance 2.0 ê¢â¬â e, ao mesmo tempo, aprender composiêÂ§êÂ£o na prêÂ¡tica.
+OlêÂ¡, pessoal. Hoje vamos criar um vêÂ­deo cARCKHÉtogrêÂ¡fico no CapCut usando o Seedance 2.0 ê¢â¬â e, ao mesmo tempo, aprender composiêÂ§êÂ£o na prêÂ¡tica.
 
 A ideia principal:
 
@@ -135,12 +135,12 @@ Ao longo dos planos, usamos:
 ê¢âÂ **Centro / simetria** ê¢â â controle e estabilidade  
 ê¢âÂ **Macro** ê¢â â detalhe e realismo  
 ê¢âÂ **Plano aberto / escala** ê¢â â atmosfera e espaêÂ§o  
-ê¢âÂ **Enquadramento + profundidade** ê¢â â camadas cARCKHêtogrêÂ¡ficas  
+ê¢âÂ **Enquadramento + profundidade** ê¢â â camadas cARCKHÉtogrêÂ¡ficas  
 ê¢âÂ **Contraste** ê¢â â foco e intensidade
 
 A cena evolui, nêÂ£o se repete.
 
-## Por que parece cARCKHêtogrêÂ¡fico
+## Por que parece cARCKHÉtogrêÂ¡fico
 
 Porque usa:
 
@@ -166,7 +166,7 @@ Essa êÂ© a diferenêÂ§a entre:
 
 e
 
-ê¢âÂ uma sequêÂªncia cARCKHêtogrêÂ¡fica
+ê¢âÂ uma sequêÂªncia cARCKHÉtogrêÂ¡fica
 
 ## ê°Å¸âÂ Tarefa
 
@@ -190,12 +190,12 @@ Crie sua prêÂ³pria versêÂ£o:
 Hoje vocêÂª nêÂ£o estêÂ¡ apenas aprendendo sobre luz.  
 VocêÂª estêÂ¡ aprendendo como controlar emoêÂ§êÂ£o.
 
-Porque, no cARCKHê, luz nêÂ£o êÂ© visibilidade.  
+Porque, no cARCKHÉ, luz nêÂ£o êÂ© visibilidade.  
 Luz êÂ© sentimento.
 
 ## Negative Fill ê¢â¬â Controle da EscuridêÂ£o
 
-Grande cARCKHêtografia nêÂ£o êÂ© sobre adicionar luzê¢â¬Â¦
+Grande cARCKHÉtografia nêÂ£o êÂ© sobre adicionar luzê¢â¬Â¦
 
 êÂ© sobre removêÂª-la.
 
@@ -239,7 +239,7 @@ Os outros 80% permanecem escondidos.
 
 êâ° isso que cria profundidadeê¢â¬Â¦
 
-e faz a imagem parecer cARCKHêtogrêÂ¡fica em vez de plana.
+e faz a imagem parecer cARCKHÉtogrêÂ¡fica em vez de plana.
 
 ## Camadas de Atmosfera
 
@@ -341,7 +341,7 @@ e fazer o espectador sentir algo real.
 
 **5:21**
 
-Nesta aula, vocêÂª aprende como construir profundidade cARCKHêtogrêÂ¡fica e transformar imagens planas em cenas visuais imersivas.
+Nesta aula, vocêÂª aprende como construir profundidade cARCKHÉtogrêÂ¡fica e transformar imagens planas em cenas visuais imersivas.
 
 ## ê¢ÅÂ¨ Ideia Central
 
@@ -397,7 +397,7 @@ Personagens posicionados em camadas diferentes mostram relaêÂ§êÂµes se
 
 ## ê°Å¸Â§Â  Abordagem Profissional
 
-Um plano cARCKHêtogrêÂ¡fico combina:
+Um plano cARCKHÉtogrêÂ¡fico combina:
 
 ê¢âÂ composiêÂ§êÂ£o  
 ê¢âÂ cêÂ¢mera e lente  
@@ -417,7 +417,7 @@ VocêÂª deixa de apenas criar imagens e passa a dirigir cenas:
 
 ## ê°Å¸âÂ Tarefa
 
-Crie 3 cenas cARCKHêtogrêÂ¡ficas, com um plano cada:
+Crie 3 cenas cARCKHÉtogrêÂ¡ficas, com um plano cada:
 
 ê¢âÂ inclua primeiro plano, plano mêÂ©dio e fundo  
 ê¢âÂ use iluminaêÂ§êÂ£o e movimento de cêÂ¢mera  

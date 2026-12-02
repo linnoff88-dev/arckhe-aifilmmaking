@@ -10,7 +10,7 @@ ObservaêÂ§êÂ£o: quando o material mencionar **Freepik Spaces**, consid
 
 ## AI FILMMAKING: A Estrutura do Diretor!
 
-OlêÂ¡, pessoal! O MêÂ³dulo 0 do curso **AI FILMMAKING** estêÂ¡ oficialmente no ar. Vamos direto para a execuêÂ§êÂ£o cARCKHêtogrêÂ¡fica.
+OlêÂ¡, pessoal! O MêÂ³dulo 0 do curso **AI FILMMAKING** estêÂ¡ oficialmente no ar. Vamos direto para a execuêÂ§êÂ£o cARCKHÉtogrêÂ¡fica.
 
 ê¢Å¡Â ê¯Â¸Â **A REGRA CENTRAL:** ferramentas de IA nêÂ£o criam intenêÂ§êÂ£o ê¢â¬â elas executam direêÂ§êÂ£o.
 
@@ -41,7 +41,7 @@ Crie uma sequêÂªncia curta de 2 planos, com 3 a 5 segundos por plano, para 
 
 A prêÂ³xima aula avanêÂ§a diretamente para a execuêÂ§êÂ£o prêÂ¡tica.
 
-Este curso se concentra no pensamento cARCKHêtogrêÂ¡fico ê¢â¬â como construir cenas estruturadas com IA para linguagem de cARCKHê, publicidade, videoclipes e visuais de marca.
+Este curso se concentra no pensamento cARCKHÉtogrêÂ¡fico ê¢â¬â como construir cenas estruturadas com IA para linguagem de cARCKHÉ, publicidade, videoclipes e visuais de marca.
 
 Ferramentas de IA nêÂ£o criam intenêÂ§êÂ£o.  
 Elas executam direêÂ§êÂ£o.
@@ -56,9 +56,9 @@ Dentro deste programa, focamos em:
 ê¢â¬Â¢ êâncora emocional  
 ê¢â¬Â¢ Leitura da cena
 
-Cada ferramenta ê¢â¬â Seedance, Kling, Runway, Midjourney, Luma, Freepik ê¢â¬â tem uma funêÂ§êÂ£o definida dentro do fluxo de trabalho, desde a geraêÂ§êÂ£o de cenas individuais atêÂ© sequêÂªncias cARCKHêtogrêÂ¡ficas completas.
+Cada ferramenta ê¢â¬â Seedance, Kling, Runway, Midjourney, Luma, Freepik ê¢â¬â tem uma funêÂ§êÂ£o definida dentro do fluxo de trabalho, desde a geraêÂ§êÂ£o de cenas individuais atêÂ© sequêÂªncias cARCKHÉtogrêÂ¡ficas completas.
 
-No cARCKHê, a êÂ¢ncora êÂ© o personagem.  
+No cARCKHÉ, a êÂ¢ncora êÂ© o personagem.  
 Na publicidade, a êÂ¢ncora êÂ© o produto, a ideia ou a transformaêÂ§êÂ£o.  
 Nos videoclipes, a êÂ¢ncora êÂ© o ritmo e a escalada emocional.
 
@@ -79,11 +79,11 @@ PrêÂ³xima aula: construêÂ§êÂ£o aplicada de cena.
 
 ---
 
-## Aula 1 ê¢â¬â Controle Espacial CARCKHêtogrêÂ¡fico
+## Aula 1 ê¢â¬â Controle Espacial CARCKHÉtogrêÂ¡fico
 
 A prêÂ³xima aula avanêÂ§a diretamente para a execuêÂ§êÂ£o prêÂ¡tica.
 
-Este curso se concentra no pensamento cARCKHêtogrêÂ¡fico ê¢â¬â como construir cenas estruturadas com IA para linguagem de cARCKHê, publicidade, videoclipes e visuais de marca.
+Este curso se concentra no pensamento cARCKHÉtogrêÂ¡fico ê¢â¬â como construir cenas estruturadas com IA para linguagem de cARCKHÉ, publicidade, videoclipes e visuais de marca.
 
 Ferramentas de IA nêÂ£o criam intenêÂ§êÂ£o.  
 Elas executam direêÂ§êÂ£o.
@@ -98,9 +98,9 @@ Dentro deste programa, focamos em:
 ê¢â¬Â¢ êâncora emocional  
 ê¢â¬Â¢ Leitura da cena
 
-Cada ferramenta ê¢â¬â Seedance, Kling, Runway, Midjourney, Luma, Freepik ê¢â¬â tem uma funêÂ§êÂ£o definida dentro do fluxo de trabalho, desde a geraêÂ§êÂ£o de cenas individuais atêÂ© sequêÂªncias cARCKHêtogrêÂ¡ficas completas.
+Cada ferramenta ê¢â¬â Seedance, Kling, Runway, Midjourney, Luma, Freepik ê¢â¬â tem uma funêÂ§êÂ£o definida dentro do fluxo de trabalho, desde a geraêÂ§êÂ£o de cenas individuais atêÂ© sequêÂªncias cARCKHÉtogrêÂ¡ficas completas.
 
-No cARCKHê, a êÂ¢ncora êÂ© o personagem.  
+No cARCKHÉ, a êÂ¢ncora êÂ© o personagem.  
 Na publicidade, a êÂ¢ncora êÂ© o produto, a ideia ou a transformaêÂ§êÂ£o.  
 Nos videoclipes, a êÂ¢ncora êÂ© o ritmo e a escalada emocional.
 
@@ -127,7 +127,7 @@ PrêÂ³xima aula: construêÂ§êÂ£o aplicada de cena.
 
 ### Do Fragmento de Roteiro êÂ  SequêÂªncia Visual
 
-No cARCKHê profissional, toda cena comeêÂ§a muito antes de a cêÂ¢mera comeêÂ§ar a gravar.
+No cARCKHÉ profissional, toda cena comeêÂ§a muito antes de a cêÂ¢mera comeêÂ§ar a gravar.
 
 Diretores, diretores de fotografia, designers de produêÂ§êÂ£o e artistas conceituais colaboram para transformar uma simples ideia escrita em um plano visual.
 
@@ -135,42 +135,42 @@ Nesta aula, vamos replicar esse mesmo fluxo de trabalho usando ferramentas moder
 
 Nosso objetivo nêÂ£o êÂ© simplesmente gerar imagens.
 
-Nosso objetivo êÂ© simular um pipeline real de produêÂ§êÂ£o cARCKHêtogrêÂ¡fica ê¢â¬â da interpretaêÂ§êÂ£o do roteiro aos frames cARCKHêtogrêÂ¡ficos finais.
+Nosso objetivo êÂ© simular um pipeline real de produêÂ§êÂ£o cARCKHÉtogrêÂ¡fica ê¢â¬â da interpretaêÂ§êÂ£o do roteiro aos frames cARCKHÉtogrêÂ¡ficos finais.
 
 Ao final desta aula, vocêÂª entenderêÂ¡ como um êÂºnico criador pode realizar o trabalho de uma equipe inteira de prêÂ©-produêÂ§êÂ£o com a ajuda da IA.
 
 ### O Que VocêÂª Vai Aprender
 
-Nesta aula, vamos construir uma cena cARCKHêtogrêÂ¡fica completa a partir de um pequeno fragmento de roteiro.
+Nesta aula, vamos construir uma cena cARCKHÉtogrêÂ¡fica completa a partir de um pequeno fragmento de roteiro.
 
 VocêÂª aprenderêÂ¡ como:
 
 ê¢â¬Â¢ interpretar uma cena como um diretor  
 ê¢â¬Â¢ dividir a tensêÂ£o narrativa em elementos visuais  
 ê¢â¬Â¢ construir um storyboard usando IA  
-ê¢â¬Â¢ desenhar um personagem cARCKHêtogrêÂ¡fico  
+ê¢â¬Â¢ desenhar um personagem cARCKHÉtogrêÂ¡fico  
 ê¢â¬Â¢ desenvolver figurino e objetos de cena para consistêÂªncia visual  
 ê¢â¬Â¢ criar um ambiente com atmosfera narrativa  
 ê¢â¬Â¢ converter o storyboard em uma lista de planos  
-ê¢â¬Â¢ gerar frames cARCKHêtogrêÂ¡ficos finais prontos para produêÂ§êÂ£o em vêÂ­deo
+ê¢â¬Â¢ gerar frames cARCKHÉtogrêÂ¡ficos finais prontos para produêÂ§êÂ£o em vêÂ­deo
 
 Em outras palavras, vamos construir um pipeline visual completo para uma cena de filme.
 
-### O Fluxo CARCKHêtogrêÂ¡fico
+### O Fluxo CARCKHÉtogrêÂ¡fico
 
-O cARCKHê profissional sempre segue um processo estruturado.
+O cARCKHÉ profissional sempre segue um processo estruturado.
 
 **Roteiro ê¢â â Storyboard ê¢â â Personagem ê¢â â Figurino ê¢â â Ambiente ê¢â â Lista de Planos ê¢â â Frames Finais**
 
 Cada etapa informa a prêÂ³xima.
 
-Essa estrutura remove a aleatoriedade e a substitui por intenêÂ§êÂ£o cARCKHêtogrêÂ¡fica.
+Essa estrutura remove a aleatoriedade e a substitui por intenêÂ§êÂ£o cARCKHÉtogrêÂ¡fica.
 
 Nesta aula, seguiremos a mesma sequêÂªncia usando ferramentas de IA.
 
 ### Etapa 1 ê¢â¬â AnêÂ¡lise do Roteiro
 
-Toda cena cARCKHêtogrêÂ¡fica comeêÂ§a com um roteiro.
+Toda cena cARCKHÉtogrêÂ¡fica comeêÂ§a com um roteiro.
 
 Dentro do **Magnific Spaces ê¢â¬â antigo Freepik Spaces**, comeêÂ§amos criando um NêÂ³ de Texto e escrevendo uma breve descriêÂ§êÂ£o da cena.
 
@@ -203,15 +203,15 @@ Ele define:
 ê¢â¬Â¢ ritmo visual  
 ê¢â¬Â¢ escalada da tensêÂ£o
 
-Usando o Assistente de IA, convertemos o roteiro em um esboêÂ§o de storyboard com seis planos, mostrando a progressêÂ£o cARCKHêtogrêÂ¡fica da cena.
+Usando o Assistente de IA, convertemos o roteiro em um esboêÂ§o de storyboard com seis planos, mostrando a progressêÂ£o cARCKHÉtogrêÂ¡fica da cena.
 
 Esse storyboard inicial permite entender como a cena se desenvolve visualmente antes de criar imagens detalhadas.
 
 ### Etapa 3 ê¢â¬â Design do Personagem
 
-No cARCKHê tradicional, essa etapa pertence aos departamentos de casting e arte conceitual.
+No cARCKHÉ tradicional, essa etapa pertence aos departamentos de casting e arte conceitual.
 
-No nosso fluxo de trabalho, geramos um personagem cARCKHêtogrêÂ¡fico usando IA.
+No nosso fluxo de trabalho, geramos um personagem cARCKHÉtogrêÂ¡fico usando IA.
 
 O personagem deve ser criado em um ambiente de estêÂºdio neutro para isolar o design.
 
@@ -228,7 +228,7 @@ Isso cria um personagem de referêÂªncia limpo, que depois poderêÂ¡ ser
 
 Em seguida, construêÂ­mos a identidade visual do personagem.
 
-Na produêÂ§êÂ£o cARCKHêtogrêÂ¡fica, isso êÂ© feito pelos departamentos de figurino e objetos de cena.
+Na produêÂ§êÂ£o cARCKHÉtogrêÂ¡fica, isso êÂ© feito pelos departamentos de figurino e objetos de cena.
 
 No nosso pipeline, geramos as roupas e armas como objetos de referêÂªncia separados em estêÂºdio.
 
@@ -259,11 +259,11 @@ Elementos de atmosfera:
 O design do ambiente define escala e tensêÂ£o dramêÂ¡tica.
 
 Uma ponte estreita cria vulnerabilidade.  
-Um cêÂ¢nion gigantesco cria escala cARCKHêtogrêÂ¡fica.
+Um cêÂ¢nion gigantesco cria escala cARCKHÉtogrêÂ¡fica.
 
 ### Etapa 6 ê¢â¬â Lista de Planos
 
-Depois de entender a cena visualmente, traduzimos isso em um plano de cARCKHêtografia.
+Depois de entender a cena visualmente, traduzimos isso em um plano de cARCKHÉtografia.
 
 Uma lista de planos define:
 
@@ -276,11 +276,11 @@ Nesta etapa, a IA atua efetivamente como diretora e diretora de fotografia, ajud
 
 ### Etapa 7 ê¢â¬â GeraêÂ§êÂ£o dos Frames
 
-Depois que a lista de planos êÂ© estabelecida, geramos os frames cARCKHêtogrêÂ¡ficos finais.
+Depois que a lista de planos êÂ© estabelecida, geramos os frames cARCKHÉtogrêÂ¡ficos finais.
 
 As imagens do storyboard sêÂ£o separadas em planos individuais.
 
-Cada frame se torna um still cARCKHêtogrêÂ¡fico pronto para produêÂ§êÂ£o.
+Cada frame se torna um still cARCKHÉtogrêÂ¡fico pronto para produêÂ§êÂ£o.
 
 Esses frames podem ser usados posteriormente para:
 
@@ -298,16 +298,16 @@ Ao final deste fluxo de trabalho, temos:
 ê¢â¬Â¢ um personagem desenhado  
 ê¢â¬Â¢ figurino e objetos de cena  
 ê¢â¬Â¢ um ambiente  
-ê¢â¬Â¢ uma lista de planos cARCKHêtogrêÂ¡ficos  
-ê¢â¬Â¢ frames cARCKHêtogrêÂ¡ficos finais
+ê¢â¬Â¢ uma lista de planos cARCKHÉtogrêÂ¡ficos  
+ê¢â¬Â¢ frames cARCKHÉtogrêÂ¡ficos finais
 
 Em outras palavras:
 
 um pacote completo de prêÂ©-produêÂ§êÂ£o para uma cena de filme.
 
-### Tarefa ê¢â¬â Estilo Escola de CARCKHê
+### Tarefa ê¢â¬â Estilo Escola de CARCKHÉ
 
-Crie sua prêÂ³pria cena cARCKHêtogrêÂ¡fica curta usando o pipeline desta aula.
+Crie sua prêÂ³pria cena cARCKHÉtogrêÂ¡fica curta usando o pipeline desta aula.
 
 **Requisitos:**
 
@@ -317,7 +317,7 @@ Crie sua prêÂ³pria cena cARCKHêtogrêÂ¡fica curta usando o pipeline 
 ê¢â¬Â¢ Crie o design de um personagem em um ambiente de estêÂºdio neutro  
 ê¢â¬Â¢ Crie pelo menos uma referêÂªncia de figurino ou objeto de cena  
 ê¢â¬Â¢ Gere um ambiente para a cena  
-ê¢â¬Â¢ Produza frames cARCKHêtogrêÂ¡ficos finais
+ê¢â¬Â¢ Produza frames cARCKHÉtogrêÂ¡ficos finais
 
 Ao publicar seu resultado, explique:
 
@@ -343,7 +343,7 @@ Dentro dele, vocêÂª encontrarêÂ¡ o Space completo, incluindo prompts, 
 
 Hoje levamos o projeto para o prêÂ³ximo nêÂ­vel.
 
-SaêÂ­mos dos frames estêÂ¡ticos e entramos em uma sequêÂªncia cARCKHêtogrêÂ¡fica totalmente animada.
+SaêÂ­mos dos frames estêÂ¡ticos e entramos em uma sequêÂªncia cARCKHÉtogrêÂ¡fica totalmente animada.
 
 ê°Å¸ââ° **Projeto desta aula:** https://www.magnific.com/app/spaces/a18e3886-f90d-4d97-9585-0ac53886ec54?page=1
 
@@ -353,7 +353,7 @@ Abra e explore o fluxo de trabalho completo baseado em nêÂ³s usado nesta au
 
 NêÂ£o estamos gerando clipes aleatêÂ³rios.
 
-Estamos construindo uma sequêÂªncia cARCKHêtogrêÂ¡fica controlada, onde cada plano se conecta, flui e apoia a histêÂ³ria.
+Estamos construindo uma sequêÂªncia cARCKHÉtogrêÂ¡fica controlada, onde cada plano se conecta, flui e apoia a histêÂ³ria.
 
 êâ° aqui que seu projeto comeêÂ§a a parecer um filme.
 
@@ -419,7 +419,7 @@ Para melhores resultados, edite manualmente no Premiere Pro.
 
 Anime seu storyboard usando este pipeline.
 
-Foque em continuidade, movimento e fluxo cARCKHêtogrêÂ¡fico.
+Foque em continuidade, movimento e fluxo cARCKHÉtogrêÂ¡fico.
 
 Nos vemos na prêÂ³xima aula.
 
@@ -439,7 +439,7 @@ A maioria dos resultados fracos nêÂ£o vem de ideias ruins ê¢â¬â
 
 vem de uma direêÂ§êÂ£o de cêÂ¢mera pouco clara.
 
-A IA nêÂ£o ê¢â¬Åtorna algo cARCKHêtogrêÂ¡ficoê¢â¬Â sozinha.
+A IA nêÂ£o ê¢â¬Åtorna algo cARCKHÉtogrêÂ¡ficoê¢â¬Â sozinha.
 
 Ela executa o que vocêÂª diz.
 
@@ -447,7 +447,7 @@ EntêÂ£o, antes de gerar seus planos, vocêÂª precisa de uma compreensê
 
 ---
 
-## Movimento de CêÂ¢mera CARCKHêtogrêÂ¡fico ê¢â¬â Guia PrêÂ¡tico
+## Movimento de CêÂ¢mera CARCKHÉtogrêÂ¡fico ê¢â¬â Guia PrêÂ¡tico
 
 Pense em cada plano como uma combinaêÂ§êÂ£o de apenas trêÂªs coisas:
 
@@ -472,7 +472,7 @@ Use um movimento claro por plano:
 
 **dolly in + tracking + orbit**
 
-Isso jêÂ¡ cobre a maioria dos planos cARCKHêtogrêÂ¡ficos.
+Isso jêÂ¡ cobre a maioria dos planos cARCKHÉtogrêÂ¡ficos.
 
 ### 2. DistêÂ¢ncia e Enquadramento
 
@@ -488,7 +488,7 @@ O que o espectador deve sentir neste momento?
 
 ### 3. Profundidade e Ambiente
 
-Planos cARCKHêtogrêÂ¡ficos parecem reais por causa da profundidade:
+Planos cARCKHÉtogrêÂ¡ficos parecem reais por causa da profundidade:
 
 ê¢â¬Â¢ primeiro plano ê¢â¬â objetos, cabos, elementos  
 ê¢â¬Â¢ fundo ê¢â¬â neblina, distêÂ¢ncia, luz  
@@ -514,7 +514,7 @@ Use esta estrutura:
 
 Exemplo:
 
-samurai solitêÂ¡rio caminhando por uma ponte chuvosa, tracking shot lento, steadycam, iluminaêÂ§êÂ£o cARCKHêtogrêÂ¡fica
+samurai solitêÂ¡rio caminhando por uma ponte chuvosa, tracking shot lento, steadycam, iluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
 
 ### Erro Comum
 
@@ -536,4 +536,4 @@ VocêÂª precisa de direêÂ§êÂ£o clara.
 
 Se o movimento de cêÂ¢mera for intencional,
 
-seu vêÂ­deo jêÂ¡ vai parecer cARCKHêtogrêÂ¡fico.
+seu vêÂ­deo jêÂ¡ vai parecer cARCKHÉtogrêÂ¡fico.

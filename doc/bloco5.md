@@ -67,7 +67,7 @@ Um mêÂ©todo clêÂ¡ssico que ainda rivaliza com renderizaêÂ§êÂ�
 
 Poeira real, texturas têÂ¡teis, superfêÂ­cies lascadas e nêÂ©voa atmosfêÂ©rica natural.
 
-**IlusêÂ£o:** quando combinadas com enquadramento cARCKHêtogrêÂ¡fico, o cêÂ©rebro percebe essas miniaturas como estruturas em escala real.
+**IlusêÂ£o:** quando combinadas com enquadramento cARCKHÉtogrêÂ¡fico, o cêÂ©rebro percebe essas miniaturas como estruturas em escala real.
 
 ## 6. HêÂ­brido FêÂ­sico + Digital
 
@@ -107,7 +107,7 @@ Fique atento a:
 
 ## ê°Å¸Å½Â¥ Blueprint Final
 
-O realismo cARCKHêtogrêÂ¡fico segue um fluxo especêÂ­fico:
+O realismo cARCKHÉtogrêÂ¡fico segue um fluxo especêÂ­fico:
 
 **Luz ê¢â â Textura ê¢â â Movimento ê¢â â Atmosfera ê¢â â EmoêÂ§êÂ£o**
 
@@ -121,7 +121,7 @@ Escolha uma têÂ©cnica e crie uma cena realista de 5 segundos usando um prom
 
 **5:06**
 
-A cêÂ¢mera lenta êÂ© uma das têÂ©cnicas cARCKHêtogrêÂ¡ficas mais fortes no filmmaking. Ela êÂ© criada gravando imagens em altas taxas de quadros, como **120fps** ou **240fps**, e reproduzindo em **24fps**. Isso estica o tempo e faz o movimento parecer mais emocional, dramêÂ¡tico e cARCKHêtogrêÂ¡fico.
+A cêÂ¢mera lenta êÂ© uma das têÂ©cnicas cARCKHÉtogrêÂ¡ficas mais fortes no filmmaking. Ela êÂ© criada gravando imagens em altas taxas de quadros, como **120fps** ou **240fps**, e reproduzindo em **24fps**. Isso estica o tempo e faz o movimento parecer mais emocional, dramêÂ¡tico e cARCKHÉtogrêÂ¡fico.
 
 A cêÂ¢mera lenta êÂ© usada para:
 
@@ -143,11 +143,11 @@ O pêÂºblico sente instantaneamente que aquele momento êÂ© importante, 
 
 **RêÂPIDO ê¢â â LENTO ê¢â â RêÂPIDO**
 
-O impacto emocional vem do contraste. Se tudo estêÂ¡ lento, nada parece cARCKHêtogrêÂ¡fico. A forêÂ§a estêÂ¡ em interromper a velocidade com uma dilataêÂ§êÂ£o dramêÂ¡tica do tempo.
+O impacto emocional vem do contraste. Se tudo estêÂ¡ lento, nada parece cARCKHÉtogrêÂ¡fico. A forêÂ§a estêÂ¡ em interromper a velocidade com uma dilataêÂ§êÂ£o dramêÂ¡tica do tempo.
 
 ## ê°Å¸Å½Â¬ CêÂ¢mera Lenta no Seedance 2.0
 
-Para uma cêÂ¢mera lenta cARCKHêtogrêÂ¡fica, os prompts devem incluir:
+Para uma cêÂ¢mera lenta cARCKHÉtogrêÂ¡fica, os prompts devem incluir:
 
 mudanêÂ§as claras de plano
 
@@ -157,7 +157,7 @@ atuaêÂ§êÂ£o emocional
 
 continuidade de iluminaêÂ§êÂ£o
 
-design de som cARCKHêtogrêÂ¡fico ê°Å¸âÅ 
+design de som cARCKHÉtogrêÂ¡fico ê°Å¸âÅ 
 
 Use diferentes tipos de plano:
 
@@ -171,7 +171,7 @@ Handheld
 
 Plano em êÂ³rbita
 
-Mudar de plano a cada aproximadamente 2 segundos cria ritmo cARCKHêtogrêÂ¡fico e evita um resultado de IA plano. ê°Å¸Å½Å¾ê¯Â¸Â
+Mudar de plano a cada aproximadamente 2 segundos cria ritmo cARCKHÉtogrêÂ¡fico e evita um resultado de IA plano. ê°Å¸Å½Å¾ê¯Â¸Â
 
 ## ê¢Å¡â¢ê¯Â¸Â Sempre Especifique o FPS
 
@@ -181,7 +181,7 @@ Sempre escreva:
 
 **cêÂ¢mera lenta 5x**
 
-Isso ajuda a IA a simular um overcranking cARCKHêtogrêÂ¡fico realista.
+Isso ajuda a IA a simular um overcranking cARCKHÉtogrêÂ¡fico realista.
 
 ## ê°Å¸Å½Â­ MicroatuaêÂ§êÂ£o Importa
 
@@ -197,7 +197,7 @@ sorrisos ê°Å¸ËÅ 
 
 tensêÂ£o
 
-Isso faz os personagens parecerem vivos e cARCKHêtogrêÂ¡ficos, em vez de artificiais.
+Isso faz os personagens parecerem vivos e cARCKHÉtogrêÂ¡ficos, em vez de artificiais.
 
 ## ê°Å¸Åâ¦ Continuidade de IluminaêÂ§êÂ£o
 
@@ -215,7 +215,7 @@ Sem continuidade de iluminaêÂ§êÂ£o, as cenas parecem desconectadas e a
 
 ## ê°Å¸âÂ Tarefa
 
-Crie uma cena cARCKHêtogrêÂ¡fica em cêÂ¢mera lenta de **5 a 10 segundos** no Seedance 2.0 usando:
+Crie uma cena cARCKHÉtogrêÂ¡fica em cêÂ¢mera lenta de **5 a 10 segundos** no Seedance 2.0 usando:
 
 aêÂ§êÂ£o dinêÂ¢mica ê°Å¸ÂÆê¢â¬Âê¢â¢âê¯Â¸Â
 
@@ -223,21 +223,21 @@ aêÂ§êÂ£o dinêÂ¢mica ê°Å¸ÂÆê¢â¬Âê¢â¢â�
 
 um momento em cêÂ¢mera lenta: **120fps ê¢â â 24fps** ê¢Å¡Â¡ê¯Â¸Â
 
-iluminaêÂ§êÂ£o cARCKHêtogrêÂ¡fica
+iluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
 
 ritmo **RêÂPIDO ê¢â â LENTO ê¢â â RêÂPIDO**
 
 ## Objetivo
 
-Criar emoêÂ§êÂ£o e impacto cARCKHêtogrêÂ¡fico, nêÂ£o apenas imagens lentas. ê°Å¸Å½Â¯ê°Å¸Å½Â¬
+Criar emoêÂ§êÂ£o e impacto cARCKHÉtogrêÂ¡fico, nêÂ£o apenas imagens lentas. ê°Å¸Å½Â¯ê°Å¸Å½Â¬
 
 ---
 
-# Aula 15 ê¢â¬â Sistemas de PartêÂ­culas no CARCKHê
+# Aula 15 ê¢â¬â Sistemas de PartêÂ­culas no CARCKHÉ
 
 ## Magia AtmosfêÂ©rica e a Ferramenta Secreta do Cineasta com IA
 
-PartêÂ­culas sêÂ£o uma das ferramentas cARCKHêtogrêÂ¡ficas mais importantes no filmmaking moderno. Elas sêÂ£o o que transforma uma tela digital estêÂ©ril em um quadro vivo, respirando.
+PartêÂ­culas sêÂ£o uma das ferramentas cARCKHÉtogrêÂ¡ficas mais importantes no filmmaking moderno. Elas sêÂ£o o que transforma uma tela digital estêÂ©ril em um quadro vivo, respirando.
 
 ## O Que as PartêÂ­culas Criam
 
@@ -249,7 +249,7 @@ PartêÂ­culas sêÂ£o uma das ferramentas cARCKHêtogrêÂ¡ficas mai
 
 **Profundidade:** composiêÂ§êÂµes em mêÂºltiplas camadas que separam o primeiro plano do fundo.
 
-**Energia CARCKHêtogrêÂ¡fica:** a ê¢â¬ÅrespiraêÂ§êÂ£oê¢â¬Â orgêÂ¢nica de uma cena estêÂ¡tica.
+**Energia CARCKHÉtogrêÂ¡fica:** a ê¢â¬ÅrespiraêÂ§êÂ£oê¢â¬Â orgêÂ¢nica de uma cena estêÂ¡tica.
 
 ## Elementos Ambientais Essenciais
 
@@ -279,7 +279,7 @@ Em vez de lutar por uma transformaêÂ§êÂ£o matematicamente perfeita, cr
 
 **Redirecionar a atenêÂ§êÂ£o:** turbulêÂªncia cinêÂ©tica puxa o olhar do espectador para o movimento do ambiente, em vez de uma falha no sujeito.
 
-## Conceitos CARCKHêtogrêÂ¡ficos de PartêÂ­culas
+## Conceitos CARCKHÉtogrêÂ¡ficos de PartêÂ­culas
 
 **OclusêÂ£o Transicional:** usar uma rajada de partêÂ­culas para mascarar artefatos bruscos de transformaêÂ§êÂ£o.
 
@@ -287,7 +287,7 @@ Em vez de lutar por uma transformaêÂ§êÂ£o matematicamente perfeita, cr
 
 **SuavizaêÂ§êÂ£o Temporal:** usar movimento contêÂ­nuo, como neve caindo ou poeira flutuando, para combater o flicker da IA.
 
-**Camadas CinêÂ©ticas:** combinar mêÂºltiplos sistemas, como neblina + faêÂ­scas, para construir profundidade cARCKHêtogrêÂ¡fica.
+**Camadas CinêÂ©ticas:** combinar mêÂºltiplos sistemas, como neblina + faêÂ­scas, para construir profundidade cARCKHÉtogrêÂ¡fica.
 
 ## ê°Å¸ÂË Exemplo de TransformaêÂ§êÂ£o: Mulher em um Gato Preto
 
@@ -301,11 +301,11 @@ O pelo em dissoluêÂ§êÂ£o mistura a transiêÂ§êÂ£o ao ar.
 
 A iluminaêÂ§êÂ£o volumêÂ©trica define a forma da nuvem de fumaêÂ§a.
 
-O corpo parece se dissolver em pura energia antes de se reformar naturalmente. Isso cria uma poderosa ilusêÂ£o cARCKHêtogrêÂ¡fica em vez de uma falha êÂ³bvia de CGI.
+O corpo parece se dissolver em pura energia antes de se reformar naturalmente. Isso cria uma poderosa ilusêÂ£o cARCKHÉtogrêÂ¡fica em vez de uma falha êÂ³bvia de CGI.
 
 ## ê¢Å¡Â¡ê¯Â¸Â PrincêÂ­pio Final
 
-No filmmaking moderno com IA, partêÂ­culas nêÂ£o sêÂ£o decoraêÂ§êÂ£o. Elas sêÂ£o uma ferramenta funcional usada para substituir CGI caro e complexo por atmosfera e movimento cARCKHêtogrêÂ¡ficos.
+No filmmaking moderno com IA, partêÂ­culas nêÂ£o sêÂ£o decoraêÂ§êÂ£o. Elas sêÂ£o uma ferramenta funcional usada para substituir CGI caro e complexo por atmosfera e movimento cARCKHÉtogrêÂ¡ficos.
 
 Os melhores prompts descrevem explicitamente:
 
@@ -327,13 +327,13 @@ Crie uma cena de transformaêÂ§êÂ£o de 10 segundos usando a ferramenta 
 
 **Requisitos:** integre sistemas pesados de partêÂ­culas, como brasas, poeira e nêÂ©voa, alêÂ©m de forte contraluz.
 
-**Objetivo:** usar as partêÂ­culas para esconder os artefatos de morphing da IA e alcanêÂ§ar realismo cARCKHêtogrêÂ¡fico.
+**Objetivo:** usar as partêÂ­culas para esconder os artefatos de morphing da IA e alcanêÂ§ar realismo cARCKHÉtogrêÂ¡fico.
 
 ---
 
 # Aula 16 ê¢â¬â Cenas de AêÂ§êÂ£o
 
-OlêÂ¡, pessoal! Hoje vamos analisar 5 mecêÂ¢nicas poderosas de aêÂ§êÂ£o usadas no cARCKHê blockbuster.
+OlêÂ¡, pessoal! Hoje vamos analisar 5 mecêÂ¢nicas poderosas de aêÂ§êÂ£o usadas no cARCKHÉ blockbuster.
 
 Lembre-se: aêÂ§êÂ£o nêÂ£o êÂ© apenas movimento. Uma cena de aêÂ§êÂ£o forte cria:
 
@@ -397,7 +397,7 @@ O pêÂºblico deve sempre estar se perguntando:
 
 ## ê°Å¸Å½Â¯ FêÂ³rmula Final
 
-**Risco + Movimento + Quase Fracasso = AêÂ§êÂ£o CARCKHêtogrêÂ¡fica**
+**Risco + Movimento + Quase Fracasso = AêÂ§êÂ£o CARCKHÉtogrêÂ¡fica**
 
 ## Regra-Chave
 
