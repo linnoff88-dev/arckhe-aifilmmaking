@@ -19,7 +19,7 @@ estamos aprendendo a pensar como um diretor de fotografia e diretor de cinema.
 👉 Seedance = ferramenta  
 👉 Você = diretor
 
-## 🔥 O QUE TORNA ALGO CARCKHÉ AITOGRÁFICO
+## 🔥 O QUE TORNA ALGO Cinema AITOGRÁFICO
 
 4 elementos-chave:
 

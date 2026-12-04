@@ -1,347 +1,76 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>5.6 Integration with Luma and Runway | AI FILMMAKING</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#2DD4BF', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
-  </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<style>
-    body { font-family: 'Inter', sans-serif; }
-    .dark body { background-color: #111827; }
-    html:not(.dark) body { background-color: #f8fafc; }
-    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
-    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
-    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
-    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-    html:not(.dark) .text-neutral-100 { color: #111827; }
-    html:not(.dark) .text-neutral-300 { color: #4b5563; }
-    html:not(.dark) .text-neutral-400 { color: #6b7280; }
-    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
-    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
-    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    html:not(.dark) .text-amber-400 { color: #6C67BD; }
-    html:not(.dark) .text-orange-400 { color: #c2410c; }
-    html:not(.dark) .text-rose-400 { color: #9f1239; }
-    html:not(.dark) .text-blue-400 { color: #2563eb; }
-    html:not(.dark) .text-teal-400 { color: #0d9488; }
-    html:not(.dark) .text-emerald-400 { color: #059669; }
-    html:not(.dark) .text-purple-400 { color: #7c3aed; }
-    html:not(.dark) .text-red-400 { color: #b91c1c; }
-    html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13,148,136,.12); }
-    html:not(.dark) .bg-teal-500\/10 { background-color: rgba(13,148,136,.08); }
-    html:not(.dark) .border-teal-500\/30 { border-color: rgba(13,148,136,.25); }
-    html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,.08); }
-    html:not(.dark) .hover\:bg-orange-500\/10:hover { background-color: rgba(234,88,12,.08); }
-    html:not(.dark) .hover\:bg-rose-500\/10:hover { background-color: rgba(225,29,72,.08); }
-    html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37,99,235,.08); }
-    html:not(.dark) .hover\:bg-teal-500\/10:hover { background-color: rgba(13,148,136,.08); }
-    html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,.08); }
-    html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,.08); }
-    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #0f766e; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(15,118,110,.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(15,118,110,.25); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
-    html:not(.dark) svg[role="img"] { filter: saturate(.82) brightness(.96); }
-    .dark .border-dark-600 { border-color: #374151; }
-    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-5-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha5/modulo-5-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<!-- NAV -->
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-4">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">ðŸŽ¬</span><span class="font-bold text-lg hidden sm:inline">AI FILMMAKING</span></a>
-<span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</div>
-<div class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto">
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors whitespace-nowrap" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-orange-400 hover:bg-orange-500/10 transition-colors whitespace-nowrap" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pre-production</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors whitespace-nowrap" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Performance</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors whitespace-nowrap" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">CARCKHÉtography</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10 whitespace-nowrap" href="index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Visual AI</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors whitespace-nowrap" href="../trilha6/index.html"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Post-production</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors whitespace-nowrap" href="../trilha7/index.html"><span class="sm:hidden">T7</span><span class="hidden sm:inline">Career</span></a>
-<button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<!-- BREADCRUMB -->
-<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-<div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-teal-400" href="../../index.html">Beginning</a><span>/</span>
-<a class="hover:text-teal-400" href="index.html">Track 5</a><span>/</span>
-<span class="text-teal-400">Module 5.6</span>
-</div>
-</nav>
-<!-- HEADER -->
-<header class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MODULE 5.6</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¬ Integration with Luma and Runway</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Creating films with Luma AIâ€™s Uni-1 is no longer just about generating images or videosâ€”itâ€™s a creative filmmaking environment where you act as a director, not a prompt engineer. You donâ€™t write commands: you talk, describe, and direct.</p>
-<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">6</div><div class="text-xs text-neutral-400">Topics</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">45</div><div class="text-xs text-neutral-400">Minutes</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Advanced</div><div class="text-xs text-neutral-400">Level</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
-</div>
-</div>
-</header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-<!-- Tê“PICO 1 -->
-<section class="mb-16" id="topico-1">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ðŸ§¬ Uni-1 &amp; Unified Intelligence</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Uni-1 uses a Unified Intelligence system that <strong class="text-teal-400">remembers your project context</strong> â€” so your film remains visually and narratively consistent.</p>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-<div class="bg-dark-800 rounded-xl border border-teal-500/30 p-6">
-<div class="text-3xl mb-3">ðŸ”</div>
-<h4 class="font-bold text-teal-400 mb-2">Without switching tools</h4>
-<p class="text-sm text-neutral-300">Stop switching between apps in the middle of the process.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-teal-500/30 p-6">
-<div class="text-3xl mb-3">ðŸ‘¥</div>
-<h4 class="font-bold text-teal-400 mb-2">Consistent Characters</h4>
-<p class="text-sm text-neutral-300">Same identity preserved across shots.</p>
-</div>
-<div class="bg-dark-800 rounded-xl border border-teal-500/30 p-6">
-<div class="text-3xl mb-3">ðŸŽ¨</div>
-<h4 class="font-bold text-teal-400 mb-2">Stable style and tone</h4>
-<p class="text-sm text-neutral-300">Lighting, style, and tone kept consistent.</p>
-</div>
-</div>
-<div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¥</span> Why it works for filmmaking</h3>
-<p class="text-neutral-300">You donâ€™t write commands. <strong>You converse, describe, and direct.</strong> AI acts as your creative partner, not as a tool that needs exact keywords.</p>
-</div>
-</section>
-<!-- Tê“PICO 2 -->
-<section class="mb-16" id="topico-2">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ðŸ’¬ Conversation vs. Prompt</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">The difference is fundamental: AI understands <strong class="text-teal-400">intent, not just keywords</strong>.</p>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">âœ— Prompt engineering</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Stacked keywords</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Context lost with each generation</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Technical mindset, not creative</span></li>
-</ul>
-</div>
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">âœ“ Direction in conversation</h4>
-<ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Describes and refines naturally</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>AI remembers context between steps</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>You stay in creative mode</span></li>
-</ul>
-</div>
-</div>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mt-6">
-<p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Natural refinement:</p>
-<p class="text-neutral-300 italic">"Keep everything the same, just add a cowboy on the left..."</p>
-</div>
-</section>
-<!-- Tê“PICO 3 -->
-<section class="mb-16" id="topico-3">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ§ Step 1 â€” Create the Character Sheet</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Ask for a complete character sheet to ensure consistency. Iteration is essentialâ€”the AI may start with just one view first.</p>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Example:</p>
-<p class="text-neutral-300 italic">"Hey, let's create our main character... cARCKHÉtic, photorealistic cowboy... early 40s... rugged appearance... full-body character sheet with front, side, and back views... same face, same clothes..."</p>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Tip</h3>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>AI can start with just one view first</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>Guide step by stepâ€”the iteration is essential</span></li>
-</ul>
-</div>
-</section>
-<!-- Tê“PICO 4 -->
-<section class="mb-16" id="topico-4">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸŽ¬ Step 2 â€” Direct the CARCKHÉtic Shot</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Now think like a director. You control camera movement, composition, lighting, and emotion.</p>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Example:</p>
-<p class="text-neutral-300 italic">"Give me an ultra-wide drone shot... overhead view of golden hills... descending to the cowboy riding at full speed... jumping between cliffs..."</p>
-</div>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“·</div><div class="text-xs text-neutral-400">Camera movement</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§©</div><div class="text-xs text-neutral-400">Composition</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¡</div><div class="text-xs text-neutral-400">Lighting</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â¤ï¸</div><div class="text-xs text-neutral-400">Emotion</div></div>
-</div>
-</section>
-<!-- Tê“PICO 5 -->
-<section class="mb-16" id="topico-5">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸš€ Step 3 â€” Animate &amp; Compare Kling vs Ray</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Bring the scene to life, then refine it. You can compare results â€” for example, <strong class="text-teal-400">Kling vs Ray 3.14</strong> â€” and choose what best fits your vision.</p>
-<div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Example:</p>
-<p class="text-neutral-300 italic mb-3">"Make the camera feel like a fast drone... circling the rider... high energy... realistic movement..."</p>
-<p class="text-sm text-neutral-400 mb-2">Then refine:</p>
-<ul class="space-y-1 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span>"Make the jump more realistic"</span></li>
-<li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span>"Improve the cARCKHÉtic flow"</span></li>
-</ul>
-</div>
-<div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="The same shot is generated in Kling and Ray, and you choose which one fits your vision" class="w-full h-auto" role="img" viewbox="0 0 1000 150">
-<defs>
-<lineargradient id="m56-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2dd4bf"></stop><stop offset="1" stop-color="#14b8a6"></stop></lineargradient>
-<pattern height="32" id="m56-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.1" r="1.3"></circle></pattern>
-<marker id="m56-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker>
-</defs>
-<rect fill="url(#m56-grid)" height="150" width="1000" x="0" y="0"></rect>
-<rect fill="#0c1f1c" height="40" rx="10" stroke="url(#m56-grad)" stroke-width="2" width="180" x="40" y="55"></rect>
-<text fill="#2dd4bf" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="130" y="80">Directed shot</text>
-<g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-<g><rect fill="#0e1b26" height="40" rx="10" stroke="#697B93" stroke-width="2" width="180" x="440" y="20"></rect><text fill="#bfe6ff" text-anchor="middle" x="530" y="45">Kling</text></g>
-<g><rect fill="#0e1b26" height="40" rx="10" stroke="#697B93" stroke-width="2" width="180" x="440" y="90"></rect><text fill="#bfe6ff" text-anchor="middle" x="530" y="115">Ray 3.14</text></g>
-</g>
-<g fill="none" opacity="0.6" stroke="#2dd4bf" stroke-width="2">
-<path d="M220,75 C330,75 360,40 440,40" marker-end="url(#m56-ah)"></path>
-<path d="M220,75 C330,75 360,110 440,110" marker-end="url(#m56-ah)"></path>
-</g>
-<g fill="none" opacity="0.5" stroke="#14b8a6" stroke-width="1.8">
-<path d="M620,40 C730,40 770,75 820,75"></path>
-<path d="M620,110 C730,110 770,75 820,75"></path>
-</g>
-<rect fill="#0c1f1c" height="40" rx="10" stroke="url(#m56-grad)" stroke-width="2" width="160" x="820" y="55"></rect>
-<text fill="#2dd4bf" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="900" y="80">You choose</text>
-</svg>
-</div>
-</section>
-<!-- Tê“PICO 6 -->
-<section class="mb-16" id="topico-6">
-<div class="flex items-center space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ¤ Direct Your Creative Partner</h2>
-</div>
-<p class="text-neutral-300 mb-6 leading-relaxed">When you speak naturally, three things happenâ€”and thatâ€™s why this approach works:</p>
-<div class="space-y-4 mb-6">
-<div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold mb-1">AI understands intent</h4><p class="text-neutral-300 text-sm">Not just keywords â€” the meaning behind the request.</p></div>
-</div>
-<div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold mb-1">It remembers the context</h4><p class="text-neutral-300 text-sm">Coherence is maintained across the project stages.</p></div>
-</div>
-<div class="flex items-start space-x-4">
-<div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold mb-1">You stay creative</h4><p class="text-neutral-300 text-sm">The mindset is about direction, not syntax.</p></div>
-</div>
-</div>
-<div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸ‘‰</span> The central point</h3>
-<p class="text-neutral-300">Youâ€™re not just creating prompts. <strong>You are directing your creative partner:</strong> character sheet â†’ direct the shot â†’ animate.</p>
-</div>
-</section>
-<!-- TAREFA -->
-<section class="mb-12">
-<div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-<h2 class="text-xl font-bold text-primary mb-4 flex items-center"><span class="mr-2">ðŸ“</span> Task â€” Three Steps with the Assistant</h2>
-<p class="text-neutral-300 mb-4">Do these three things with the assistant (Luma Uni-1):</p>
-<ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">1ï¸âƒ£</span><span>Create your character sheet</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">2ï¸âƒ£</span><span>Generate a cARCKHÉtic shot</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">3ï¸âƒ£</span><span>Animate the shot</span></li>
-</ul>
-</div>
-</section>
-<!-- RESUMO -->
-<section class="mb-12">
-<div class="bg-gradient-to-br from-teal-900/40 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ“Œ</span> Module Summary</h2>
-<div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Uni-1</strong><span class="text-neutral-400"> â€” Unified Intelligence that remembers the project context.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Conversation, not prompts</strong><span class="text-neutral-400"> â€” AI understands intent, not keywords.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">3-step flow</strong><span class="text-neutral-400"> â€” profile â†’ direct the shot â†’ animate.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Compare models</strong><span class="text-neutral-400"> â€” Kling vs Ray; direct your creative partner.</span></div></div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-teal-400 mb-2">Next Track:</h3>
-<p class="text-neutral-300">Track 6 â€” Sound, Editing, and Post-Production</p>
-</div>
-<div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to Track</a>
-<a class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors" href="../trilha6/index.html">Track 6 â†’</a>
-</div>
-</div>
-</section>
-</main>
-<footer class="border-t border-dark-600 py-8 mt-8">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ðŸŽ¬ AI FILMMAKING â€” 2026 Â· <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a></p>
-</div>
-</footer>
-<script>
-    const themeToggle=document.getElementById('theme-toggle'),dIcon=document.getElementById('theme-toggle-dark-icon'),lIcon=document.getElementById('theme-toggle-light-icon'),html=document.documentElement;
+<!DOCTYPE html> <html class="dark" lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>5.6 Integration with Luma and Runway | AI FILMMAKING</title> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+      primary: '#2DD4BF', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#111827}html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}html:not(.dark) .text-amber-400{color:#6c67bd}html:not(.dark) .text-orange-400{color:#c2410c}html:not(.dark) .text-rose-400{color:#9f1239}html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .text-teal-400{color:#0d9488}html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .text-purple-400{color:#7c3aed}html:not(.dark) .text-red-400{color:#b91c1c}html:not(.dark) .bg-teal-500\/20{background-color:rgba(13,148,136,.12)}html:not(.dark) .bg-teal-500\/10{background-color:rgba(13,148,136,.08)}html:not(.dark) .border-teal-500\/30{border-color:rgba(13,148,136,.25)}html:not(.dark) .hover\:bg-amber-500\/10:hover{background-color:rgba(217,119,6,.08)}html:not(.dark) .hover\:bg-orange-500\/10:hover{background-color:rgba(234,88,12,.08)}html:not(.dark) .hover\:bg-rose-500\/10:hover{background-color:rgba(225,29,72,.08)}html:not(.dark) .hover\:bg-blue-500\/10:hover{background-color:rgba(37,99,235,.08)}html:not(.dark) .hover\:bg-teal-500\/10:hover{background-color:rgba(13,148,136,.08)}html:not(.dark) .hover\:bg-emerald-500\/10:hover{background-color:rgba(5,150,105,.08)}html:not(.dark) .hover\:bg-purple-500\/10:hover{background-color:rgba(124,58,237,.08)}html:not(.dark) [class*=bg-gradient-to]{background-image:none!important}html:not(.dark) .text-primary{color:#0f766e}html:not(.dark) .bg-primary\/10{background-color:rgba(15,118,110,.08)}html:not(.dark) .border-primary\/30{border-color:rgba(15,118,110,.25)}html:not(.dark) .text-sky-400{color:#697b93}html:not(.dark) .text-yellow-400{color:#6c67bd}html:not(.dark) .hover\:text-sky-300:hover{color:#697b93}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}html:not(.dark) svg[role=img]{filter:saturate(.82) brightness(.96)}.dark .border-dark-600{border-color:#374151}.dark .divide-dark-600>:not([hidden])~:not([hidden]){border-color:#374151}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-5-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">EN</a><a href="../../../es/curso/trilha5/modulo-5-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14"> <div class="flex items-center space-x-4"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">ðŸŽ¬</span><span class="font-bold text-lg hidden sm:inline">AI FILMMAKING</span></a> <span class="text-neutral-600">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </div> <div class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto"> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors whitespace-nowrap" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span></a> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-orange-400 hover:bg-orange-500/10 transition-colors whitespace-nowrap" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Pre-production</span></a> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors whitespace-nowrap" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Performance</span></a> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors whitespace-nowrap" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Cinematography</span></a> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10 whitespace-nowrap" href="index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Visual AI</span></a> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors whitespace-nowrap" href="../trilha6/index.html"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Post-production</span></a> <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors whitespace-nowrap" href="../trilha7/index.html"><span class="sm:hidden">T7</span><span class="hidden sm:inline">Career</span></a> <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg> </button> </div> </div> </div> </nav> <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4"> <div class="flex items-center space-x-2 text-sm text-neutral-400"> <a class="hover:text-teal-400" href="../../index.html">Beginning</a><span>/</span> <a class="hover:text-teal-400" href="index.html">Track 5</a><span>/</span> <span class="text-teal-400">Module 5.6</span> </div> </nav> <header class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MODULE 5.6</span> <h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¬ Integration with Luma and Runway</h1> <p class="text-lg text-neutral-400 max-w-3xl">Creating films with Luma AIâ€™s Uni-1 is no longer just about generating images or videosâ€”itâ€™s a creative filmmaking environment where you act as a director, not a prompt engineer. You donâ€™t write commands: you talk, describe, and direct.</p> <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl"> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">6</div><div class="text-xs text-neutral-400">Topics</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">45</div><div class="text-xs text-neutral-400">Minutes</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Advanced</div><div class="text-xs text-neutral-400">Level</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div> </div> </div> </header> <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <section class="mb-16" id="topico-1"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span> <h2 class="text-2xl font-bold">ðŸ§¬ Uni-1 &amp; Unified Intelligence</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed">Uni-1 uses a Unified Intelligence system that <strong class="text-teal-400">remembers your project context</strong> â€” so your film remains visually and narratively consistent.</p> <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6"> <div class="bg-dark-800 rounded-xl border border-teal-500/30 p-6"> <div class="text-3xl mb-3">ðŸ”</div> <h4 class="font-bold text-teal-400 mb-2">Without switching tools</h4> <p class="text-sm text-neutral-300">Stop switching between apps in the middle of the process.</p> </div> <div class="bg-dark-800 rounded-xl border border-teal-500/30 p-6"> <div class="text-3xl mb-3">ðŸ‘¥</div> <h4 class="font-bold text-teal-400 mb-2">Consistent Characters</h4> <p class="text-sm text-neutral-300">Same identity preserved across shots.</p> </div> <div class="bg-dark-800 rounded-xl border border-teal-500/30 p-6"> <div class="text-3xl mb-3">ðŸŽ¨</div> <h4 class="font-bold text-teal-400 mb-2">Stable style and tone</h4> <p class="text-sm text-neutral-300">Lighting, style, and tone kept consistent.</p> </div> </div> <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6"> <h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸŽ¥</span> Why it works for filmmaking</h3> <p class="text-neutral-300">You donâ€™t write commands. <strong>You converse, describe, and direct.</strong> AI acts as your creative partner, not as a tool that needs exact keywords.</p> </div> </section> <section class="mb-16" id="topico-2"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span> <h2 class="text-2xl font-bold">ðŸ’¬ Conversation vs. Prompt</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed">The difference is fundamental: AI understands <strong class="text-teal-400">intent, not just keywords</strong>.</p> <div class="grid grid-cols-1 md:grid-cols-2 gap-6"> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"> <h4 class="font-bold text-red-400 mb-4">âœ— Prompt engineering</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Stacked keywords</span></li> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Context lost with each generation</span></li> <li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Technical mindset, not creative</span></li> </ul> </div> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"> <h4 class="font-bold text-emerald-400 mb-4">âœ“ Direction in conversation</h4> <ul class="space-y-3 text-neutral-300"> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Describes and refines naturally</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>AI remembers context between steps</span></li> <li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>You stay in creative mode</span></li> </ul> </div> </div> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mt-6"> <p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Natural refinement:</p> <p class="text-neutral-300 italic">"Keep everything the same, just add a cowboy on the left..."</p> </div> </section> <section class="mb-16" id="topico-3"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span> <h2 class="text-2xl font-bold">ðŸ§ Step 1 â€” Create the Character Sheet</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed">Ask for a complete character sheet to ensure consistency. Iteration is essentialâ€”the AI may start with just one view first.</p> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6"> <p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Example:</p> <p class="text-neutral-300 italic">"Hey, let's create our main character... cinematic, photorealistic cowboy... early 40s... rugged appearance... full-body character sheet with front, side, and back views... same face, same clothes..."</p> </div> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6"> <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">âš ï¸</span> Tip</h3> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>AI can start with just one view first</span></li> <li class="flex items-start space-x-2"><span class="text-primary mt-1">â€¢</span><span>Guide step by stepâ€”the iteration is essential</span></li> </ul> </div> </section> <section class="mb-16" id="topico-4"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span> <h2 class="text-2xl font-bold">ðŸŽ¬ Step 2 â€” Direct the Cinematic Shot</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed">Now think like a director. You control camera movement, composition, lighting, and emotion.</p> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6"> <p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Example:</p> <p class="text-neutral-300 italic">"Give me an ultra-wide drone shot... overhead view of golden hills... descending to the cowboy riding at full speed... jumping between cliffs..."</p> </div> <div class="grid grid-cols-2 sm:grid-cols-4 gap-3"> <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ“·</div><div class="text-xs text-neutral-400">Camera movement</div></div> <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ§©</div><div class="text-xs text-neutral-400">Composition</div></div> <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¡</div><div class="text-xs text-neutral-400">Lighting</div></div> <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">â¤ï¸</div><div class="text-xs text-neutral-400">Emotion</div></div> </div> </section> <section class="mb-16" id="topico-5"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span> <h2 class="text-2xl font-bold">ðŸš€ Step 3 â€” Animate &amp; Compare Kling vs Ray</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed">Bring the scene to life, then refine it. You can compare results â€” for example, <strong class="text-teal-400">Kling vs Ray 3.14</strong> â€” and choose what best fits your vision.</p> <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6"> <p class="text-sm text-neutral-400 mb-2">ðŸ’¬ Example:</p> <p class="text-neutral-300 italic mb-3">"Make the camera feel like a fast drone... circling the rider... high energy... realistic movement..."</p> <p class="text-sm text-neutral-400 mb-2">Then refine:</p> <ul class="space-y-1 text-neutral-300 text-sm"> <li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span>"Make the jump more realistic"</span></li> <li class="flex items-start space-x-2"><span class="text-teal-400 mt-1">â€¢</span><span>"Improve the cinematic flow"</span></li> </ul> </div> <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden"> <svg aria-label="The same shot is generated in Kling and Ray, and you choose which one fits your vision" class="w-full h-auto" role="img" viewbox="0 0 1000 150"> <defs> <lineargradient id="m56-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2dd4bf"></stop><stop offset="1" stop-color="#14b8a6"></stop></lineargradient> <pattern height="32" id="m56-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#14b8a6" opacity="0.1" r="1.3"></circle></pattern> <marker id="m56-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#2dd4bf"></path></marker> </defs> <rect fill="url(#m56-grid)" height="150" width="1000" x="0" y="0"></rect> <rect fill="#0c1f1c" height="40" rx="10" stroke="url(#m56-grad)" stroke-width="2" width="180" x="40" y="55"></rect> <text fill="#2dd4bf" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="130" y="80">Directed shot</text> <g font-family="Inter,sans-serif" font-size="13" font-weight="600"> <g><rect fill="#0e1b26" height="40" rx="10" stroke="#697B93" stroke-width="2" width="180" x="440" y="20"></rect><text fill="#bfe6ff" text-anchor="middle" x="530" y="45">Kling</text></g> <g><rect fill="#0e1b26" height="40" rx="10" stroke="#697B93" stroke-width="2" width="180" x="440" y="90"></rect><text fill="#bfe6ff" text-anchor="middle" x="530" y="115">Ray 3.14</text></g> </g> <g fill="none" opacity="0.6" stroke="#2dd4bf" stroke-width="2"> <path d="M220,75 C330,75 360,40 440,40" marker-end="url(#m56-ah)"></path> <path d="M220,75 C330,75 360,110 440,110" marker-end="url(#m56-ah)"></path> </g> <g fill="none" opacity="0.5" stroke="#14b8a6" stroke-width="1.8"> <path d="M620,40 C730,40 770,75 820,75"></path> <path d="M620,110 C730,110 770,75 820,75"></path> </g> <rect fill="#0c1f1c" height="40" rx="10" stroke="url(#m56-grad)" stroke-width="2" width="160" x="820" y="55"></rect> <text fill="#2dd4bf" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="900" y="80">You choose</text> </svg> </div> </section> <section class="mb-16" id="topico-6"> <div class="flex items-center space-x-4 mb-6"> <span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span> <h2 class="text-2xl font-bold">ðŸ¤ Direct Your Creative Partner</h2> </div> <p class="text-neutral-300 mb-6 leading-relaxed">When you speak naturally, three things happenâ€”and thatâ€™s why this approach works:</p> <div class="space-y-4 mb-6"> <div class="flex items-start space-x-4"> <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">1</span></div> <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold mb-1">AI understands intent</h4><p class="text-neutral-300 text-sm">Not just keywords â€” the meaning behind the request.</p></div> </div> <div class="flex items-start space-x-4"> <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">2</span></div> <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold mb-1">It remembers the context</h4><p class="text-neutral-300 text-sm">Coherence is maintained across the project stages.</p></div> </div> <div class="flex items-start space-x-4"> <div class="flex-shrink-0 w-12 h-12 rounded-full bg-teal-500/20 flex items-center justify-center"><span class="text-teal-400 font-bold">3</span></div> <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600"><h4 class="font-semibold mb-1">You stay creative</h4><p class="text-neutral-300 text-sm">The mindset is about direction, not syntax.</p></div> </div> </div> <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6"> <h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ðŸ‘‰</span> The central point</h3> <p class="text-neutral-300">Youâ€™re not just creating prompts. <strong>You are directing your creative partner:</strong> character sheet â†’ direct the shot â†’ animate.</p> </div> </section> <section class="mb-12"> <div class="bg-primary/10 rounded-xl border border-primary/30 p-6"> <h2 class="text-xl font-bold text-primary mb-4 flex items-center"><span class="mr-2">ðŸ“</span> Task â€” Three Steps with the Assistant</h2> <p class="text-neutral-300 mb-4">Do these three things with the assistant (Luma Uni-1):</p> <ul class="space-y-2 text-neutral-300"> <li class="flex items-start space-x-2"><span class="text-primary mt-1">1ï¸âƒ£</span><span>Create your character sheet</span></li> <li class="flex items-start space-x-2"><span class="text-primary mt-1">2ï¸âƒ£</span><span>Generate a cinematic shot</span></li> <li class="flex items-start space-x-2"><span class="text-primary mt-1">3ï¸âƒ£</span><span>Animate the shot</span></li> </ul> </div> </section> <section class="mb-12"> <div class="bg-gradient-to-br from-teal-900/40 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-8"> <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ“Œ</span> Module Summary</h2> <div class="space-y-4 mb-8"> <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Uni-1</strong><span class="text-neutral-400"> â€” Unified Intelligence that remembers the project context.</span></div></div> <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Conversation, not prompts</strong><span class="text-neutral-400"> â€” AI understands intent, not keywords.</span></div></div> <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">3-step flow</strong><span class="text-neutral-400"> â€” profile â†’ direct the shot â†’ animate.</span></div></div> <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">âœ“</span><div><strong class="text-white">Compare models</strong><span class="text-neutral-400"> â€” Kling vs Ray; direct your creative partner.</span></div></div> </div> <div class="bg-dark-800/50 rounded-lg p-4 mb-8"> <h3 class="font-semibold text-teal-400 mb-2">Next Track:</h3> <p class="text-neutral-300">Track 6 â€” Sound, Editing, and Post-Production</p> </div> <div class="flex flex-col sm:flex-row gap-4"> <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to Track</a> <a class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors" href="../trilha6/index.html">Track 6 â†’</a> </div> </div> </section> </main> <footer class="border-t border-dark-600 py-8 mt-8"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"> <p>ðŸŽ¬ AI FILMMAKING â€” 2026 Â· <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a></p> </div> </footer> <script> const themeToggle=document.getElementById('theme-toggle'),dIcon=document.getElementById('theme-toggle-dark-icon'),lIcon=document.getElementById('theme-toggle-light-icon'),html=document.documentElement;
     if(localStorage.getItem('theme')==='light'){html.classList.remove('dark');dIcon.classList.remove('hidden');}else{lIcon.classList.remove('hidden');}
-    themeToggle.addEventListener('click',()=>{dIcon.classList.toggle('hidden');lIcon.classList.toggle('hidden');html.classList.toggle('dark');localStorage.setItem('theme',html.classList.contains('dark')?'dark':'light');});
-  </script>
-</body>
-</html>
+    themeToggle.addEventListener('click',()=>{dIcon.classList.toggle('hidden');lIcon.classList.toggle('hidden');html.classList.toggle('dark');localStorage.setItem('theme',html.classList.contains('dark')?'dark':'light');}); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

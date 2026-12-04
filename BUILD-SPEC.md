@@ -16,10 +16,10 @@
 
 | T | Nome trilha | Cor ARCKHÉ | text / bg / border | Light-mode acento | SVG primário / forte / fill |
 |---|-------------|-----------|--------------------|-------------------|------------------------------|
-| 1 | Fundamentos do CARCKHÉ | amber | `text-amber-400` `bg-amber-500/20` `border-amber-500/30` `from-amber-900/30` | `#92400e` rgb `217,119,6` | `#fbbf24` / `#f59e0b` / `#1f1604` |
+| 1 | Fundamentos do Cinema | amber | `text-amber-400` `bg-amber-500/20` `border-amber-500/30` `from-amber-900/30` | `#92400e` rgb `217,119,6` | `#fbbf24` / `#f59e0b` / `#1f1604` |
 | 2 | Pré-Produção e Roteiro | orange | `text-orange-400` `bg-orange-500/20` `border-orange-500/30` `from-orange-900/30` | `#c2410c` rgb `234,88,12` | `#fb923c` / `#f97316` / `#241405` |
 | 3 | Atuação e Direção | rose | `text-rose-400` `bg-rose-500/20` `border-rose-500/30` `from-rose-900/30` | `#9f1239` rgb `225,29,72` | `#fb7185` / `#f43f5e` / `#2a0f16` |
-| 4 | CARCKHÉtografia e Visual | blue | `text-blue-400` `bg-blue-500/20` `border-blue-500/30` `from-blue-900/30` | `#2563eb` rgb `37,99,235` | `#60a5fa` / `#3b82f6` / `#0e1622` |
+| 4 | Cinematografia e Visual | blue | `text-blue-400` `bg-blue-500/20` `border-blue-500/30` `from-blue-900/30` | `#2563eb` rgb `37,99,235` | `#60a5fa` / `#3b82f6` / `#0e1622` |
 | 5 | IA Visual e Geração | teal | `text-teal-400` `bg-teal-500/20` `border-teal-500/30` `from-teal-900/30` | `#0d9488` rgb `13,148,136` | `#2dd4bf` / `#14b8a6` / `#0c1f1c` |
 | 6 | Som, Edição e Pós-Produção | emerald | `text-emerald-400` `bg-emerald-500/20` `border-emerald-500/30` `from-emerald-900/30` | `#059669` rgb `5,150,105` | `#34d399` / `#10b981` / `#0e2018` |
 | 7 | Produção e Carreira | purple | `text-purple-400` `bg-purple-500/20` `border-purple-500/30` `from-purple-900/30` | `#7c3aed` rgb `124,58,237` | `#c084fc` / `#a855f7` / `#1a1230` |
@@ -29,7 +29,7 @@ Cor secundária dos SVGs = ciano `#697B93` (sempre). Botões "Ver Completo"/CTA 
 ## NAV global (IDÊNTICO em todas as páginas, só muda o caminho e a trilha ativa)
 
 7 botões de trilha. **Mobile** = `T1`..`T7`; **desktop** = label curto:
-`Fundamentos · Pré-Produção · Atuação · CARCKHÉtografia · IA Visual · Pós-Produção · Carreira`.
+`Fundamentos · Pré-Produção · Atuação · Cinematografia · IA Visual · Pós-Produção · Carreira`.
 
 Caminhos relativos:
 - **Landing `index.html`:** logo → `index.html`; trilha N → `curso/trilhaN/index.html`.
@@ -43,14 +43,14 @@ A trilha ATIVA: `text-<cor>-400 bg-<cor>-500/10`. Inativas: `text-neutral-400 ho
 
 Cada módulo real: **6–8 tópicos**, **500–800 linhas**, **≥1 SVG inline** (cor da trilha + ciano), VARIEDADE de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip box, code/mono box quando útil — ex.: YAML, prompts), e termina com **Resumo do Módulo** + nav p/ próximo. Reaproveite os **prompts e exemplos reais** do material (não invente exemplos genéricos). Toda página de módulo inclui um box "ê°Å¸âÂ Tarefa" com o exercício do material-fonte. Tom: direto, prático, confiante (PT-BR).
 
-### Trilha 1 — Fundamentos do CARCKHÉ (amber) · fonte `doc/bloco1.md` (+ `bloco3.md` §1-4)
+### Trilha 1 — Fundamentos do Cinema (amber) · fonte `doc/bloco1.md` (+ `bloco3.md` §1-4)
 - **1-1 A Estrutura do Diretor** — IA executa direção, não cria intenção; o conceito de Âncora (filme=personagem, anúncio=produto, clipe=ritmo); hierarquia e lógica de câmera; as 4 perguntas (por que ângulo/movimento/duração/luz); o conjunto de ferramentas. *(REFERÊNCIA-OURO — já construído)*
 - **1-2 Controle Espacial & Linguagem de Câmera** — movimentos (dolly in, tracking, orbit, pan/tilt); distância/enquadramento (close/médio/aberto); profundidade e paralaxe; estilo (steadycam/handheld/slow-mo); estrutura de prompt `sujeito + ambiente + movimento + estilo`; erro comum (movimentos demais). Img: `ex-samurai-bridge`.
-- **1-3 O Que Torna Algo CARCKHÉtográfico** — clareza + controle; âncora de atenção; espaço negativo; composição (simetria, regra dos terços, ângulo holandês); paleta consistente; checklist final do diretor.
+- **1-3 O Que Torna Algo Cinematográfico** — clareza + controle; âncora de atenção; espaço negativo; composição (simetria, regra dos terços, ângulo holandês); paleta consistente; checklist final do diretor.
 
 ### Trilha 2 — Pré-Produção e Roteiro (orange) · fonte `doc/bloco1.md` (Aula 2) + `doc/bloco3.md` (Aula 7 + PROMPTS)
 - **2-1 Do Roteiro à Cena: o Pipeline** — fluxo Roteiro→Storyboard→Personagem→Figurino→Ambiente→Lista de Planos→Frames; análise do roteiro (o que o público deve sentir); 7 etapas detalhadas. Img: `ex-samurai-bridge`.
-- **2-2 Storyboard Estruturado** — Freepik/Magnific Spaces, fluxo por nós; esboço→render cARCKHÉtográfico; lógica de direção plano a plano; arco narrativo (Espaço→Personagem→Ação→Movimento→Liberação); uso de `@referências`.
+- **2-2 Storyboard Estruturado** — Freepik/Magnific Spaces, fluxo por nós; esboço→render cinematográfico; lógica de direção plano a plano; arco narrativo (Espaço→Personagem→Ação→Movimento→Liberação); uso de `@referências`.
 - **2-3 Personagem, Figurino, Ambiente & Lista de Planos** — com os **PROMPTS COMPLETOS reais** (roteiro 6 planos pós-apocalíptico, ficha de personagem, esboço grade 2x3, storyboard renderizado com travas, lista de planos). Use mono/code boxes para os prompts. Imgs: `ex-postapoc-wide`, `ex-postapoc-handle`.
 
 ### Trilha 3 — Atuação e Direção (rose) · fonte `doc/bloco6.md`
@@ -58,8 +58,8 @@ Cada módulo real: **6–8 tópicos**, **500–800 linhas**, **≥1 SVG inline**
 - **3-2 Performance de Personagem com IA** — 6 mecânicas (motivação antes do movimento, microatuação, timing emocional, linguagem corporal, performance dos olhos, ritmo) + fórmulas de ouro (Aula 17).
 - **3-3 Estrutura de Cena de Diálogo & Planos Emocionais** — 7 mecânicas de diálogo (Aula 19) + 6 mecânicas de planos emocionais (close-up, espaço negativo, push-in, distância, OTS, POV — Aula 18).
 
-### Trilha 4 — CARCKHÉtografia e Visual (blue) · fonte `doc/bloco2.md` + `doc/bloco4.md` (Aula 12) + `doc/bloco3.md` (Aula 9)
-- **4-1 Composição para CARCKHÉ** — pensamento visual (formato=câmera, ambiente=história, luz=emoção, personagem=contradição, cena=sequência); técnicas (diagonal, linhas de condução, terços, espaço negativo, simetria, macro, escala, contraste); composição como sequência no tempo.
+### Trilha 4 — Cinematografia e Visual (blue) · fonte `doc/bloco2.md` + `doc/bloco4.md` (Aula 12) + `doc/bloco3.md` (Aula 9)
+- **4-1 Composição para Cinema** — pensamento visual (formato=câmera, ambiente=história, luz=emoção, personagem=contradição, cena=sequência); técnicas (diagonal, linhas de condução, terços, espaço negativo, simetria, macro, escala, contraste); composição como sequência no tempo.
 - **4-2 Iluminação e Atmosfera** — negative fill, edge contrast, suavidade pela distância, luz motivada, regra 80/20, camadas de atmosfera, contraste de cor, luz dinâmica. Img: `ex-lighting-rim`.
 - **4-3 Profundidade e Estrutura Espacial** — regra das 3 camadas, separação, profundidade de campo, escolha de lente (grande-angular vs tele), paralaxe; profundidade = emoção. Img: `ex-depth-layers`.
 - **4-4 Tamanhos de Plano & Movimento de Câmera** — establishing→ECU (quando/por quê); 25+ movimentos (dolly vs zoom vs dolly zoom, truck, pan, tilt, crane, orbit, arc, whip pan, rack focus, handheld, dutch); guia prático intenção→movimento. Img: `ex-camera-move`.
@@ -73,7 +73,7 @@ Cada módulo real: **6–8 tópicos**, **500–800 linhas**, **≥1 SVG inline**
 - **5-6 Integração com Luma e Runway** — Uni-1 (inteligência unificada, conversa em vez de prompt); fluxo: ficha de personagem → dirigir plano → animar; comparar modelos (Kling vs Ray); dirigir o parceiro criativo.
 
 ### Trilha 6 — Som, Edição e Pós-Produção (emerald) · fonte `doc/bloco4.md` (Aula 11) + `doc/bloco5.md` (Aula 16)
-- **6-1 Edição CARCKHÉtográfica: Tipos de Corte** — jump, match, cut on action, cross cutting, double, fast cutting; "edição é a relação entre planos"; gerar→assistir→analisar o corte. *(REAL)*
+- **6-1 Edição Cinematográfica: Tipos de Corte** — jump, match, cut on action, cross cutting, double, fast cutting; "edição é a relação entre planos"; gerar→assistir→analisar o corte. *(REAL)*
 - **6-2 Cenas de Ação: 5 Mecânicas** — transformação voadora, perseguição urbana, capotamento, fuga com parkour, resgate na ponte; fórmula Risco+Movimento+Quase Fracasso. Img: `ex-slowmo-action`. *(REAL)*
 - **EM CONSTRUÇÃO (só cards, sem página):** 6-3 Design de Som & Foley · 6-4 Trilha & Música · 6-5 Color Grading · 6-6 Mixagem & Masterização
 
@@ -89,7 +89,7 @@ Cada módulo real: **6–8 tópicos**, **500–800 linhas**, **≥1 SVG inline**
 <figure class="mb-6 rounded-xl overflow-hidden border border-dark-600">
   <img src="../../assets/ex-NOME.png" alt="DESCRIÇÃO" loading="lazy" class="w-full h-auto"
        onerror="this.closest('figure').style.display='none'">
-  <figcaption class="text-xs text-neutral-500 px-4 py-2 bg-dark-800">Exemplo cARCKHÉtográfico — gerado com IA (flux2-klein) · ilustrativo</figcaption>
+  <figcaption class="text-xs text-neutral-500 px-4 py-2 bg-dark-800">Exemplo cinematográfico — gerado com IA (flux2-klein) · ilustrativo</figcaption>
 </figure>
 ```
 

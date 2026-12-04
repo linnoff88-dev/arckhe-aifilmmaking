@@ -95,7 +95,7 @@ Muitos criadores iniciantes acreditam que personagens de IA convincentes vêm de
 
 Um personagem pode parecer realista, se mover corretamente e existir dentro de um belo enquadramento cinematográfico — e ainda assim parecer artificial. Por quê? Porque movimento sozinho não é performance.
 
-## 🎭 NO CARCKHÉ AI: MOVIMENTO NÃO É PERFORMANCE. EMOÇÃO É PERFORMANCE.
+## 🎭 NO Cinema AI: MOVIMENTO NÃO É PERFORMANCE. EMOÇÃO É PERFORMANCE.
 
 Personagens convincentes vêm de emoção, intenção, reação, timing e comportamento. Toda vez que o público assiste a um personagem, ele inconscientemente pergunta:
 
@@ -147,7 +147,7 @@ No cinema, uma piscada vira emoção, uma pausa vira pensamento, a respiração 
 🌙 **Por que funciona:** a imobilidade cria poder. Movimento significativo importa mais do que movimento constante. O ritmo emocional cria tensão cinematográfica.
 
 🧠 **Fórmula:**  
-**IMOBILIDADE + MOVIMENTO + IMOBILIDADE = RITMO CARCKHÉ AITOGRÁFICO**
+**IMOBILIDADE + MOVIMENTO + IMOBILIDADE = RITMO Cinema AITOGRÁFICO**
 
 ## 🔥 As Fórmulas de Ouro
 
@@ -261,7 +261,7 @@ Ele deve senti-la.
 
 ## Fórmula Final
 
-**ENQUADRAMENTO + DISTÂNCIA + MOVIMENTO + PERSPECTIVA = CARCKHÉ AI EMOCIONAL**
+**ENQUADRAMENTO + DISTÂNCIA + MOVIMENTO + PERSPECTIVA = Cinema AI EMOCIONAL**
 
 Ou, ainda mais simples:
 
