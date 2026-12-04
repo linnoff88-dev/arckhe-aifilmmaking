@@ -2,14 +2,13 @@
 
 <html class="dark" lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>2.1 Del guion a la escena: el pipeline | AI FILMMAKING</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -26,7 +25,7 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    html:not(.dark) .text-amber-400 { color: #6C67BD; }
+    html:not(.dark) .text-amber-400 { color: #92400e; }
     html:not(.dark) .text-orange-400 { color: #c2410c; }
     html:not(.dark) .text-rose-400 { color: #9f1239; }
     html:not(.dark) .text-blue-400 { color: #2563eb; }
@@ -44,64 +43,35 @@
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,.08); }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,.08); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-primary { color: #a16207; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,.08); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161,98,7,.25); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
     html:not(.dark) svg[role="img"] { filter: saturate(.82) brightness(.96); }
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-aifilmmaking/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+  </style>
+<link href="https://inematds.github.io/aifilmmaking/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/aifilmmaking/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/aifilmmaking/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <!-- NAV -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">ê°Å¸Å½Â¬</span><span class="font-bold text-lg hidden sm:inline">AI FILMMAKING</span></a>
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🎬</span><span class="font-bold text-lg hidden sm:inline">AI FILMMAKING</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-aifilmmaking" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto">
 <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors whitespace-nowrap" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-orange-400 bg-orange-500/10 whitespace-nowrap" href="index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">PreproducciêÂ³n</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors whitespace-nowrap" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">ActuaciêÂ³n</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors whitespace-nowrap" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">CARCKHÉtografêÂ­a</span></a>
+<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-orange-400 bg-orange-500/10 whitespace-nowrap" href="index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Preproducción</span></a>
+<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors whitespace-nowrap" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Actuación</span></a>
+<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors whitespace-nowrap" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Cinematografía</span></a>
 <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors whitespace-nowrap" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">IA visual</span></a>
-<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors whitespace-nowrap" href="../trilha6/index.html"><span class="sm:hidden">T6</span><span class="hidden sm:inline">PosproducciêÂ³n</span></a>
+<a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors whitespace-nowrap" href="../trilha6/index.html"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Posproducción</span></a>
 <a class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors whitespace-nowrap" href="../trilha7/index.html"><span class="sm:hidden">T7</span><span class="hidden sm:inline">Carrera</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -116,29 +86,29 @@
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-orange-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-orange-400" href="index.html">Ruta 2</a><span>/</span>
-<span class="text-orange-400">MêÂ³dulo 2.1</span>
+<span class="text-orange-400">Módulo 2.1</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-orange-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-orange-500/20 text-orange-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ Del guion a la escena: el pipeline</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">En el cine profesional, cada escena empieza mucho antes de que la cêÂ¡mara grabe. AquêÂ­ replicarêÂ¡s un pipeline real de preproducciêÂ³n con IA: desde la interpretaciêÂ³n del guion hasta los frames cARCKHÉtogrêÂ¡ficos finales, haciendo têÂº solo el trabajo de todo un equipo.</p>
+<span class="inline-block px-3 py-1 bg-orange-500/20 text-orange-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">📝 Del guion a la escena: el pipeline</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">En el cine profesional, cada escena empieza mucho antes de que la cámara grabe. Aquí replicarás un pipeline real de preproducción con IA: desde la interpretación del guion hasta los frames cinematográficos finales, haciendo tú solo el trabajo de todo un equipo.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-orange-400">7</div><div class="text-xs text-neutral-400">Temas</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-orange-400">50</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-orange-400">BêÂ¡sico</div><div class="text-xs text-neutral-400">Nivel</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-orange-400">PrêÂ¡ctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-orange-400">Básico</div><div class="text-xs text-neutral-400">Nivel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-orange-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 </div>
 </header>
 <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <!-- INTRO + FLUXO SVG -->
 <section class="mb-16">
-<p class="text-neutral-300 mb-6 leading-relaxed">Directores, directores de fotografêÂ­a, diseêÂ±adores de producciêÂ³n y artistas conceptuales colaboran para transformar una simple idea escrita en un plano visual. Nuestro objetivo no es solo generar imêÂ¡genes, sino <strong class="text-orange-400">simular un pipeline real de producciêÂ³n cARCKHÉtogrêÂ¡fica</strong>. El cine profesional siempre sigue un proceso estructurado, y cada etapa informa la siguiente.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Directores, directores de fotografía, diseñadores de producción y artistas conceptuales colaboran para transformar una simple idea escrita en un plano visual. Nuestro objetivo no es solo generar imágenes, sino <strong class="text-orange-400">simular un pipeline real de producción cinematográfica</strong>. El cine profesional siempre sigue un proceso estructurado, y cada etapa informa la siguiente.</p>
 <div class="rounded-2xl border border-orange-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Flujo cARCKHÉtogrêÂ¡fico: guion, storyboard, personaje, vestuario, entorno, lista de planos y fotogramas finales" class="w-full h-auto" role="img" viewbox="0 0 1000 130">
+<svg aria-label="Flujo cinematográfico: guion, storyboard, personaje, vestuario, entorno, lista de planos y fotogramas finales" class="w-full h-auto" role="img" viewbox="0 0 1000 130">
 <defs>
 <lineargradient id="m21-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fb923c"></stop><stop offset="1" stop-color="#f97316"></stop></lineargradient>
 <filter height="180%" id="m21-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.6"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -153,7 +123,7 @@
 <g filter="url(#m21-glow)"><rect fill="#241405" height="34" rx="9" stroke="url(#m21-grad)" stroke-width="2" width="118" x="440" y="48"></rect></g><text fill="#fb923c" x="499" y="70">Vestuario</text>
 <g filter="url(#m21-glow)"><rect fill="#241405" height="34" rx="9" stroke="url(#m21-grad)" stroke-width="2" width="118" x="582" y="48"></rect></g><text fill="#fb923c" x="641" y="70">Ambiente</text>
 <g filter="url(#m21-glow)"><rect fill="#241405" height="34" rx="9" stroke="url(#m21-grad)" stroke-width="2" width="130" x="724" y="48"></rect></g><text fill="#fb923c" x="789" y="70">Lista de planos</text>
-<g filter="url(#m21-glow)"><rect fill="#0e1b26" height="34" rx="9" stroke="#697B93" stroke-width="2" width="108" x="878" y="48"></rect></g><text fill="#bfe6ff" x="932" y="70">Fotogramas</text>
+<g filter="url(#m21-glow)"><rect fill="#0e1b26" height="34" rx="9" stroke="#38bdf8" stroke-width="2" width="108" x="878" y="48"></rect></g><text fill="#bfe6ff" x="932" y="70">Fotogramas</text>
 </g>
 <g opacity="0.7" stroke="#fb923c" stroke-width="2">
 <line marker-end="url(#m21-ah)" x1="132" x2="154" y1="65" y2="65"></line>
@@ -166,212 +136,212 @@
 </svg>
 </div>
 <div class="bg-gradient-to-br from-orange-900/30 to-dark-800 rounded-xl border border-orange-500/30 p-6">
-<h3 class="text-lg font-semibold text-orange-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¬</span> El flujo cARCKHÉtogrêÂ¡fico</h3>
-<p class="text-neutral-300 font-mono text-sm">Guion ê¢â â Storyboard ê¢â â Personaje ê¢â â Vestuario ê¢â â Entorno ê¢â â Lista de planos ê¢â â Fotogramas finales</p>
-<p class="text-neutral-400 text-sm mt-3">Esta estructura elimina la aleatoriedad y la sustituye por intenciêÂ³n cARCKHÉtogrêÂ¡fica.</p>
+<h3 class="text-lg font-semibold text-orange-400 mb-3 flex items-center"><span class="mr-2">🎬</span> El flujo cinematográfico</h3>
+<p class="text-neutral-300 font-mono text-sm">Guion → Storyboard → Personaje → Vestuario → Entorno → Lista de planos → Fotogramas finales</p>
+<p class="text-neutral-400 text-sm mt-3">Esta estructura elimina la aleatoriedad y la sustituye por intención cinematográfica.</p>
 </div>
 </section>
-<!-- TêâPICO 1 -->
+<!-- TÓPICO 1 -->
 <section class="mb-16" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸ââ AnêÂ¡lisis del guion</h2>
+<h2 class="text-2xl font-bold">📄 Análisis del guion</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Toda escena cARCKHÉtogrêÂ¡fica comienza con un guion. Dentro de <strong class="text-orange-400">Magnific Spaces (antigo Freepik Spaces)</strong>, creamos un Nodo de Texto y escribimos una breve descripciêÂ³n de la escena.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Toda escena cinematográfica comienza con un guion. Dentro de <strong class="text-orange-400">Magnific Spaces (antigo Freepik Spaces)</strong>, creamos un Nodo de Texto y escribimos una breve descripción de la escena.</p>
 <figure class="mb-6 rounded-xl overflow-hidden border border-dark-600">
-<img alt="SamurêÂ¡i solitario caminando por un puente colgante entre montaêÂ±as, bajo la lluvia y la niebla" class="w-full h-auto" loading="lazy" onerror="this.closest('figure').style.display='none'" src="../../../assets/ex-samurai-bridge.png"/>
-<figcaption class="text-xs text-neutral-500 px-4 py-2 bg-dark-800">Ejemplo cARCKHÉtogrêÂ¡fico ê¢â¬â generado con IA (flux2-klein) êÂ· ilustrativo</figcaption>
+<img alt="Samurái solitario caminando por un puente colgante entre montañas, bajo la lluvia y la niebla" class="w-full h-auto" loading="lazy" onerror="this.closest('figure').style.display='none'" src="../../../assets/ex-samurai-bridge.png"/>
+<figcaption class="text-xs text-neutral-500 px-4 py-2 bg-dark-800">Ejemplo cinematográfico — generado con IA (flux2-klein) · ilustrativo</figcaption>
 </figure>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h4 class="font-semibold text-orange-400 mb-2">Ejemplo de escena</h4>
-<p class="text-neutral-300 text-sm italic">"Un samurêÂ¡i solitario camina por un largo puente colgante entre dos montaêÂ±as. La lluvia y la niebla llenan el caêÂ±êÂ³n de abajo. Sostiene una katana y siente que alguien ê¢â¬âo algoê¢â¬â podrêÂ­a estar observêÂ¡ndolo."</p>
+<p class="text-neutral-300 text-sm italic">"Un samurái solitario camina por un largo puente colgante entre dos montañas. La lluvia y la niebla llenan el cañón de abajo. Sostiene una katana y siente que alguien —o algo— podría estar observándolo."</p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê¢Ââ</span> La pregunta fundamental del director</h3>
-<p class="text-neutral-300">Antes de crear cualquier imagen: <strong>êÂ¿quêÂ© debe sentir el pêÂºblico en este momento?</strong> Las emociones elegidas determinarêÂ¡n los êÂ¡ngulos de cêÂ¡mara, la iluminaciêÂ³n y la composiciêÂ³n.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">❓</span> La pregunta fundamental del director</h3>
+<p class="text-neutral-300">Antes de crear cualquier imagen: <strong>¿qué debe sentir el público en este momento?</strong> Las emociones elegidas determinarán los ángulos de cámara, la iluminación y la composición.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">ê°Å¸ÅÂ«ê¯Â¸Â</div><div class="font-bold text-orange-400">Aislamiento</div></div>
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">ê°Å¸ËÂ°</div><div class="font-bold text-orange-400">TensiêÂ³n</div></div>
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">ê¢Å¡âê¯Â¸Â</div><div class="font-bold text-orange-400">AnticipaciêÂ³n del enfrentamiento</div></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">🌫️</div><div class="font-bold text-orange-400">Aislamiento</div></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">😰</div><div class="font-bold text-orange-400">Tensión</div></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">⚔️</div><div class="font-bold text-orange-400">Anticipación del enfrentamiento</div></div>
 </div>
 </section>
-<!-- TêâPICO 2 -->
+<!-- TÓPICO 2 -->
 <section class="mb-16" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê°Å¸Å½Å¾ê¯Â¸Â Desarrollo del storyboard</h2>
+<h2 class="text-2xl font-bold">🎞️ Desarrollo del storyboard</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">El storyboard es el primer lenguaje visual de la direcciêÂ³n. Con el Asistente de IA, convertimos el guion en un esbozo de storyboard con <strong class="text-orange-400">seis planos</strong>, mostrando la progresiêÂ³n cARCKHÉtogrêÂ¡fica de la escena antes de crear imêÂ¡genes detalladas.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">El storyboard es el primer lenguaje visual de la dirección. Con el Asistente de IA, convertimos el guion en un esbozo de storyboard con <strong class="text-orange-400">seis planos</strong>, mostrando la progresión cinematográfica de la escena antes de crear imágenes detalladas.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-orange-400 font-bold mb-1">Encuadre</div><div class="text-xs text-neutral-400">lo que cabe en el encuadre</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-orange-400 font-bold mb-1">Perspectiva</div><div class="text-xs text-neutral-400">posiciêÂ³n de cêÂ¡mara</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-orange-400 font-bold mb-1">Perspectiva</div><div class="text-xs text-neutral-400">posición de cámara</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-orange-400 font-bold mb-1">Ritmo visual</div><div class="text-xs text-neutral-400">cadencia de los planos</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-orange-400 font-bold mb-1">Escalada</div><div class="text-xs text-neutral-400">la tensiêÂ³n crece</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-orange-400 font-bold mb-1">Escalada</div><div class="text-xs text-neutral-400">la tensión crece</div></div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Consejo prêÂ¡ctico</h3>
-<p class="text-neutral-300">El storyboard inicial existe para que têÂº <strong>entender cêÂ³mo se desarrolla visualmente la escena</strong> ê¢â¬â no para que ya se vea bonito. Resuelve primero la narrativa; el realismo viene despuêÂ©s.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Consejo práctico</h3>
+<p class="text-neutral-300">El storyboard inicial existe para que tú <strong>entender cómo se desarrolla visualmente la escena</strong> — no para que ya se vea bonito. Resuelve primero la narrativa; el realismo viene después.</p>
 </div>
 </section>
-<!-- TêâPICO 3 -->
+<!-- TÓPICO 3 -->
 <section class="mb-16" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â DiseêÂ±o del personaje</h2>
+<h2 class="text-2xl font-bold">🧍 Diseño del personaje</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">En el cine tradicional, esta etapa corresponde a los departamentos de casting y arte conceptual. En nuestro flujo, generamos un personaje cARCKHÉtogrêÂ¡fico en un <strong class="text-orange-400">entorno de estudio neutro</strong>, para aislar el diseêÂ±o.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">En el cine tradicional, esta etapa corresponde a los departamentos de casting y arte conceptual. En nuestro flujo, generamos un personaje cinematográfico en un <strong class="text-orange-400">entorno de estudio neutro</strong>, para aislar el diseño.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Personaje de referencia limpio</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Personaje de referencia limpio</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Proporciones realistas</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Base de vestuario convincente</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>IluminaciêÂ³n natural</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Pose neutral</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Proporciones realistas</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Base de vestuario convincente</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Iluminación natural</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Pose neutral</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ QuêÂ© evitar en esta etapa</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Qué evitar en esta etapa</h4>
 <ul class="space-y-3 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Colocar al personaje directamente en el entorno final</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Poses dramêÂ¡ticas que ocultan el diseêÂ±o</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>IluminaciêÂ³n estilizada que distorsiona las proporciones</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Colocar al personaje directamente en el entorno final</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Poses dramáticas que ocultan el diseño</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Iluminación estilizada que distorsiona las proporciones</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6">
-<p class="text-neutral-300">Esto crea un personaje de referencia limpio, que <strong class="text-orange-400">despuêÂ©s podrêÂ¡ vestirse y colocarse en el entorno</strong> ê¢â¬â manteniendo la misma identidad visual en todos los planos.</p>
+<p class="text-neutral-300">Esto crea un personaje de referencia limpio, que <strong class="text-orange-400">después podrá vestirse y colocarse en el entorno</strong> — manteniendo la misma identidad visual en todos los planos.</p>
 </div>
 </section>
-<!-- TêâPICO 4 -->
+<!-- TÓPICO 4 -->
 <section class="mb-16" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸âË Vestuario y utilerêÂ­a</h2>
+<h2 class="text-2xl font-bold">👘 Vestuario y utilería</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">A continuaciêÂ³n, construimos la identidad visual del personaje. En la producciêÂ³n cARCKHÉtogrêÂ¡fica, esto lo realizan los departamentos de vestuario y utilerêÂ­a. En nuestro pipeline, generamos la ropa y las armas como <strong class="text-orange-400">objetos de referencia separados en el estudio</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">A continuación, construimos la identidad visual del personaje. En la producción cinematográfica, esto lo realizan los departamentos de vestuario y utilería. En nuestro pipeline, generamos la ropa y las armas como <strong class="text-orange-400">objetos de referencia separados en el estudio</strong>.</p>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6"><div class="text-3xl mb-3">ê°Å¸Â¥â¹</div><h4 class="font-bold text-orange-400 mb-2">Ropa de samurêÂ¡i</h4><p class="text-sm text-neutral-300">La base del vestuario, renderizada con iluminaciêÂ³n de estudio.</p></div>
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6"><div class="text-3xl mb-3">ê°Å¸ââ</div><h4 class="font-bold text-orange-400 mb-2">Sombrero kasa</h4><p class="text-sm text-neutral-300">Accesorio tradicional que refuerza la lectura del personaje.</p></div>
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6"><div class="text-3xl mb-3">ê°Å¸âÂ¡ê¯Â¸Â</div><h4 class="font-bold text-orange-400 mb-2">Espada katana</h4><p class="text-sm text-neutral-300">Objeto clave de la escena, generado como referencia aislada.</p></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6"><div class="text-3xl mb-3">🥋</div><h4 class="font-bold text-orange-400 mb-2">Ropa de samurái</h4><p class="text-sm text-neutral-300">La base del vestuario, renderizada con iluminación de estudio.</p></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6"><div class="text-3xl mb-3">👒</div><h4 class="font-bold text-orange-400 mb-2">Sombrero kasa</h4><p class="text-sm text-neutral-300">Accesorio tradicional que refuerza la lectura del personaje.</p></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-6"><div class="text-3xl mb-3">🗡️</div><h4 class="font-bold text-orange-400 mb-2">Espada katana</h4><p class="text-sm text-neutral-300">Objeto clave de la escena, generado como referencia aislada.</p></div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ½</span> Por quêÂ© separar</h3>
-<p class="text-neutral-300">Cada objeto se renderiza con iluminaciêÂ³n de estudio para despuêÂ©s <strong>poder combinarse con el personaje</strong>. Aislar los assets ahora garantiza la coherencia cuando todo se una en la escena.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🔎</span> Por qué separar</h3>
+<p class="text-neutral-300">Cada objeto se renderiza con iluminación de estudio para después <strong>poder combinarse con el personaje</strong>. Aislar los assets ahora garantiza la coherencia cuando todo se una en la escena.</p>
 </div>
 </section>
-<!-- TêâPICO 5 -->
+<!-- TÓPICO 5 -->
 <section class="mb-16" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸Ââê¯Â¸Â DiseêÂ±o del ambiente</h2>
+<h2 class="text-2xl font-bold">🏔️ Diseño del ambiente</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">En los pipelines profesionales de VFX, los personajes y los entornos se crean por separado. Seguimos el mismo principio. El entorno de la escena se convierte en una <strong class="text-orange-400">puente colgante estrecho entre acantilados, sobre un caêÂ±êÂ³n profundo</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">En los pipelines profesionales de VFX, los personajes y los entornos se crean por separado. Seguimos el mismo principio. El entorno de la escena se convierte en una <strong class="text-orange-400">puente colgante estrecho entre acantilados, sobre un cañón profundo</strong>.</p>
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">ê°Å¸ÅÂ§ê¯Â¸Â</div><div class="font-bold text-orange-400">Lluvia intensa</div></div>
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">ê°Å¸ÅÂ</div><div class="font-bold text-orange-400">Niebla en movimiento</div></div>
-<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">ê°Å¸âÂ¨</div><div class="font-bold text-orange-400">Viento intenso</div></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">🌧️</div><div class="font-bold text-orange-400">Lluvia intensa</div></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">🌁</div><div class="font-bold text-orange-400">Niebla en movimiento</div></div>
+<div class="bg-dark-800 rounded-xl border border-orange-500/30 p-5 text-center"><div class="text-3xl mb-2">💨</div><div class="font-bold text-orange-400">Viento intenso</div></div>
 </div>
 <div class="bg-gradient-to-br from-orange-900/30 to-dark-800 rounded-xl border border-orange-500/30 p-6">
-<h3 class="text-lg font-semibold text-orange-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ</span> El entorno es una estructura dramêÂ¡tica</h3>
+<h3 class="text-lg font-semibold text-orange-400 mb-3 flex items-center"><span class="mr-2">📐</span> El entorno es una estructura dramática</h3>
 <ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-orange-400 mt-1">ê¢â¬Â¢</span><span>Un puente estrecho crea <strong>vulnerabilidad</strong>.</span></li>
-<li class="flex items-start space-x-2"><span class="text-orange-400 mt-1">ê¢â¬Â¢</span><span>Un caêÂ±êÂ³n gigantesco crea <strong>escala cARCKHÉtogrêÂ¡fica</strong>.</span></li>
+<li class="flex items-start space-x-2"><span class="text-orange-400 mt-1">•</span><span>Un puente estrecho crea <strong>vulnerabilidad</strong>.</span></li>
+<li class="flex items-start space-x-2"><span class="text-orange-400 mt-1">•</span><span>Un cañón gigantesco crea <strong>escala cinematográfica</strong>.</span></li>
 </ul>
 </div>
 </section>
-<!-- TêâPICO 6 -->
+<!-- TÓPICO 6 -->
 <section class="mb-16" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê°Å¸ââ¹ Lista de planos</h2>
+<h2 class="text-2xl font-bold">📋 Lista de planos</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">DespuêÂ©s de entender visualmente la escena, lo traducimos en un plan de cARCKHÉtografêÂ­a. En esta etapa, la IA actêÂºa efectivamente como <strong class="text-orange-400">directora y directora de fotografêÂ­a</strong>, ayudando a definir cêÂ³mo vive el pêÂºblico la escena.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Después de entender visualmente la escena, lo traducimos en un plan de cinematografía. En esta etapa, la IA actúa efectivamente como <strong class="text-orange-400">directora y directora de fotografía</strong>, ayudando a definir cómo vive el público la escena.</p>
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-500/20 flex items-center justify-center"><span class="text-orange-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Tipo de plano</h4><p class="text-neutral-300 text-sm">Abierto, medio, primer plano: define la relaciêÂ³n del espectador con la escena.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Tipo de plano</h4><p class="text-neutral-300 text-sm">Abierto, medio, primer plano: define la relación del espectador con la escena.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-500/20 flex items-center justify-center"><span class="text-orange-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">PosiciêÂ³n de cêÂ¡mara</h4><p class="text-neutral-300 text-sm">Alto, bajo, frontal, lateral: establece poder y perspectiva.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Posición de cámara</h4><p class="text-neutral-300 text-sm">Alto, bajo, frontal, lateral: establece poder y perspectiva.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-500/20 flex items-center justify-center"><span class="text-orange-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Movimiento de cêÂ¡mara</h4><p class="text-neutral-300 text-sm">Dolly, tracking, orbit, pan/tilt: aêÂ±aden energêÂ­a y profundidad.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Movimiento de cámara</h4><p class="text-neutral-300 text-sm">Dolly, tracking, orbit, pan/tilt: añaden energía y profundidad.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-500/20 flex items-center justify-center"><span class="text-orange-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">PropêÂ³sito narrativo</h4><p class="text-neutral-300 text-sm">La razêÂ³n de ser del plano: lo que hace sentir la historia.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Propósito narrativo</h4><p class="text-neutral-300 text-sm">La razón de ser del plano: lo que hace sentir la historia.</p></div>
 </div>
 </div>
 </section>
-<!-- TêâPICO 7 -->
+<!-- TÓPICO 7 -->
 <section class="mb-16" id="topico-7">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ¼ê¯Â¸Â GeneraciêÂ³n de los frames finales</h2>
+<h2 class="text-2xl font-bold">🖼️ Generación de los frames finales</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">DespuêÂ©s de establecer la lista de planos, generamos los fotogramas cARCKHÉtogrêÂ¡ficos finales. Las imêÂ¡genes del storyboard se separan en planos individuales, y <strong class="text-orange-400">cada fotograma se convierte en un still cARCKHÉtogrêÂ¡fico listo para producciêÂ³n</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Después de establecer la lista de planos, generamos los fotogramas cinematográficos finales. Las imágenes del storyboard se separan en planos individuales, y <strong class="text-orange-400">cada fotograma se convierte en un still cinematográfico listo para producción</strong>.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Â¥</div><div class="text-xs text-neutral-400">GeneraciêÂ³n de video con IA</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Å¾ê¯Â¸Â</div><div class="text-xs text-neutral-400">Pipelines de animaciêÂ³n</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂê¯Â¸Â</div><div class="text-xs text-neutral-400">PrevisualizaciêÂ³n de la pelêÂ­cula</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÅ </div><div class="text-xs text-neutral-400">Presentaciones de pitch</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎥</div><div class="text-xs text-neutral-400">Generación de video con IA</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎞️</div><div class="text-xs text-neutral-400">Pipelines de animación</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">👁️</div><div class="text-xs text-neutral-400">Previsualización de la película</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">📊</div><div class="text-xs text-neutral-400">Presentaciones de pitch</div></div>
 </div>
 <div class="bg-gradient-to-br from-orange-900/30 to-dark-800 rounded-xl border border-orange-500/30 p-6">
-<h3 class="text-lg font-semibold text-orange-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¦</span> Resultado final</h3>
-<p class="text-neutral-300 mb-3">Al final de este flujo, tenemos un paquete completo de preproducciêÂ³n para una escena de pelêÂ­cula:</p>
+<h3 class="text-lg font-semibold text-orange-400 mb-3 flex items-center"><span class="mr-2">📦</span> Resultado final</h3>
+<p class="text-neutral-300 mb-3">Al final de este flujo, tenemos un paquete completo de preproducción para una escena de película:</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm text-neutral-300">
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Guion</span></div>
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Storyboard</span></div>
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Personaje</span></div>
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Vestuario y props</span></div>
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Ambiente</span></div>
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Lista de planos</span></div>
-<div class="flex items-center space-x-2"><span class="text-orange-400">ê¢Åâ</span><span>Fotogramas finales</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Guion</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Storyboard</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Personaje</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Vestuario y props</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Ambiente</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Lista de planos</span></div>
+<div class="flex items-center space-x-2"><span class="text-orange-400">✓</span><span>Fotogramas finales</span></div>
 </div>
 </div>
 </section>
 <!-- TAREFA -->
 <section class="mb-12">
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
-<h2 class="text-xl font-bold text-primary mb-4 flex items-center"><span class="mr-2">ê°Å¸âÂ</span> Tarea ê¢â¬â Estilo de escuela de cine</h2>
-<p class="text-neutral-300 mb-4">Crea tu propia escena cARCKHÉtogrêÂ¡fica corta usando el flujo de trabajo de esta lecciêÂ³n.</p>
+<h2 class="text-xl font-bold text-primary mb-4 flex items-center"><span class="mr-2">📝</span> Tarea — Estilo de escuela de cine</h2>
+<p class="text-neutral-300 mb-4">Crea tu propia escena cinematográfica corta usando el flujo de trabajo de esta lección.</p>
 <ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">ê°Å¸âÂ</span><span>Escribe una breve descripciêÂ³n de la escena, de 3 a 4 frases, e identifica el tono emocional.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">ê°Å¸Å½Å¾ê¯Â¸Â</span><span>Genera un storyboard con 5 a 6 planos.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">ê°Å¸Â§Â</span><span>Crea el diseêÂ±o de un personaje en un estudio neutro y al menos una referencia de vestuario u objeto de utilerêÂ­a.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">ê°Å¸Ââê¯Â¸Â</span><span>Genera un entorno para la escena y produce los fotogramas cARCKHÉtogrêÂ¡ficos finales.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">ê°Å¸Å½Â¯</span><span>Explica quêÂ© emociêÂ³n querêÂ­as transmitir, por quêÂ© elegiste ciertos êÂ¡ngulos y cêÂ³mo el entorno apoya la tensiêÂ³n. Recuerda: el objetivo no son imêÂ¡genes perfectas.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">📝</span><span>Escribe una breve descripción de la escena, de 3 a 4 frases, e identifica el tono emocional.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">🎞️</span><span>Genera un storyboard con 5 a 6 planos.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">🧍</span><span>Crea el diseño de un personaje en un estudio neutro y al menos una referencia de vestuario u objeto de utilería.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">🏔️</span><span>Genera un entorno para la escena y produce los fotogramas cinematográficos finales.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">🎯</span><span>Explica qué emoción querías transmitir, por qué elegiste ciertos ángulos y cómo el entorno apoya la tensión. Recuerda: el objetivo no son imágenes perfectas.</span></li>
 </ul>
 </div>
 </section>
 <!-- RESUMO -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-orange-900/40 via-dark-800 to-dark-800 rounded-xl border border-orange-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸âÅ</span> Resumen del mêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📌</span> Resumen del módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">ê¢Åâ</span><div><strong class="text-white">El flujo estêÂ¡ estructurado</strong><span class="text-neutral-400"> ê¢â¬â Guion ê¢â â Storyboard ê¢â â Personaje ê¢â â Vestuario ê¢â â Entorno ê¢â â Lista de planos ê¢â â Frames.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">ê¢Åâ</span><div><strong class="text-white">La emociêÂ³n primero</strong><span class="text-neutral-400"> ê¢â¬â lo que el pêÂºblico debe sentir define los êÂ¡ngulos, la luz y la composiciêÂ³n.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Aislar para reutilizar</strong><span class="text-neutral-400"> ê¢â¬â el personaje, el vestuario y el entorno en el estudio garantizan la consistencia.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Paquete completo</strong><span class="text-neutral-400"> ê¢â¬â un creador hace todo el trabajo de preproducciêÂ³n con IA.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">✓</span><div><strong class="text-white">El flujo está estructurado</strong><span class="text-neutral-400"> — Guion → Storyboard → Personaje → Vestuario → Entorno → Lista de planos → Frames.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">✓</span><div><strong class="text-white">La emoción primero</strong><span class="text-neutral-400"> — lo que el público debe sentir define los ángulos, la luz y la composición.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">✓</span><div><strong class="text-white">Aislar para reutilizar</strong><span class="text-neutral-400"> — el personaje, el vestuario y el entorno en el estudio garantizan la consistencia.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-orange-400 mt-1">✓</span><div><strong class="text-white">Paquete completo</strong><span class="text-neutral-400"> — un creador hace todo el trabajo de preproducción con IA.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-orange-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
-<p class="text-neutral-300">2.2 ê¢â¬â Storyboard estructurado</p>
+<h3 class="font-semibold text-orange-400 mb-2">Próximo módulo:</h3>
+<p class="text-neutral-300">2.2 — Storyboard estructurado</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Volver a la ruta</a>
-<a class="flex-1 text-center px-6 py-3 bg-orange-600 text-white rounded-lg font-semibold hover:bg-orange-500 transition-colors" href="modulo-2-2.html">PrêÂ³ximo mêÂ³dulo ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Volver a la ruta</a>
+<a class="flex-1 text-center px-6 py-3 bg-orange-600 text-white rounded-lg font-semibold hover:bg-orange-500 transition-colors" href="modulo-2-2.html">Próximo módulo →</a>
 </div>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>ê°Å¸Å½Â¬ AI FILMMAKING ê¢â¬â 2026 êÂ· <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a></p>
+<p>🎬 AI FILMMAKING — 2026 · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-aifilmmaking" target="_blank">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>

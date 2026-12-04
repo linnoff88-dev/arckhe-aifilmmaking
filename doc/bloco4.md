@@ -1,465 +1,465 @@
-# Bloco 4 ê¢â¬â TraduêÂ§êÂµes
+# Bloco 4 — Traduções
 
 ---
 
-# MêÂ³dulo 3 ê¢â¬â CARCKHÉtografia
+# Módulo 3 — Cinematografia
 
 **4:50**
 
-OlêÂ¡, pessoal.
+Olá, pessoal.
 
-Hoje nêÂ£o estamos apenas gerando vêÂ­deo com IA ê¢â¬â  
-estamos aprendendo a pensar como um diretor de fotografia e diretor de cARCKHÉ.
+Hoje não estamos apenas gerando vídeo com IA —  
+estamos aprendendo a pensar como um diretor de fotografia e diretor de cinema.
 
-## ê°Å¸Å½Â¥ IDEIA CENTRAL
+## 🎥 IDEIA CENTRAL
 
-ê°Å¸Å½Â¬ A IA nêÂ£o cria cARCKHÉ  
-ê°Å¸Å½Â¬ A cARCKHÉtografia cria cARCKHÉ
+🎬 A IA não cria cinema  
+🎬 A cinematografia cria cinema
 
-ê°Å¸ââ° Seedance = ferramenta  
-ê°Å¸ââ° VocêÂª = diretor
+👉 Seedance = ferramenta  
+👉 Você = diretor
 
-## ê°Å¸âÂ¥ O QUE TORNA ALGO CARCKHÉTOGRêÂFICO
+## 🔥 O QUE TORNA ALGO CARCKHÉ AITOGRÁFICO
 
 4 elementos-chave:
 
-ê°Å¸âÂ **ComposiêÂ§êÂ£o** ê¢â¬â profundidade: primeiro plano / plano mêÂ©dio / fundo  
-ê°Å¸âÂ¡ **IluminaêÂ§êÂ£o** ê¢â¬â contraste, direêÂ§êÂ£o, atmosfera  
-ê°Å¸Å½Â¥ **CêÂ¢mera** ê¢â¬â êÂ¢ngulo, movimento, sensaêÂ§êÂ£o de lente  
-ê¢ÂÂ± **Ritmo** ê¢â¬â timing dos planos e ediêÂ§êÂ£o
+📐 **Composição** — profundidade: primeiro plano / plano médio / fundo  
+💡 **Iluminação** — contraste, direção, atmosfera  
+🎥 **Câmera** — ângulo, movimento, sensação de lente  
+⏱ **Ritmo** — timing dos planos e edição
 
-ê°Å¸ââ° Falta um deles ê¢â â parece IA  
-ê°Å¸ââ° Todos juntos ê¢â â parece um filme
+👉 Falta um deles → parece IA  
+👉 Todos juntos → parece um filme
 
-## ê°Å¸Â§Â  FLUXO DE TRABALHO
+## 🧠 FLUXO DE TRABALHO
 
-## ê°Å¸Å½Â­ ETAPA 1 ê¢â¬â Personagens
+## 🎭 ETAPA 1 — Personagens
 
 Crie fichas de personagem:
 
-ê¢â¬â frente / lateral / costas  
-ê¢â¬â corpo inteiro  
-ê¢â¬â mesma identidade em todas as vistas
+— frente / lateral / costas  
+— corpo inteiro  
+— mesma identidade em todas as vistas
 
-ê°Å¸ââ° isso cria consistêÂªncia
+👉 isso cria consistência
 
-## ê°Å¸Â¤â ETAPA 2 ê¢â¬â RobêÂ´
+## 🤖 ETAPA 2 — Robô
 
-ê¢â¬â simples  
-ê¢â¬â levemente danificado  
-ê¢â¬â mas amigêÂ¡vel e êÂºtil
+— simples  
+— levemente danificado  
+— mas amigável e útil
 
-ê°Å¸ââ° adiciona interaêÂ§êÂ£o e histêÂ³ria
+👉 adiciona interação e história
 
-## ê°Å¸ÅÂ ETAPA 3 ê¢â¬â Ambiente
+## 🌍 ETAPA 3 — Ambiente
 
 Construa como um set de filmagem:
 
-ê¢â¬â profundidade  
-ê¢â¬â iluminaêÂ§êÂ£o  
-ê¢â¬â atmosfera  
-ê¢â¬â escala
+— profundidade  
+— iluminação  
+— atmosfera  
+— escala
 
-ê°Å¸ââ° exemplo: tempestade êÂ  distêÂ¢ncia
+👉 exemplo: tempestade à distância
 
-## ê°Å¸Å½Â¬ ETAPA 4 ê¢â¬â Prompt em Linha do Tempo
+## 🎬 ETAPA 4 — Prompt em Linha do Tempo
 
-ê°Å¸âÅ FaêÂ§a upload:
+📌 Faça upload:
 
-**@Image 1** ê¢â¬â humano  
-**@Image 2** ê¢â¬â robêÂ´  
-**@Image 3** ê¢â¬â ambiente
+**@Image 1** — humano  
+**@Image 2** — robô  
+**@Image 3** — ambiente
 
-ê°Å¸ââ° Escreva a cena como uma linha do tempo, de **0:00 ê¢â â 0:15**
+👉 Escreva a cena como uma linha do tempo, de **0:00 → 0:15**
 
-## ê¢Å¡Â ê¯Â¸Â CORREêâ¡êÆO IMPORTANTE ê¢â¬â Rostos
+## ⚠️ CORREÇÃO IMPORTANTE — Rostos
 
 O Seedance tem dificuldade com rostos.
 
-ê¢Åâê¯Â¸Â **SoluêÂ§êÂ£o:**  
-adicione uma sobreposiêÂ§êÂ£o sutil de grade no Photoshop.
+✔️ **Solução:**  
+adicione uma sobreposição sutil de grade no Photoshop.
 
-ê°Å¸ââ° parece CG ê¢â â evita bloqueios
+👉 parece CG → evita bloqueios
 
-## ê°Å¸Å½Â¥ LêâGICA DA CENA
+## 🎥 LÓGICA DA CENA
 
-ê¢â¬â o robêÂ´ ajuda a ligar o carro  
-ê¢â¬â o motor liga  
-ê¢â¬â o carro acelera  
-ê¢â¬â escapa para LONGE da tempestade de areia
+— o robô ajuda a ligar o carro  
+— o motor liga  
+— o carro acelera  
+— escapa para LONGE da tempestade de areia
 
-ê°Å¸ââ° tensêÂ£o ê¢â â aêÂ§êÂ£o ê¢â â fuga
+👉 tensão → ação → fuga
 
-## ê°Å¸Å¡â¬ IDEIA FINAL
+## 🚀 IDEIA FINAL
 
-ê°Å¸Å½Â¬ VocêÂª nêÂ£o estêÂ¡ criando prompts  
-ê°Å¸Å½Â¬ VocêÂª estêÂ¡ dirigindo
+🎬 Você não está criando prompts  
+🎬 Você está dirigindo
 
-ê°Å¸ââ° Quanto mais precisa for sua linguagem de cêÂ¢mera ê¢â¬â  
-mais cARCKHÉtogrêÂ¡fico serêÂ¡ o resultado
+👉 Quanto mais precisa for sua linguagem de câmera —  
+mais cinematográfico será o resultado
 
-## ê°Å¸âÅ¡ Tarefa
+## 📚 Tarefa
 
-ê°Å¸Å½Â¯ Crie sua prêÂ³pria cena:
+🎯 Crie sua própria cena:
 
-ê¢â¬â 2 personagens: humano + nêÂ£o humano  
-ê¢â¬â 1 ambiente  
-ê¢â¬â histêÂ³ria curta: tensêÂ£o ê¢â â resoluêÂ§êÂ£o  
-ê¢â¬â 8 a 15 segundos
+— 2 personagens: humano + não humano  
+— 1 ambiente  
+— história curta: tensão → resolução  
+— 8 a 15 segundos
 
-ê°Å¸ââ° Pense como um diretor, nêÂ£o como um usuêÂ¡rio.
+👉 Pense como um diretor, não como um usuário.
 
 ---
 
-# Aula 11 ê¢â¬â Movimento de CêÂ¢mera
+# Aula 11 — Movimento de Câmera
 
 **4:46**
 
-OlêÂ¡, pessoal.
+Olá, pessoal.
 
-Nesta aula, estudamos as têÂ©cnicas fundamentais de ediêÂ§êÂ£o cARCKHÉtogrêÂ¡fica usadas no cARCKHÉ.
+Nesta aula, estudamos as técnicas fundamentais de edição cinematográfica usadas no cinema.
 
-VocêÂª vai aprender:
+Você vai aprender:
 
-ê¢âÂ o que êÂ© cada tipo de corte
+● o que é cada tipo de corte
 
-ê¢âÂ quando usar cada um
+● quando usar cada um
 
-ê¢âÂ como ele funciona do ponto de vista do espectador
+● como ele funciona do ponto de vista do espectador
 
-Cada têÂ©cnica inclui um prompt prêÂ¡tico para Seedance, para que vocêÂª possa ver o resultado imediatamente.
+Cada técnica inclui um prompt prático para Seedance, para que você possa ver o resultado imediatamente.
 
-## ê°Å¸Å½Â¯ Sobre o Que êâ° Esta Aula
+## 🎯 Sobre o Que É Esta Aula
 
-Isto nêÂ£o êÂ© sobre transiêÂ§êÂµes.
+Isto não é sobre transições.
 
-ê°Å¸ââ° Isto êÂ© sobre cortes e sobre como os planos se relacionam entre si.
+👉 Isto é sobre cortes e sobre como os planos se relacionam entre si.
 
-Um corte sêÂ³ funciona quando algo continua:
+Um corte só funciona quando algo continua:
 
-ê¢âÂ movimento
+● movimento
 
-ê¢âÂ composiêÂ§êÂ£o
+● composição
 
-ê¢âÂ ou significado
+● ou significado
 
-Essa êÂ© a base da ediêÂ§êÂ£o cARCKHÉtogrêÂ¡fica.
+Essa é a base da edição cinematográfica.
 
-## ê°Å¸Å½Â¬ O Que VocêÂª Aprende
+## 🎬 O Que Você Aprende
 
-Cobrimos seis têÂ©cnicas essenciais:
+Cobrimos seis técnicas essenciais:
 
-ê¢âÂ **Jump Cut** ê¢â¬â remove tempo
+● **Jump Cut** — remove tempo
 
-ê¢âÂ **Match Cut** ê¢â¬â conecta imagens atravêÂ©s da forma
+● **Match Cut** — conecta imagens através da forma
 
-ê¢âÂ **Cut on Action** ê¢â¬â esconde o corte dentro do movimento
+● **Cut on Action** — esconde o corte dentro do movimento
 
-ê¢âÂ **Cross Cutting** ê¢â¬â conecta eventos no tempo
+● **Cross Cutting** — conecta eventos no tempo
 
-ê¢âÂ **Double Cut** ê¢â¬â repete um momento
+● **Double Cut** — repete um momento
 
-ê¢âÂ **Fast Cutting** ê¢â¬â cria ritmo e intensidade
+● **Fast Cutting** — cria ritmo e intensidade
 
-Cada uma êÂ© uma maneira diferente de conectar planos.
+Cada uma é uma maneira diferente de conectar planos.
 
-## ê¢Å¡â¢ê¯Â¸Â Como Trabalhar
+## ⚙️ Como Trabalhar
 
-NêÂ£o gere apenas clipes.
+Não gere apenas clipes.
 
-ê°Å¸ââ° Gere ê¢â â assista ê¢â â analise o momento do corte
+👉 Gere → assista → analise o momento do corte
 
 Foque em:
 
-ê¢âÂ o que permanece igual
+● o que permanece igual
 
-ê¢âÂ o que muda
+● o que muda
 
-ê¢âÂ por que o corte funciona
+● por que o corte funciona
 
-Esse momento êÂ© a chave.
+Esse momento é a chave.
 
-## ê°Å¸Â§Â  PrincêÂ­pio Central
+## 🧠 Princípio Central
 
-EdiêÂ§êÂ£o nêÂ£o êÂ© sobre transiêÂ§êÂµes.
+Edição não é sobre transições.
 
-êâ° sobre a relaêÂ§êÂ£o entre os planos.
+É sobre a relação entre os planos.
 
-## ê°Å¸âÂ Tarefa
+## 📝 Tarefa
 
-Crie trêÂªs sequêÂªncias curtas usando Seedance:
+Crie três sequências curtas usando Seedance:
 
 ### 1. Jump Cut
 
-Observe como a posiêÂ§êÂ£o muda enquanto a cêÂ¢mera permanece a mesma.
+Observe como a posição muda enquanto a câmera permanece a mesma.
 
 ### 2. Match Cut
 
-Verifique se forma, tamanho e enquadramento estêÂ£o alinhados.
+Verifique se forma, tamanho e enquadramento estão alinhados.
 
 ### 3. Cut on Action
 
 Encontre o momento exato do corte.
 
-Se for feito corretamente, deve parecer quase invisêÂ­vel.
+Se for feito corretamente, deve parecer quase invisível.
 
-ê°Å¸ââ° Para cada exemplo, escreva de 1 a 2 frases:
+👉 Para cada exemplo, escreva de 1 a 2 frases:
 
-ê¢âÂ o que permanece igual
+● o que permanece igual
 
-ê¢âÂ o que muda
+● o que muda
 
 ---
 
-# Aula 12 ê¢â¬â Tamanhos de Plano e Enquadramento
+# Aula 12 — Tamanhos de Plano e Enquadramento
 
 **16:13**
 
-## ê¢Å¡Â¡ê¯Â¸Â Tamanhos de Plano e Enquadramento
+## ⚡️ Tamanhos de Plano e Enquadramento
 
-OlêÂ¡, pessoal. Hoje vamos explorar uma das ferramentas mais essenciais da narrativa visual: o tamanho do plano.
+Olá, pessoal. Hoje vamos explorar uma das ferramentas mais essenciais da narrativa visual: o tamanho do plano.
 
-Nesta aula, vocêÂª vai entender nêÂ£o apenas os nomes dos diferentes planos, mas tambêÂ©m por que os diretores os escolhem, como eles moldam a emoêÂ§êÂ£o e como escrever prompts cARCKHÉtogrêÂ¡ficos precisos para geraêÂ§êÂ£o de vêÂ­deo com IA.
+Nesta aula, você vai entender não apenas os nomes dos diferentes planos, mas também por que os diretores os escolhem, como eles moldam a emoção e como escrever prompts cinematográficos precisos para geração de vídeo com IA.
 
-## ê°Å¸Å½Â¬ PrincêÂ­pio Central
+## 🎬 Princípio Central
 
-O tamanho do plano nêÂ£o êÂ© apenas sobre distêÂ¢ncia da cêÂ¢mera.  
-êâ° uma decisêÂ£o emocional e narrativa.
+O tamanho do plano não é apenas sobre distância da câmera.  
+É uma decisão emocional e narrativa.
 
-ê¢âÂ **Planos abertos** respondem: onde estamos?
+● **Planos abertos** respondem: onde estamos?
 
-ê¢âÂ **Planos fechados** respondem: como isso se sente?
+● **Planos fechados** respondem: como isso se sente?
 
-ê¢âÂ **Extremos close-ups** revelam detalhes que podem mudar a histêÂ³ria.
+● **Extremos close-ups** revelam detalhes que podem mudar a história.
 
-## ê°Å¸ââ° Regra de Ouro
+## 👉 Regra de Ouro
 
 Comece aberto para estabelecer o mundo.  
-Aproxime-se para revelar emoêÂ§êÂ£o.  
-Termine em um close-up ou extremo close-up para impacto mêÂ¡ximo.
+Aproxime-se para revelar emoção.  
+Termine em um close-up ou extremo close-up para impacto máximo.
 
-## ê¢Å¡Â¡ê¯Â¸Â O Que VocêÂª Vai Aprender Nesta Aula
+## ⚡️ O Que Você Vai Aprender Nesta Aula
 
-VocêÂª vai aprender como usar:
+Você vai aprender como usar:
 
-ê¢âÂ **Establishing Shot / Plano de Estabelecimento** ê¢â¬â para mostrar localizaêÂ§êÂ£o, clima e escala
+● **Establishing Shot / Plano de Estabelecimento** — para mostrar localização, clima e escala
 
-ê¢âÂ **Wide Shot / Plano Aberto** ê¢â¬â para mostrar isolamento, perigo ou poder
+● **Wide Shot / Plano Aberto** — para mostrar isolamento, perigo ou poder
 
-ê¢âÂ **Medium Wide Shot / Cowboy Shot / Plano MêÂ©dio Aberto** ê¢â¬â para mostrar aêÂ§êÂ£o e linguagem corporal
+● **Medium Wide Shot / Cowboy Shot / Plano Médio Aberto** — para mostrar ação e linguagem corporal
 
-ê¢âÂ **Medium Shot / Plano MêÂ©dio** ê¢â¬â para diêÂ¡logo ou movimento neutro e realista
+● **Medium Shot / Plano Médio** — para diálogo ou movimento neutro e realista
 
-ê¢âÂ **Medium Close-Up / Plano MêÂ©dio Fechado** ê¢â¬â para reaêÂ§êÂ£o emocional e intimidade
+● **Medium Close-Up / Plano Médio Fechado** — para reação emocional e intimidade
 
-ê¢âÂ **Close-Up / Primeiro Plano** ê¢â¬â para emoêÂ§êÂ£o forte, alegria, medo ou decisêÂ£o
+● **Close-Up / Primeiro Plano** — para emoção forte, alegria, medo ou decisão
 
-ê¢âÂ **Extreme Close-Up / Plano Detalhe Extremo** ê¢â¬â para detalhes, suspense e pistas narrativas
+● **Extreme Close-Up / Plano Detalhe Extremo** — para detalhes, suspense e pistas narrativas
 
-VocêÂª tambêÂ©m vai aprender como a escolha da lente, o movimento de cêÂ¢mera, a iluminaêÂ§êÂ£o e o design de som influenciam o significado emocional de cada quadro.
+Você também vai aprender como a escolha da lente, o movimento de câmera, a iluminação e o design de som influenciam o significado emocional de cada quadro.
 
-## ê°Å¸Å½Â¥ Sistema de DemonstraêÂ§êÂ£o
+## 🎥 Sistema de Demonstração
 
-Todos os tamanhos de plano sêÂ£o demonstrados atravêÂ©s de uma histêÂ³ria cARCKHÉtogrêÂ¡fica no deserto, com:
+Todos os tamanhos de plano são demonstrados através de uma história cinematográfica no deserto, com:
 
-ê¢âÂ Uma nave espacial caêÂ­da no Saara
+● Uma nave espacial caída no Saara
 
-ê¢âÂ Tempestades de areia e efeitos prêÂ¡ticos
+● Tempestades de areia e efeitos práticos
 
-ê¢âÂ Uma personagem chamada Ella usando um traje espacial rosa
+● Uma personagem chamada Ella usando um traje espacial rosa
 
-ê¢âÂ Um homem misterioso carregando uma orquêÂ­dea branca
+● Um homem misterioso carregando uma orquídea branca
 
-ê¢âÂ Um reflexo macro no olho com naves espaciais
+● Um reflexo macro no olho com naves espaciais
 
-Esse mundo visual controlado ajuda a comparar como cada plano muda a escala, a emoêÂ§êÂ£o e a atenêÂ§êÂ£o do pêÂºblico.
+Esse mundo visual controlado ajuda a comparar como cada plano muda a escala, a emoção e a atenção do público.
 
-## ê°Å¸Å½Â¬ Guia PrêÂ¡tico de ReferêÂªncia
+## 🎬 Guia Prático de Referência
 
-ê¢âÂ Para mostrar um novo mundo ê¢â â **Plano de Estabelecimento**
+● Para mostrar um novo mundo → **Plano de Estabelecimento**
 
-ê¢âÂ Para mostrar escala ou solidêÂ£o ê¢â â **Plano Aberto**
+● Para mostrar escala ou solidão → **Plano Aberto**
 
-ê¢âÂ Para mostrar aêÂ§êÂ£o e confianêÂ§a ê¢â â **Plano MêÂ©dio Aberto**
+● Para mostrar ação e confiança → **Plano Médio Aberto**
 
-ê¢âÂ Para mostrar uma conversa natural ê¢â â **Plano MêÂ©dio**
+● Para mostrar uma conversa natural → **Plano Médio**
 
-ê¢âÂ Para mostrar reaêÂ§êÂ£o emocional ê¢â â **Plano MêÂ©dio Fechado**
+● Para mostrar reação emocional → **Plano Médio Fechado**
 
-ê¢âÂ Para mostrar um sentimento forte ê¢â â **Close-Up**
+● Para mostrar um sentimento forte → **Close-Up**
 
-ê¢âÂ Para mostrar um detalhe importante ê¢â â **Extremo Close-Up**
+● Para mostrar um detalhe importante → **Extremo Close-Up**
 
-## ê°Å¸ââ° Regra Simples de DecisêÂ£o
+## 👉 Regra Simples de Decisão
 
-Se a localizaêÂ§êÂ£o ou a aêÂ§êÂ£o importa mais ê¢â¬â vêÂ¡ para o plano aberto.
+Se a localização ou a ação importa mais — vá para o plano aberto.
 
-Se a emoêÂ§êÂ£o ou a reaêÂ§êÂ£o importa mais ê¢â¬â vêÂ¡ para o plano fechado.
+Se a emoção ou a reação importa mais — vá para o plano fechado.
 
-Se um detalhe muda a histêÂ³ria ê¢â¬â use um extremo close-up.
+Se um detalhe muda a história — use um extremo close-up.
 
-## ê°Å¸ÂÂ  Tarefa
+## 🏠 Tarefa
 
-Crie um prompt cARCKHÉtogrêÂ¡fico de 5 segundos:
+Crie um prompt cinematográfico de 5 segundos:
 
 Escolha um tamanho de plano.
 
-Explique por que um diretor usaria esse plano para uma emoêÂ§êÂ£o especêÂ­fica.
+Explique por que um diretor usaria esse plano para uma emoção específica.
 
 Escreva um prompt realista com:
 
-ê¢ââ¹ Formato
+○ Formato
 
-ê¢ââ¹ Tamanho do plano
+○ Tamanho do plano
 
-ê¢ââ¹ Ambiente
+○ Ambiente
 
-ê¢ââ¹ IluminaêÂ§êÂ£o
+○ Iluminação
 
-ê¢ââ¹ Personagem
+○ Personagem
 
-ê¢ââ¹ Dois timestamps com aêÂ§êÂ£o
+○ Dois timestamps com ação
 
-Use efeitos prêÂ¡ticos, iluminaêÂ§êÂ£o natural e sem CGI.
+Use efeitos práticos, iluminação natural e sem CGI.
 
-Compartilhe seu prompt e o resultado esperado na discussêÂ£o da aula.
+Compartilhe seu prompt e o resultado esperado na discussão da aula.
 
 ---
 
-# Aula 13 ê¢â¬â ê¢Å¡Â¡ê¯Â¸Â VêÂ­deo CARCKHÉtogrêÂ¡fico no Seedance 2
+# Aula 13 — ⚡️ Vídeo Cinematográfico no Seedance 2
 
 **6:17**
 
-OlêÂ¡, pessoal. Hoje vamos criar um vêÂ­deo cARCKHÉtogrêÂ¡fico no Seedance usando um storyboard, um personagem travado e transiêÂ§êÂµes estruturadas.
+Olá, pessoal. Hoje vamos criar um vídeo cinematográfico no Seedance usando um storyboard, um personagem travado e transições estruturadas.
 
-O objetivo nêÂ£o êÂ© apenas gerar vêÂ­deo, mas controlêÂ¡-lo como um cineasta.
+O objetivo não é apenas gerar vídeo, mas controlá-lo como um cineasta.
 
-## ê°Å¸Å½Â¬ PrincêÂ­pio Central
+## 🎬 Princípio Central
 
-A IA nêÂ£o pensa ê¢â¬â ela interpreta estrutura.
+A IA não pensa — ela interpreta estrutura.
 
-ê°Å¸ââ° êâ° por isso que usamos YAML.
+👉 É por isso que usamos YAML.
 
-NêÂ£o êÂ© apenas formataêÂ§êÂ£o ê¢â¬â êÂ© um sistema de controle.
+Não é apenas formatação — é um sistema de controle.
 
-## ê¢Å¡Â¡ê¯Â¸Â Storyboard e Personagem
+## ⚡️ Storyboard e Personagem
 
-ComeêÂ§amos com um personagem claro e um storyboard de 6 planos:
+Começamos com um personagem claro e um storyboard de 6 planos:
 
-ê¢âÂ Drone ê¢â â escala
+● Drone → escala
 
-ê¢âÂ Aberto ê¢â â velocidade
+● Aberto → velocidade
 
-ê¢âÂ MêÂ©dio ê¢â â controle
+● Médio → controle
 
-ê¢âÂ Close-up ê¢â â emoêÂ§êÂ£o
+● Close-up → emoção
 
-ê¢âÂ AêÂ§êÂ£o ê¢â â salto
+● Ação → salto
 
-ê¢âÂ Aberto ê¢â â liberaêÂ§êÂ£o
+● Aberto → liberação
 
-ê°Å¸ââ° Sem um storyboard, o modelo improvisa e quebra a continuidade.
+👉 Sem um storyboard, o modelo improvisa e quebra a continuidade.
 
-## ê¢Å¡Â¡ê¯Â¸Â Trava de Identidade
+## ⚡️ Trava de Identidade
 
-Travamos o personagem usando a referêÂªncia:
+Travamos o personagem usando a referência:
 
 `base: "matching reference @image1 with strict identity lock"`
 
-Isso mantêÂ©m:
+Isso mantém:
 
-ê¢âÂ rosto
+● rosto
 
-ê¢âÂ proporêÂ§êÂµes
+● proporções
 
-ê¢âÂ design
+● design
 
-ê°Å¸ââ° Sem desvio, sem redesigns.
+👉 Sem desvio, sem redesigns.
 
-## ê¢Å¡Â¡ê¯Â¸Â Por Que YAML Funciona
+## ⚡️ Por Que YAML Funciona
 
 Em vez de um prompt longo, dividimos tudo em blocos:
 
-ê¢âÂ cêÂ¢mera
+● câmera
 
-ê¢âÂ aêÂ§êÂ£o
+● ação
 
-ê¢âÂ iluminaêÂ§êÂ£o
+● iluminação
 
-ê¢âÂ transiêÂ§êÂµes
+● transições
 
-ê°Å¸ââ° Estrutura clara = resultado previsêÂ­vel
+👉 Estrutura clara = resultado previsível
 
-## ê¢Å¡Â¡ê¯Â¸Â Regras do YAML ê¢â¬â Essenciais
+## ⚡️ Regras do YAML — Essenciais
 
-ê¢âÂ Uma funêÂ§êÂ£o por campo: cêÂ¢mera ê¢â°Â  aêÂ§êÂ£o
+● Uma função por campo: câmera ≠ ação
 
-ê¢âÂ Mantenha a cêÂ¢mera simples e controlada
+● Mantenha a câmera simples e controlada
 
-ê¢âÂ Descreva movimento fêÂ­sico, nêÂ£o ideias
+● Descreva movimento físico, não ideias
 
-ê¢âÂ Sempre inclua iluminaêÂ§êÂ£o
+● Sempre inclua iluminação
 
-ê¢âÂ Defina blocos de tempo: 00_02, 02_04...
+● Defina blocos de tempo: 00_02, 02_04...
 
-ê¢âÂ Escreva as transiêÂ§êÂµes explicitamente
+● Escreva as transições explicitamente
 
-ê°Å¸ââ° Se a estrutura quebra ê¢â¬â o resultado quebra.
+👉 Se a estrutura quebra — o resultado quebra.
 
-## ê°Å¸Å½Â¬ TransiêÂ§êÂµes ê¢â¬â Aplicadas
+## 🎬 Transições — Aplicadas
 
-As transiêÂ§êÂµes controlam:
+As transições controlam:
 
-ê¢âÂ ritmo
+● ritmo
 
-ê¢âÂ emoêÂ§êÂ£o
+● emoção
 
-ê¢âÂ atenêÂ§êÂ£o
+● atenção
 
 Nesta cena:
 
-ê¢âÂ **Cut / Corte seco** ê¢â â estrutura
+● **Cut / Corte seco** → estrutura
 
-ê¢âÂ **Whip Pan / PanorêÂ¢mica rêÂ¡pida** ê¢â â velocidade
+● **Whip Pan / Panorâmica rápida** → velocidade
 
-ê¢âÂ **Smash Cut / Corte de impacto** ê¢â â impacto
+● **Smash Cut / Corte de impacto** → impacto
 
-ê¢âÂ **Match on Action / Corte por aêÂ§êÂ£o correspondente** ê¢â â fluidez
+● **Match on Action / Corte por ação correspondente** → fluidez
 
-ê°Å¸ââ° Elas definem como a cena êÂ© sentida.
+👉 Elas definem como a cena é sentida.
 
-## ê¢Å¡Â ê¯Â¸Â LimitaêÂ§êÂ£o da IA
+## ⚠️ Limitação da IA
 
-No Seedance, as transiêÂ§êÂµes frequentemente quebram.
+No Seedance, as transições frequentemente quebram.
 
 Mesmo com um prompt correto:
 
-ê¢âÂ o movimento pode se desviar
+● o movimento pode se desviar
 
-ê¢âÂ o timing pode falhar
+● o timing pode falhar
 
-ê¢âÂ os planos podem colapsar
+● os planos podem colapsar
 
-ê°Å¸ââ° Isso êÂ© normal. VocêÂª precisa iterar.
+👉 Isso é normal. Você precisa iterar.
 
-A IA nêÂ£o executa perfeitamente ê¢â¬â ela aproxima.
+A IA não executa perfeitamente — ela aproxima.
 
-## ê°Å¸Å½Â¥ Ideia Final
+## 🎥 Ideia Final
 
-Uma boa sequêÂªncia flui:
+Uma boa sequência flui:
 
-**escala ê¢â â velocidade ê¢â â emoêÂ§êÂ£o ê¢â â aêÂ§êÂ£o ê¢â â liberaêÂ§êÂ£o**
+**escala → velocidade → emoção → ação → liberação**
 
-ê°Å¸ââ° Isso êÂ© estrutura cARCKHÉtogrêÂ¡fica.
+👉 Isso é estrutura cinematográfica.
 
-## ê°Å¸ÂÂ  Tarefa
+## 🏠 Tarefa
 
-Crie uma sequêÂªncia de 6 planos:
+Crie uma sequência de 6 planos:
 
-ê¢âÂ construa um storyboard
+● construa um storyboard
 
-ê¢âÂ escreva um prompt em YAML
+● escreva um prompt em YAML
 
-ê¢âÂ aplique pelo menos 3 transiêÂ§êÂµes
+● aplique pelo menos 3 transições
 
-ê°Å¸ââ° O objetivo êÂ© controle, nêÂ£o apenas geraêÂ§êÂ£o ê°Å¸Å½Â¬
+👉 O objetivo é controle, não apenas geração 🎬

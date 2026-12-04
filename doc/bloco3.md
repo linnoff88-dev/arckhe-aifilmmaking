@@ -1,31 +1,31 @@
-# Bloco 3 ê¢â¬â TraduêÂ§êÂµes
+# Bloco 3 — Traduções
 
 ---
 
-# MêÂ³dulo 2 ê¢â¬â Pipeline de Ferramentas de IA
+# Módulo 2 — Pipeline de Ferramentas de IA
 
 **12:23**
 
-A qualidade cARCKHÉtogrêÂ¡fica nêÂ£o vem da IA em si.  
-Ela depende de como vocêÂª constrêÂ³i e controla a linguagem visual.
+A qualidade cinematográfica não vem da IA em si.  
+Ela depende de como você constrói e controla a linguagem visual.
 
 ## Fatores Centrais
 
-Como vocêÂª controla a atenêÂ§êÂ£o do espectador
+Como você controla a atenção do espectador
 
-Como vocêÂª constrêÂ³i a composiêÂ§êÂ£o
+Como você constrói a composição
 
 Como seus planos se conectam de forma fluida
 
-Como vocêÂª usa as ferramentas corretamente
+Como você usa as ferramentas corretamente
 
-## 1. AtenêÂ§êÂ£o do Espectador ê¢â¬â êâncora de AtenêÂ§êÂ£o
+## 1. Atenção do Espectador — Âncora de Atenção
 
 A pergunta-chave para cada quadro:
 
-**O que o espectador vêÂª primeiro?**
+**O que o espectador vê primeiro?**
 
-### PrincêÂ­pios
+### Princípios
 
 Todo quadro deve ter um assunto principal claro.
 
@@ -33,117 +33,117 @@ O assunto deve ser compreendido instantaneamente.
 
 ### Ideia-chave
 
-O espectador nêÂ£o deve procurar ê¢â¬â ele deve entender a cena imediatamente.
+O espectador não deve procurar — ele deve entender a cena imediatamente.
 
-## 2. EspaêÂ§o Negativo ê¢â¬â Respiro Visual
+## 2. Espaço Negativo — Respiro Visual
 
-EspaêÂ§o vazio nêÂ£o êÂ© um erro ê¢â¬â ele cria significado.
+Espaço vazio não é um erro — ele cria significado.
 
 ### Efeitos
 
-Mais espaêÂ§o ê¢â â liberdade, escala, isolamento
+Mais espaço → liberdade, escala, isolamento
 
-Menos espaêÂ§o ê¢â â tensêÂ£o, pressêÂ£o
+Menos espaço → tensão, pressão
 
 ### Ideia-chave
 
-O espaêÂ§o faz parte da estrutura emocional.
+O espaço faz parte da estrutura emocional.
 
-## 3. TêÂ©cnicas de ComposiêÂ§êÂ£o
+## 3. Técnicas de Composição
 
 ### Simetria
 
-Cria equilêÂ­brio e controle.
+Cria equilíbrio e controle.
 
-Parece estêÂ¡vel e monumental.
+Parece estável e monumental.
 
-### Regra dos TerêÂ§os
+### Regra dos Terços
 
 Cria um fluxo visual natural.
 
 Guia o olhar do espectador do assunto para o ambiente.
 
-### êângulo HolandêÂªs
+### Ângulo Holandês
 
-Sinaliza desequilêÂ­brio.
+Sinaliza desequilíbrio.
 
-Cria tensêÂ£o.
+Cria tensão.
 
-Deve ser usado de forma intencional e com moderaêÂ§êÂ£o.
+Deve ser usado de forma intencional e com moderação.
 
-## 4. O Que Torna um Quadro CARCKHÉtogrêÂ¡fico
+## 4. O Que Torna um Quadro Cinematográfico
 
-Visuais cARCKHÉtogrêÂ¡ficos vêÂªm da estrutura, nêÂ£o de efeitos aleatêÂ³rios.
+Visuais cinematográficos vêm da estrutura, não de efeitos aleatórios.
 
 ### Elementos-chave
 
 Assunto claro
 
-ComposiêÂ§êÂ£o controlada
+Composição controlada
 
 Paleta de cores consistente
 
-Movimento de cêÂ¢mera intencional
+Movimento de câmera intencional
 
-LêÂ³gica visual estêÂ¡vel
+Lógica visual estável
 
 ### Ideia-chave
 
-Estilo cARCKHÉtogrêÂ¡fico = clareza + controle
+Estilo cinematográfico = clareza + controle
 
 ## 5. Ferramentas de IA no Pipeline
 
 ### Freepik
 
-EspaêÂ§o de trabalho central
+Espaço de trabalho central
 
 Teste de diferentes modelos
 
-CriaêÂ§êÂ£o e gerenciamento de assets
+Criação e gerenciamento de assets
 
 ### Seedance
 
 Forte continuidade
 
-Narrativa com mêÂºltiplos planos
+Narrativa com múltiplos planos
 
-ConsistêÂªncia de personagem
+Consistência de personagem
 
 ### Kling
 
-Eficiente para cenas com diêÂ¡logo
+Eficiente para cenas com diálogo
 
-MantêÂ©m a identidade do personagem
+Mantém a identidade do personagem
 
-SincronizaêÂ§êÂ£o de êÂ¡udio e vêÂ­deo
+Sincronização de áudio e vídeo
 
 ### Luma AI
 
 Movimento realista
 
-Comportamento cARCKHÉtogrêÂ¡fico de cêÂ¢mera
+Comportamento cinematográfico de câmera
 
-Forte renderizaêÂ§êÂ£o atmosfêÂ©rica
+Forte renderização atmosférica
 
 ### Runway
 
 Controle preciso
 
-EdiêÂ§êÂ£o de movimento
+Edição de movimento
 
 Fluxos de trabalho no estilo VFX
 
 ## Checklist Final
 
-Antes de finalizar seu vêÂ­deo:
+Antes de finalizar seu vídeo:
 
-O assunto principal estêÂ¡ claro em atêÂ© um segundo?
+O assunto principal está claro em até um segundo?
 
-A composiêÂ§êÂ£o êÂ© intencional?
+A composição é intencional?
 
-O espaêÂ§o foi usado corretamente?
+O espaço foi usado corretamente?
 
-A paleta de cores êÂ© consistente?
+A paleta de cores é consistente?
 
 O movimento parece natural?
 
@@ -153,122 +153,122 @@ A ferramenta certa foi usada para cada tarefa?
 
 ## Insight Final
 
-Qualidade cARCKHÉtogrêÂ¡fica êÂ© um sistema:
+Qualidade cinematográfica é um sistema:
 
-Frame ê¢â â direciona a atenêÂ§êÂ£o
+Frame → direciona a atenção
 
-ComposiêÂ§êÂ£o ê¢â â cria significado
+Composição → cria significado
 
-EdiêÂ§êÂ£o ê¢â â constrêÂ³i fluidez
+Edição → constrói fluidez
 
-IA ê¢â â apoia o processo
+IA → apoia o processo
 
-A IA nêÂ£o torna seu vêÂ­deo cARCKHÉtogrêÂ¡fico.  
-VocêÂª torna.
+A IA não torna seu vídeo cinematográfico.  
+Você torna.
 
 ## Tarefa
 
-Crie um vêÂ­deo cARCKHÉtogrêÂ¡fico curto com IA usando uma ferramenta de sua escolha:
+Crie um vídeo cinematográfico curto com IA usando uma ferramenta de sua escolha:
 
 Freepik, Seedance, Kling, Luma ou Runway.
 
 Depois responda:
 
-Por que vocêÂª escolheu essa ferramenta?
+Por que você escolheu essa ferramenta?
 
-Como vocêÂª controlou a composiêÂ§êÂ£o?
+Como você controlou a composição?
 
-Como vocêÂª gerenciou movimento, cor e atenêÂ§êÂ£o?
+Como você gerenciou movimento, cor e atenção?
 
-O que ajudou vocêÂª a alcanêÂ§ar um resultado cARCKHÉtogrêÂ¡fico?
+O que ajudou você a alcançar um resultado cinematográfico?
 
 ---
 
-# Aula 7 ê¢â¬â ConstruêÂ§êÂ£o de Cena no Freepik
+# Aula 7 — Construção de Cena no Freepik
 
 **5:22**
 
-ê°Å¸ââ° **Projeto desta aula:** LINK
+👉 **Projeto desta aula:** LINK
 
 https://www.freepik.com/pikaso/spaces/a1969068-bec9-4506-a4d7-ea1daa300519/invite?payload=eyJpdiI6IkplUEU1bmgvRlBCNXdsUXl0S0h4M3c9PSIsInZhbHVlIjoiU2F3Si84S01NM1EzWU10dW0yNDF5bjRnRDFWdmplYXBHbTNtWFlpL3p1YmdTRkx0QW1wZEpiQlo3YU0wc1pRUTE2WEsyTlJSUkQzUmh5QzcycFNFTzhTTlV5dThWbjVtMTZ2VEgrazYrQmpYTzR1K0liN0ZwWDlwQ3NkK21CblgiLCJtYWMiOiI1NjZlYTQ4MzlkZTc1ZmMzNjE0OWExNjk4YzA1MzY3MmIxOTQ0YzcwMGM2M2IxZDY5ZWM2YzY2OTNlNGVmZDkwIiwidGFnIjoiIn0%3D
 
-Abra para explorar o fluxo de trabalho completo baseado em nêÂ³s usado para construir um storyboard cARCKHÉtogrêÂ¡fico estruturado no Freepik.
+Abra para explorar o fluxo de trabalho completo baseado em nós usado para construir um storyboard cinematográfico estruturado no Freepik.
 
-## ê°Å¸Å½Â¯ Sobre o Que êâ° Esta Etapa
+## 🎯 Sobre o Que É Esta Etapa
 
-NêÂ£o estamos gerando imagens aleatêÂ³rias.
+Não estamos gerando imagens aleatórias.
 
-Estamos construindo uma sequêÂªncia visual controlada ê¢â¬â
+Estamos construindo uma sequência visual controlada —
 
-onde cada plano tem um propêÂ³sito, lêÂ³gica narrativa e ritmo emocional.
+onde cada plano tem um propósito, lógica narrativa e ritmo emocional.
 
-êâ° assim que a IA êÂ© usada em prêÂ©-produêÂ§êÂ£o real e desenvolvimento visual.
+É assim que a IA é usada em pré-produção real e desenvolvimento visual.
 
-## ê°Å¸ââ¹ O Fluxo de Trabalho
+## 📋 O Fluxo de Trabalho
 
-### ETAPA 1 ê¢â¬â Roteiro
+### ETAPA 1 — Roteiro
 
-Divida sua histêÂ³ria em planos. Defina a sequêÂªncia.
+Divida sua história em planos. Defina a sequência.
 
-### ETAPA 2 ê¢â¬â Personagem
+### ETAPA 2 — Personagem
 
 Crie uma identidade visual para seu protagonista usando o Gerador de Imagens.
 
-### ETAPA 3 ê¢â¬â Storyboard em EsboêÂ§o ê¢â¬â Assistente
+### ETAPA 3 — Storyboard em Esboço — Assistente
 
-Gere esboêÂ§os brutos de composiêÂ§êÂ£o ê¢â¬â foque em enquadramento, bloqueio de cena e ritmo, nêÂ£o em detalhes.
+Gere esboços brutos de composição — foque em enquadramento, bloqueio de cena e ritmo, não em detalhes.
 
-### ETAPA 4 ê¢â¬â Render CARCKHÉtogrêÂ¡fico ê¢â¬â Segundo Assistente
+### ETAPA 4 — Render Cinematográfico — Segundo Assistente
 
-Traduza os esboêÂ§os em frames realistas, coloridos e renderizados ê¢â¬â como uma etapa de prêÂ©-visualizaêÂ§êÂ£o.
+Traduza os esboços em frames realistas, coloridos e renderizados — como uma etapa de pré-visualização.
 
-## ê¢Å¡Â ê¯Â¸Â ObservaêÂ§êÂµes Importantes
+## ⚠️ Observações Importantes
 
 A qualidade depende de prompts claros e precisos.
 
-Use referêÂªncias com **@** dentro do Assistente para conectar roteiro, personagem e resultados anteriores.
+Use referências com **@** dentro do Assistente para conectar roteiro, personagem e resultados anteriores.
 
-O primeiro resultado nêÂ£o serêÂ¡ perfeito ê¢â¬â a iteraêÂ§êÂ£o êÂ© normal.
+O primeiro resultado não será perfeito — a iteração é normal.
 
-O Freepik êÂ© pago, mas poderoso, especialmente para pipelines baseados em nêÂ³s.
+O Freepik é pago, mas poderoso, especialmente para pipelines baseados em nós.
 
-## ê°Å¸Å½Â¥ Por Que Este Storyboard Funciona ê¢â¬â LêÂ³gica de DireêÂ§êÂ£o
+## 🎥 Por Que Este Storyboard Funciona — Lógica de Direção
 
-**Plano 1 ê¢â¬â Aberto:** estabelece espaêÂ§o, isolamento e escala.
+**Plano 1 — Aberto:** estabelece espaço, isolamento e escala.
 
-**Plano 2 ê¢â¬â Personagem:** muda o foco para emoêÂ§êÂ£o humana e conexêÂ£o.
+**Plano 2 — Personagem:** muda o foco para emoção humana e conexão.
 
-**Plano 3 ê¢â¬â Close-up de aêÂ§êÂ£o:** cria tensêÂ£o atravêÂ©s do gesto.
+**Plano 3 — Close-up de ação:** cria tensão através do gesto.
 
-**Plano 4 ê¢â¬â Dentro do carro:** muda a perspectiva e aumenta a imersêÂ£o.
+**Plano 4 — Dentro do carro:** muda a perspectiva e aumenta a imersão.
 
-**Plano 5 ê¢â¬â Movimento:** a aêÂ§êÂ£o se transforma em movimento, a energia aumenta.
+**Plano 5 — Movimento:** a ação se transforma em movimento, a energia aumenta.
 
-**Plano 6 ê¢â¬â Aberto novamente:** retorna êÂ  escala, criando encerramento e continuaêÂ§êÂ£o.
+**Plano 6 — Aberto novamente:** retorna à escala, criando encerramento e continuação.
 
 ## Arco Narrativo
 
-EspaêÂ§o ê¢â â Personagem ê¢â â AêÂ§êÂ£o ê¢â â Movimento ê¢â â LiberaêÂ§êÂ£o
+Espaço → Personagem → Ação → Movimento → Liberação
 
-## PrincêÂ­pios-Chave
+## Princípios-Chave
 
-Cada plano tem um propêÂ³sito definido.
+Cada plano tem um propósito definido.
 
-A variaêÂ§êÂ£o de escala dos planos cria ritmo.
+A variação de escala dos planos cria ritmo.
 
-A composiêÂ§êÂ£o guia a atenêÂ§êÂ£o.
+A composição guia a atenção.
 
-A sequêÂªncia expressa solidêÂ£o, determinaêÂ§êÂ£o e avanêÂ§o.
+A sequência expressa solidão, determinação e avanço.
 
-## ê°Å¸ÂÂ  Tarefa
+## 🏠 Tarefa
 
-Crie seu prêÂ³prio storyboard seguindo o mesmo pipeline:
+Crie seu próprio storyboard seguindo o mesmo pipeline:
 
-**HistêÂ³ria ê¢â â Personagem ê¢â â Storyboard em EsboêÂ§o ê¢â â Render CARCKHÉtogrêÂ¡fico**
+**História → Personagem → Storyboard em Esboço → Render Cinematográfico**
 
-Use o link do projeto anexado para todos os prompts ê¢â¬â sinta-se livre para reutilizar e adaptar.
+Use o link do projeto anexado para todos os prompts — sinta-se livre para reutilizar e adaptar.
 
-Nos vemos na prêÂ³xima aula.
+Nos vemos na próxima aula.
 
 ---
 
@@ -276,203 +276,203 @@ Nos vemos na prêÂ³xima aula.
 
 ## Roteiro
 
-SequêÂªncia de storyboard cARCKHÉtogrêÂ¡fico, exatamente 6 imagens separadas, nem mais, nem menos. Cada imagem deve ser gerada individualmente. Todos os planos em proporêÂ§êÂ£o 16:9. Color grading frio e dessaturado em tons azul-acinzentados, granulaêÂ§êÂ£o sutil de filme, iluminaêÂ§êÂ£o de alto contraste, realismo cARCKHÉtogrêÂ¡fico. O personagem deve ser fictêÂ­cio, genêÂ©rico, sem se parecer com qualquer pessoa real identificêÂ¡vel.
+Sequência de storyboard cinematográfico, exatamente 6 imagens separadas, nem mais, nem menos. Cada imagem deve ser gerada individualmente. Todos os planos em proporção 16:9. Color grading frio e dessaturado em tons azul-acinzentados, granulação sutil de filme, iluminação de alto contraste, realismo cinematográfico. O personagem deve ser fictício, genérico, sem se parecer com qualquer pessoa real identificável.
 
 ## PLANO 1
 
-Plano aêÂ©reo extremo aberto com drone, êÂ¢ngulo alto. Um vasto deserto pêÂ³s-apocalêÂ­ptico com uma estrada empoeirada e rachada se estendendo atêÂ© o horizonte. Um muscle car vintage extremamente enferrujado estêÂ¡ meio enterrado na areia, cercado por destroêÂ§os. Um homem mais velho e solitêÂ¡rio, usando um casaco de couro desgastado, se aproxima lentamente por trêÂ¡s. MêÂ¡scara respiradora pendurada no pescoêÂ§o. O vento move levemente seu casaco. Atmosfera: silenciosa, abandonada, vazia.
+Plano aéreo extremo aberto com drone, ângulo alto. Um vasto deserto pós-apocalíptico com uma estrada empoeirada e rachada se estendendo até o horizonte. Um muscle car vintage extremamente enferrujado está meio enterrado na areia, cercado por destroços. Um homem mais velho e solitário, usando um casaco de couro desgastado, se aproxima lentamente por trás. Máscara respiradora pendurada no pescoço. O vento move levemente seu casaco. Atmosfera: silenciosa, abandonada, vazia.
 
 ## PLANO 2
 
-Plano mêÂ©dio, êÂ¢ngulo frontal baixo. O homem mais velho estêÂ¡ em frente ao carro enferrujado. Rugas profundas, pele danificada pelo sol, leve sujeira no rosto, sem sangue, sem ferimentos. ExpressêÂ£o cansada, mas determinada. Ele abaixa a mêÂ¡scara respiradora para o lado. Sombras dramêÂ¡ticas esculpem o rosto. Profundidade de campo rasa.
+Plano médio, ângulo frontal baixo. O homem mais velho está em frente ao carro enferrujado. Rugas profundas, pele danificada pelo sol, leve sujeira no rosto, sem sangue, sem ferimentos. Expressão cansada, mas determinada. Ele abaixa a máscara respiradora para o lado. Sombras dramáticas esculpem o rosto. Profundidade de campo rasa.
 
 ## PLANO 3
 
-Close-up por cima do ombro. A mêÂ£o enluvada do homem puxa firmemente a maêÂ§aneta enferrujada da porta do carro enquanto a porta finalmente cede e abre com forêÂ§a. Poeira e pequenas lascas de ferrugem caem da superfêÂ­cie metêÂ¡lica corroêÂ­da. Detalhe extremo nas texturas ê¢â¬â luva de couro gasta, pintura lascada, metal oxidado. Profundidade de campo rasa, foco fechado na mêÂ£o e na maêÂ§aneta, fundo suavemente desfocado. Momento tenso e silencioso.
+Close-up por cima do ombro. A mão enluvada do homem puxa firmemente a maçaneta enferrujada da porta do carro enquanto a porta finalmente cede e abre com força. Poeira e pequenas lascas de ferrugem caem da superfície metálica corroída. Detalhe extremo nas texturas — luva de couro gasta, pintura lascada, metal oxidado. Profundidade de campo rasa, foco fechado na mão e na maçaneta, fundo suavemente desfocado. Momento tenso e silencioso.
 
 ## PLANO 4
 
-Close-up interno, cabine do carro. O homem no banco do motorista gira uma chave gasta na igniêÂ§êÂ£o. A primeira tentativa falha. A segunda falha. Na terceira tentativa, o motor engasga e liga. VibraêÂ§êÂ£o sutil da cêÂ¢mera causada pelo motor. Sua expressêÂ£o muda de exausta para focada. A luz do painel ilumina suavemente seu rosto.
+Close-up interno, cabine do carro. O homem no banco do motorista gira uma chave gasta na ignição. A primeira tentativa falha. A segunda falha. Na terceira tentativa, o motor engasga e liga. Vibração sutil da câmera causada pelo motor. Sua expressão muda de exausta para focada. A luz do painel ilumina suavemente seu rosto.
 
 ## PLANO 5
 
-Plano mêÂ©dio-aberto em tracking, a partir de um êÂ¢ngulo lateral baixo. O carro enferrujado acelera agressivamente pela estrada rachada do deserto, levantando grandes nuvens de poeira. O motorista êÂ© visêÂ­vel apenas como uma silhueta atravêÂ©s do para-brisa sujo. Movimento forte, energia dinêÂ¢mica.
+Plano médio-aberto em tracking, a partir de um ângulo lateral baixo. O carro enferrujado acelera agressivamente pela estrada rachada do deserto, levantando grandes nuvens de poeira. O motorista é visível apenas como uma silhueta através do para-brisa sujo. Movimento forte, energia dinâmica.
 
 ## PLANO 6
 
-Plano aêÂ©reo aberto em êÂ¢ngulo alto. O carro avanêÂ§a em alta velocidade por uma estrada reta atravêÂ©s de um deserto infinito, deixando para trêÂ¡s uma longa trilha de poeira. O veêÂ­culo fica menor em direêÂ§êÂ£o ao horizonte. Plumas escuras de fumaêÂ§a visêÂ­veis êÂ  distêÂ¢ncia. Atmosfera de isolamento e movimento. SensaêÂ§êÂ£o de fade to black.
+Plano aéreo aberto em ângulo alto. O carro avança em alta velocidade por uma estrada reta através de um deserto infinito, deixando para trás uma longa trilha de poeira. O veículo fica menor em direção ao horizonte. Plumas escuras de fumaça visíveis à distância. Atmosfera de isolamento e movimento. Sensação de fade to black.
 
 ## Regras de Estilo
 
-CARCKHÉtogrêÂ¡fico, iluminaêÂ§êÂ£o realista, still de filme, sem texto, sem logos, sem marca dê¢â¬â¢êÂ¡gua, sem frames extras, sem layout em grade, sem colagem, sem painêÂ©is de quadrinhos, sem mêÂºltiplas cenas em uma êÂºnica imagem.
+Cinematográfico, iluminação realista, still de filme, sem texto, sem logos, sem marca d’água, sem frames extras, sem layout em grade, sem colagem, sem painéis de quadrinhos, sem múltiplas cenas em uma única imagem.
 
 ---
 
 # Personagem
 
-Plano cARCKHÉtogrêÂ¡fico de corpo inteiro de um homem robusto de 40 anos em pêÂ©, olhando diretamente para a cêÂ¢mera, em uma postura forte e firme, com os pêÂ©s afastados na largura dos ombros, postura relaxada, mas sêÂ³lida. Sua linguagem corporal transmite dureza, resiliêÂªncia e intensidade silenciosa.
+Plano cinematográfico de corpo inteiro de um homem robusto de 40 anos em pé, olhando diretamente para a câmera, em uma postura forte e firme, com os pés afastados na largura dos ombros, postura relaxada, mas sólida. Sua linguagem corporal transmite dureza, resiliência e intensidade silenciosa.
 
-Seu rosto estêÂ¡ parcialmente coberto por uma mêÂ¡scara respiradora pesada de metal desgastado, usada completamente sobre o nariz e a boca, nêÂ£o pendurada. A mêÂ¡scara êÂ© arranhada, envelhecida e levemente enferrujada pelo longo uso. As êÂ¡reas visêÂ­veis do rosto, como olhos e testa, mostram sujeira, pequenos hematomas e danos causados pelo sol.
+Seu rosto está parcialmente coberto por uma máscara respiradora pesada de metal desgastado, usada completamente sobre o nariz e a boca, não pendurada. A máscara é arranhada, envelhecida e levemente enferrujada pelo longo uso. As áreas visíveis do rosto, como olhos e testa, mostram sujeira, pequenos hematomas e danos causados pelo sol.
 
-Seu olhar estêÂ¡ fixo diretamente na cêÂ¢mera ê¢â¬â intenso, focado e inflexêÂ­vel.
+Seu olhar está fixo diretamente na câmera — intenso, focado e inflexível.
 
-Ele tem cabelo curto, êÂ¡spero, com mechas grisalhas, e uma aparêÂªncia endurecida e desgastada, adequada para um homem no inêÂ­cio dos 40 anos sobrevivendo a condiêÂ§êÂµes severas.
+Ele tem cabelo curto, áspero, com mechas grisalhas, e uma aparência endurecida e desgastada, adequada para um homem no início dos 40 anos sobrevivendo a condições severas.
 
 ## Roupa
 
-Roupa de sobrevivêÂªncia pêÂ³s-apocalêÂ­ptica robusta ê¢â¬â casaco de couro desgastado com marcas naturais de uso, luvas reforêÂ§adas, calêÂ§as têÂ¡ticas e botas militares muito gastas. Todos os materiais mostram envelhecimento realista, sujeira e uso.
+Roupa de sobrevivência pós-apocalíptica robusta — casaco de couro desgastado com marcas naturais de uso, luvas reforçadas, calças táticas e botas militares muito gastas. Todos os materiais mostram envelhecimento realista, sujeira e uso.
 
 ## Ambiente
 
-Um vasto deserto pêÂ³s-apocalêÂ­ptico com uma estrada empoeirada e rachada se estendendo êÂ  distêÂ¢ncia. DestroêÂ§os enferrujados, veêÂ­culos queimados e colunas fracas de fumaêÂ§a no horizonte. Estruturas em ruêÂ­nas aparecem em silhueta ao fundo. O vento levanta partêÂ­culas de poeira e move levemente as bordas do casaco.
+Um vasto deserto pós-apocalíptico com uma estrada empoeirada e rachada se estendendo à distância. Destroços enferrujados, veículos queimados e colunas fracas de fumaça no horizonte. Estruturas em ruínas aparecem em silhueta ao fundo. O vento levanta partículas de poeira e move levemente as bordas do casaco.
 
-## CêÂ¢mera e ComposiêÂ§êÂ£o
+## Câmera e Composição
 
-Plano cARCKHÉtogrêÂ¡fico em êÂ¢ngulo baixo, ligeiramente abaixo do nêÂ­vel do peito, enquadramento de corpo inteiro com os pêÂ©s claramente visêÂ­veis. ComposiêÂ§êÂ£o centralizada, forte presenêÂ§a vertical, separaêÂ§êÂ£o limpa da silhueta em relaêÂ§êÂ£o ao fundo.
+Plano cinematográfico em ângulo baixo, ligeiramente abaixo do nível do peito, enquadramento de corpo inteiro com os pés claramente visíveis. Composição centralizada, forte presença vertical, separação limpa da silhueta em relação ao fundo.
 
 ## Lente e Realismo
 
-Lente cARCKHÉtogrêÂ¡fica de 35mm, perspectiva natural, sem distorêÂ§êÂ£o. Profundidade de campo realista ê¢â¬â sujeito nêÂ­tido, fundo suavemente desfocado com nêÂ©voa atmosfêÂ©rica. GranulaêÂ§êÂ£o sutil de filme, sem excesso de processamento.
+Lente cinematográfica de 35mm, perspectiva natural, sem distorção. Profundidade de campo realista — sujeito nítido, fundo suavemente desfocado com névoa atmosférica. Granulação sutil de filme, sem excesso de processamento.
 
-## IluminaêÂ§êÂ£o
+## Iluminação
 
-IluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica fisicamente precisa. Luz principal direcional criando destaques definidos e sombras profundas e controladas. Luz de recorte sutil separando a figura do fundo empoeirado.
+Iluminação cinematográfica fisicamente precisa. Luz principal direcional criando destaques definidos e sombras profundas e controladas. Luz de recorte sutil separando a figura do fundo empoeirado.
 
 ## Cor e Tom
 
-Color grading frio e dessaturado em tons azul-acinzentados, com tons terrosos suaves. Tons naturais da pele preservados. Alta faixa dinêÂ¢mica, contraste suave, sem saturaêÂ§êÂ£o artificial.
+Color grading frio e dessaturado em tons azul-acinzentados, com tons terrosos suaves. Tons naturais da pele preservados. Alta faixa dinâmica, contraste suave, sem saturação artificial.
 
 ## Qualidade
 
-Ultra-realista, fotorrealista, texturas hiper-detalhadas de pele, metal, tecido e poeira. Sem estilizaêÂ§êÂ£o.
+Ultra-realista, fotorrealista, texturas hiper-detalhadas de pele, metal, tecido e poeira. Sem estilização.
 
-## RestriêÂ§êÂµes
+## Restrições
 
-Sem estilizaêÂ§êÂ£o, sem elementos de fantasia, sem anatomia exagerada, sem texto, sem logos, sem marca dê¢â¬â¢êÂ¡gua. O personagem deve permanecer genêÂ©rico e nêÂ£o se parecer com qualquer pessoa real identificêÂ¡vel.
+Sem estilização, sem elementos de fantasia, sem anatomia exagerada, sem texto, sem logos, sem marca d’água. O personagem deve permanecer genérico e não se parecer com qualquer pessoa real identificável.
 
 ---
 
-# EsboêÂ§o
+# Esboço
 
-VocêÂª êÂ© um artista profissional de storyboard.
+Você é um artista profissional de storyboard.
 
 ## Tarefa
 
-Crie uma êÂºnica imagem de storyboard cARCKHÉtogrêÂ¡fico contendo exatamente 6 frames organizados em um layout rêÂ­gido de grade 2x3.
+Crie uma única imagem de storyboard cinematográfico contendo exatamente 6 frames organizados em um layout rígido de grade 2x3.
 
 ## Layout
 
-ê¢âÂ Linha superior: PLANO 1, PLANO 2, PLANO 3
+● Linha superior: PLANO 1, PLANO 2, PLANO 3
 
-ê¢âÂ Linha inferior: PLANO 4, PLANO 5, PLANO 6
+● Linha inferior: PLANO 4, PLANO 5, PLANO 6
 
-ê¢âÂ Total: exatamente 6 frames, nem mais, nem menos
+● Total: exatamente 6 frames, nem mais, nem menos
 
-## REGRA CRêÂTICA DE LAYOUT ê¢â¬â Prioridade MêÂ¡xima
+## REGRA CRÍTICA DE LAYOUT — Prioridade Máxima
 
-Cada painel deve conter um verdadeiro frame cARCKHÉtogrêÂ¡fico widescreen 16:9 dentro dele, em estilo letterbox.
+Cada painel deve conter um verdadeiro frame cinematográfico widescreen 16:9 dentro dele, em estilo letterbox.
 
-ê¢âÂ A imagem visêÂ­vel dentro de cada painel deve ser horizontal, ampla, nêÂ£o quadrada
+● A imagem visível dentro de cada painel deve ser horizontal, ampla, não quadrada
 
-ê¢âÂ Os painêÂ©is podem incluir margens vazias acima e abaixo, como letterbox
+● Os painéis podem incluir margens vazias acima e abaixo, como letterbox
 
-ê¢âÂ O conteêÂºdo cARCKHÉtogrêÂ¡fico nêÂ£o deve preencher o painel como um quadrado
+● O conteúdo cinematográfico não deve preencher o painel como um quadrado
 
-ê¢âÂ Cada frame deve parecer um still de filme widescreen colocado dentro de um painel de storyboard
+● Cada frame deve parecer um still de filme widescreen colocado dentro de um painel de storyboard
 
-ê¢âÂ Mantenha proporêÂ§êÂµes widescreen consistentes em todos os 6 painêÂ©is
+● Mantenha proporções widescreen consistentes em todos os 6 painéis
 
-## REGRAS ESTRUTURAIS RêÂGIDAS
+## REGRAS ESTRUTURAIS RÍGIDAS
 
-ê¢âÂ Deve ser uma êÂºnica imagem
+● Deve ser uma única imagem
 
-ê¢âÂ Deve ser uma grade limpa de storyboard 2x3
+● Deve ser uma grade limpa de storyboard 2x3
 
-ê¢âÂ NêÂ£o gere imagens separadas
+● Não gere imagens separadas
 
-ê¢âÂ NêÂ£o crie mais de 6 frames
+● Não crie mais de 6 frames
 
-ê¢âÂ NêÂ£o misture mêÂºltiplos planos em um êÂºnico painel
+● Não misture múltiplos planos em um único painel
 
-ê¢âÂ NêÂ£o altere a ordem dos planos
+● Não altere a ordem dos planos
 
 ## Importante
 
-NêÂ£o invente novos planos.
+Não invente novos planos.
 
 Use o roteiro fornecido exatamente como escrito, do PLANO 1 ao PLANO 6.
 
 Cada frame deve:
 
-ê¢âÂ seguir rigorosamente sua respectiva descriêÂ§êÂ£o de plano
+● seguir rigorosamente sua respectiva descrição de plano
 
-ê¢âÂ preservar o êÂ¢ngulo exato da cêÂ¢mera ê¢â¬â extremo aberto, mêÂ©dio, close-up, aêÂ©reo etc.
+● preservar o ângulo exato da câmera — extremo aberto, médio, close-up, aéreo etc.
 
-ê¢âÂ preservar composiêÂ§êÂ£o, aêÂ§êÂ£o e clima
+● preservar composição, ação e clima
 
-ê¢âÂ ser composto como um still cARCKHÉtogrêÂ¡fico, com sensaêÂ§êÂ£o anamêÂ³rfica e enquadramento horizontal
+● ser composto como um still cinematográfico, com sensação anamórfica e enquadramento horizontal
 
 ## Estilo
 
-ê¢âÂ esboêÂ§o a lêÂ¡pis em preto e branco
+● esboço a lápis em preto e branco
 
-ê¢âÂ estilo de desenho bruto de storyboard
+● estilo de desenho bruto de storyboard
 
-ê¢âÂ alto contraste, linhas expressivas
+● alto contraste, linhas expressivas
 
-ê¢âÂ composiêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
+● composição cinematográfica
 
-ê¢âÂ sem cor
+● sem cor
 
 ## Personagem
 
-ê¢âÂ Mantenha o personagem consistente em todos os frames
+● Mantenha o personagem consistente em todos os frames
 
-ê¢âÂ Use a imagem de referêÂªncia, se fornecida
+● Use a imagem de referência, se fornecida
 
-ê¢âÂ NêÂ£o reproduza nenhuma pessoa real identificêÂ¡vel
+● Não reproduza nenhuma pessoa real identificável
 
-ê¢âÂ Mantenha o personagem genêÂ©rico
+● Mantenha o personagem genérico
 
 ## Clareza Visual
 
-ê¢âÂ silhuetas claras e legêÂ­veis
+● silhuetas claras e legíveis
 
-ê¢âÂ ambientes simplificados, mas precisos
+● ambientes simplificados, mas precisos
 
-ê¢âÂ foco na composiêÂ§êÂ£o acima do microdetalhe
+● foco na composição acima do microdetalhe
 
-## Regras de SaêÂ­da
+## Regras de Saída
 
-ê¢âÂ Uma êÂºnica imagem apenas
+● Uma única imagem apenas
 
-ê¢âÂ Grade limpa de storyboard com bordas visêÂ­veis
+● Grade limpa de storyboard com bordas visíveis
 
-ê¢âÂ EspaêÂ§amento e alinhamento uniformes
+● Espaçamento e alinhamento uniformes
 
-ê¢âÂ Sem texto, sem legendas
+● Sem texto, sem legendas
 
-ê¢âÂ Sem logos ou marcas dê¢â¬â¢êÂ¡gua
+● Sem logos ou marcas d’água
 
 ## Objetivo
 
-Criar uma folha limpa de storyboard cARCKHÉtogrêÂ¡fico com 6 painêÂ©is, 3 em cima e 3 embaixo, onde cada painel contêÂ©m um verdadeiro plano cARCKHÉtogrêÂ¡fico widescreen 16:9, seguindo rigorosamente o roteiro.
+Criar uma folha limpa de storyboard cinematográfico com 6 painéis, 3 em cima e 3 embaixo, onde cada painel contém um verdadeiro plano cinematográfico widescreen 16:9, seguindo rigorosamente o roteiro.
 
-## ReforêÂ§o Adicional
+## Reforço Adicional
 
-Widescreen anamêÂ³rfico, frames de filme em letterbox dentro dos painêÂ©is, composiêÂ§êÂ£o cARCKHÉtogrêÂ¡fica horizontal, sem imagens quadradas, sem enquadramento 1:1.
+Widescreen anamórfico, frames de filme em letterbox dentro dos painéis, composição cinematográfica horizontal, sem imagens quadradas, sem enquadramento 1:1.
 
 ---
 
 # Storyboard Renderizado
 
-Crie uma sequêÂªncia de storyboard cARCKHÉtogrêÂ¡fico fotorrealista usando **@sketch** como referêÂªncia de composiêÂ§êÂ£o e **@character** como referêÂªncia de personagem.
+Crie uma sequência de storyboard cinematográfico fotorrealista usando **@sketch** como referência de composição e **@character** como referência de personagem.
 
-O resultado deve parecer stills reais de filme live-action ê¢â¬â nêÂ£o ilustraêÂ§êÂ£o, nêÂ£o concept art, nêÂ£o renderizaêÂ§êÂ£o estilizada.
+O resultado deve parecer stills reais de filme live-action — não ilustração, não concept art, não renderização estilizada.
 
-## OBJETIVO CRêÂTICO
+## OBJETIVO CRÍTICO
 
-Recriar o storyboard de **@sketch** com a maior precisêÂ£o possêÂ­vel, preservando composiêÂ§êÂ£o, êÂ¢ngulos de cêÂ¢mera e relaêÂ§êÂµes espaciais, enquanto renderiza tudo com qualidade cARCKHÉtogrêÂ¡fica realista.
+Recriar o storyboard de **@sketch** com a maior precisão possível, preservando composição, ângulos de câmera e relações espaciais, enquanto renderiza tudo com qualidade cinematográfica realista.
 
 ## ESTRUTURA
 
@@ -480,113 +480,113 @@ Gere exatamente 6 imagens.
 
 Cada imagem = um plano.
 
-NêÂ£o:
+Não:
 
-ê¢âÂ combine planos em uma grade
+● combine planos em uma grade
 
-ê¢âÂ crie uma folha de contato
+● crie uma folha de contato
 
-ê¢âÂ crie mêÂºltiplos painêÂ©is dentro de uma êÂºnica imagem
+● crie múltiplos painéis dentro de uma única imagem
 
-ê¢âÂ gere mais de 6 imagens
+● gere mais de 6 imagens
 
-## FORMATO ê¢â¬â RêÂGIDO
+## FORMATO — RÍGIDO
 
-Todas as imagens devem ser frames cARCKHÉtogrêÂ¡ficos widescreen:
+Todas as imagens devem ser frames cinematográficos widescreen:
 
-ê¢âÂ composiêÂ§êÂ£o horizontal
+● composição horizontal
 
-ê¢âÂ proporêÂ§êÂ£o aproximada de 16:9
+● proporção aproximada de 16:9
 
-ê¢âÂ claramente mais largas do que altas
+● claramente mais largas do que altas
 
-ê¢âÂ nêÂ£o quadradas
+● não quadradas
 
-ê¢âÂ nêÂ£o cortar verticalmente
+● não cortar verticalmente
 
-## REGRAS DE REFERêÅ NCIA
+## REGRAS DE REFERÊNCIA
 
-**@sketch** ê¢â â composiêÂ§êÂ£o, enquadramento e êÂ¢ngulos de cêÂ¢mera apenas
+**@sketch** → composição, enquadramento e ângulos de câmera apenas
 
-**@character** ê¢â â aparêÂªncia apenas
+**@character** → aparência apenas
 
-NêÂ£o misture funêÂ§êÂµes.
+Não misture funções.
 
-## TRAVA GLOBAL DE COMPOSIêâ¡êÆO
+## TRAVA GLOBAL DE COMPOSIÇÃO
 
-ê¢âÂ corresponder exatamente aos êÂ¢ngulos de cêÂ¢mera
+● corresponder exatamente aos ângulos de câmera
 
-ê¢âÂ corresponder ao posicionamento do sujeito
+● corresponder ao posicionamento do sujeito
 
-ê¢âÂ corresponder êÂ s distêÂ¢ncias e escala
+● corresponder às distâncias e escala
 
-ê¢âÂ corresponder êÂ  perspectiva e êÂ  linha do horizonte
+● corresponder à perspectiva e à linha do horizonte
 
-ê¢âÂ preservar espaêÂ§o negativo
+● preservar espaço negativo
 
-Sem reinterpretaêÂ§êÂ£o.
+Sem reinterpretação.
 
-## TRAVA DE DIREêâ¡êÆO ê¢â¬â CRêÂTICA
+## TRAVA DE DIREÇÃO — CRÍTICA
 
-ê¢âÂ a direêÂ§êÂ£o do movimento deve corresponder ao esboêÂ§o
+● a direção do movimento deve corresponder ao esboço
 
-ê¢âÂ sem inverter ou espelhar
+● sem inverter ou espelhar
 
-ê¢âÂ a orientaêÂ§êÂ£o do carro deve permanecer idêÂªntica
+● a orientação do carro deve permanecer idêntica
 
-ê¢âÂ a orientaêÂ§êÂ£o do personagem deve permanecer idêÂªntica
+● a orientação do personagem deve permanecer idêntica
 
-Se uma estrada estiver visêÂ­vel:
+Se uma estrada estiver visível:
 
-ê¢â â o veêÂ­culo deve seguir a direêÂ§êÂ£o exata dessa estrada
+→ o veículo deve seguir a direção exata dessa estrada
 
-ê¢â â o ponto de fuga deve corresponder ao esboêÂ§o
+→ o ponto de fuga deve corresponder ao esboço
 
 ## TRAVA DE MICRODETALHES
 
-ê¢âÂ PLANO 3: posiêÂ§êÂ£o exata da mêÂ£o, êÂ¢ngulo de pegada e contato com a maêÂ§aneta
+● PLANO 3: posição exata da mão, ângulo de pegada e contato com a maçaneta
 
-ê¢âÂ PLANO 4: a cêÂ¢mera dentro do carro deve corresponder ao êÂ¢ngulo lateral do esboêÂ§o
+● PLANO 4: a câmera dentro do carro deve corresponder ao ângulo lateral do esboço
 
-ê¢âÂ PLANO 5: o êÂ¢ngulo do carro deve ser 3/4 e se mover da esquerda para a direita
+● PLANO 5: o ângulo do carro deve ser 3/4 e se mover da esquerda para a direita
 
-ê¢âÂ PLANO 6: o carro deve se afastar ao longo da perspectiva da estrada
+● PLANO 6: o carro deve se afastar ao longo da perspectiva da estrada
 
-Sem aproximaêÂ§êÂµes.
+Sem aproximações.
 
 ---
 
-# LISTA DE PLANOS ê¢â¬â SIGA EXATAMENTE
+# LISTA DE PLANOS — SIGA EXATAMENTE
 
-## PLANO 1 ê¢â¬â AêÂ©reo Extremo Aberto
+## PLANO 1 — Aéreo Extremo Aberto
 
-êângulo alto. Vasto deserto vazio.
+Ângulo alto. Vasto deserto vazio.
 
-Estrada rachada se estendendo êÂ  distêÂ¢ncia.
+Estrada rachada se estendendo à distância.
 
 Carro posicionado no lado esquerdo do quadro.
 
-Homem caminhando da direita em direêÂ§êÂ£o ao carro, de costas para a cêÂ¢mera.
+Homem caminhando da direita em direção ao carro, de costas para a câmera.
 
-Grande espaêÂ§o negativo.
+Grande espaço negativo.
 
-## PLANO 2 ê¢â¬â MêÂ©dio Frontal
+## PLANO 2 — Médio Frontal
 
-Homem centralizado no quadro, em pêÂ© na frente do carro.
+Homem centralizado no quadro, em pé na frente do carro.
 
-CêÂ¢mera levemente baixa, frontal.
+Câmera levemente baixa, frontal.
 
-Carro atrêÂ¡s dele voltado para a cêÂ¢mera.
+Carro atrás dele voltado para a câmera.
 
-MêÂ¡scara visêÂ­vel no peito.
+Máscara visível no peito.
 
 Luz direcional forte moldando o rosto.
 
-## PLANO 3 ê¢â¬â Close-up por Cima do Ombro
+## PLANO 3 — Close-up por Cima do Ombro
 
-A mêÂ£o entra pelo lado esquerdo do quadro.
+A mão entra pelo lado esquerdo do quadro.
 
-Segura a maêÂ§aneta enferrujada da porta do carro no lado direito.
+Segura a maçaneta enferrujada da porta do carro no lado direito.
 
 Enquadramento fechado.
 
@@ -594,79 +594,79 @@ Lascas de ferrugem caindo.
 
 Profundidade de campo rasa.
 
-## PLANO 4 ê¢â¬â Close-up Interno
+## PLANO 4 — Close-up Interno
 
-CêÂ¢mera a partir do lado do passageiro.
+Câmera a partir do lado do passageiro.
 
 Motorista no lado esquerdo do quadro.
 
-MêÂ£os no volante e na igniêÂ§êÂ£o.
+Mãos no volante e na ignição.
 
-Painel visêÂ­vel.
+Painel visível.
 
 Luz suave da janela.
 
-## PLANO 5 ê¢â¬â Tracking Lateral ê¢â¬â RêÂGIDO
+## PLANO 5 — Tracking Lateral — RÍGIDO
 
 Carro se movendo da esquerda para a direita.
 
-êângulo baixo.
+Ângulo baixo.
 
 Vista frontal-lateral em 3/4.
 
-Poeira ficando para trêÂ¡s seguindo a mesma direêÂ§êÂ£o.
+Poeira ficando para trás seguindo a mesma direção.
 
-Carro levemente inclinado em direêÂ§êÂ£o êÂ  cêÂ¢mera, mas se movendo para frente.
+Carro levemente inclinado em direção à câmera, mas se movendo para frente.
 
-NêÂ£o:
+Não:
 
-ê¢âÂ inverter a direêÂ§êÂ£o
+● inverter a direção
 
-ê¢âÂ centralizar o carro incorretamente
+● centralizar o carro incorretamente
 
-ê¢âÂ mudar o êÂ¢ngulo do movimento
+● mudar o ângulo do movimento
 
-## PLANO 6 ê¢â¬â AêÂ©reo Aberto em êângulo Alto ê¢â¬â RêÂGIDO
+## PLANO 6 — Aéreo Aberto em Ângulo Alto — RÍGIDO
 
-êângulo muito alto.
+Ângulo muito alto.
 
-A estrada corre diagonalmente do canto inferior esquerdo atêÂ© o horizonte no canto superior direito.
+A estrada corre diagonalmente do canto inferior esquerdo até o horizonte no canto superior direito.
 
-Carro posicionado na êÂ¡rea inferior esquerda do quadro.
+Carro posicionado na área inferior esquerda do quadro.
 
-Carro se afastando da cêÂ¢mera ao longo da estrada em direêÂ§êÂ£o ao horizonte.
+Carro se afastando da câmera ao longo da estrada em direção ao horizonte.
 
-A trilha de poeira segue exatamente a linha da estrada atrêÂ¡s do carro.
+A trilha de poeira segue exatamente a linha da estrada atrás do carro.
 
-O carro fica menor com a distêÂ¢ncia.
+O carro fica menor com a distância.
 
-O ponto de fuga deve se alinhar com a direêÂ§êÂ£o da estrada.
+O ponto de fuga deve se alinhar com a direção da estrada.
 
-FumaêÂ§a distante perto do horizonte, ligeiramente êÂ  direita do centro.
+Fumaça distante perto do horizonte, ligeiramente à direita do centro.
 
-Grande espaêÂ§o vazio domina o quadro.
+Grande espaço vazio domina o quadro.
 
-NêÂ£o:
+Não:
 
-ê¢âÂ colocar o carro no centro
+● colocar o carro no centro
 
-ê¢âÂ mudar a direêÂ§êÂ£o da estrada
+● mudar a direção da estrada
 
-ê¢âÂ rotacionar a perspectiva
+● rotacionar a perspectiva
 
-ê¢âÂ alterar o ponto de fuga
+● alterar o ponto de fuga
 
 ## PERSONAGEM
 
 Use **@character** exatamente:
 
-ê¢âÂ mesmo rosto
+● mesmo rosto
 
-ê¢âÂ mesma mêÂ¡scara respiradora
+● mesma máscara respiradora
 
-ê¢âÂ mesmo casaco, luvas e botas
+● mesmo casaco, luvas e botas
 
-ê¢âÂ mesmas proporêÂ§êÂµes
+● mesmas proporções
 
 O personagem deve permanecer consistente em todos os 6 planos.
 
@@ -674,143 +674,143 @@ O personagem deve permanecer consistente em todos os 6 planos.
 
 Siga **@sketch**:
 
-ê¢âÂ deserto pêÂ³s-apocalêÂ­ptico
+● deserto pós-apocalíptico
 
-ê¢âÂ estrada rachada
+● estrada rachada
 
-ê¢âÂ carro enferrujado
+● carro enferrujado
 
-ê¢âÂ destroêÂ§os
+● destroços
 
-ê¢âÂ fumaêÂ§a distante
+● fumaça distante
 
-Apenas aumente o realismo, nêÂ£o redesenhe o layout.
+Apenas aumente o realismo, não redesenhe o layout.
 
 ## ESTILO
 
-ê¢âÂ fotorrealista
+● fotorrealista
 
-ê¢âÂ iluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
+● iluminação cinematográfica
 
-ê¢âÂ materiais realistas ê¢â¬â ferrugem, poeira, couro, metal, pele
+● materiais realistas — ferrugem, poeira, couro, metal, pele
 
-ê¢âÂ tons frios e dessaturados azul-acinzentados
+● tons frios e dessaturados azul-acinzentados
 
-ê¢âÂ granulaêÂ§êÂ£o sutil de filme
+● granulação sutil de filme
 
-ê¢âÂ profundidade de campo natural
+● profundidade de campo natural
 
-Evite estilizaêÂ§êÂ£o.
+Evite estilização.
 
-## SAêÂDA
+## SAÍDA
 
-ê¢âÂ exatamente 6 imagens
+● exatamente 6 imagens
 
-ê¢âÂ um plano por imagem
+● um plano por imagem
 
-ê¢âÂ enquadramento cARCKHÉtogrêÂ¡fico widescreen
+● enquadramento cinematográfico widescreen
 
-ê¢âÂ sem texto
+● sem texto
 
-ê¢âÂ sem marca dê¢â¬â¢êÂ¡gua
+● sem marca d’água
 
 ## REGRA FINAL
 
-O resultado deve parecer que o storyboard original de **@sketch** foi traduzido diretamente para imagens cARCKHÉtogrêÂ¡ficas reais, sem alterar composiêÂ§êÂ£o, enquadramento ou direêÂ§êÂ£o.
+O resultado deve parecer que o storyboard original de **@sketch** foi traduzido diretamente para imagens cinematográficas reais, sem alterar composição, enquadramento ou direção.
 
 ---
 
-# Aula 8 ê¢â¬â GeraêÂ§êÂ£o de Movimento no Seedance
+# Aula 8 — Geração de Movimento no Seedance
 
 **13:51**
 
-Esta aula explica como controlar o movimento na geraêÂ§êÂ£o de vêÂ­deo usando a mentalidade de um diretor de cARCKHÉ.
+Esta aula explica como controlar o movimento na geração de vídeo usando a mentalidade de um diretor de cinema.
 
-Um diretor nêÂ£o adivinha ê¢â¬â ele observa, mede, sequencia e testa.
+Um diretor não adivinha — ele observa, mede, sequencia e testa.
 
-## ê¢ÅÂ¨ Ideia Central
+## ✨ Ideia Central
 
-Todo movimento êÂ© construêÂ­do sobre trêÂªs elementos:
+Todo movimento é construído sobre três elementos:
 
-ê¢Å¡Â¡ **ForêÂ§a** ê¢â¬â o que impulsiona o movimento
+⚡ **Força** — o que impulsiona o movimento
 
-ê¢ÂÂ±ê¯Â¸Â **Tempo** ê¢â¬â quanto tempo as aêÂ§êÂµes levam
+⏱️ **Tempo** — quanto tempo as ações levam
 
-ê¢Å¡âê¯Â¸Â **Peso** ê¢â¬â como os objetos se comportam fisicamente
+⚖️ **Peso** — como os objetos se comportam fisicamente
 
-O Seedance entende fêÂ­sica, nêÂ£o adjetivos.
+O Seedance entende física, não adjetivos.
 
-## ê°Å¸Â§Â  Como um Diretor Pensa
+## 🧠 Como um Diretor Pensa
 
 Antes de escrever uma cena, defina:
 
-ê°Å¸âÂ· **CêÂ¢mera** ê¢â¬â onde ela estêÂ¡ e como se move
+📷 **Câmera** — onde ela está e como se move
 
-ê°Å¸âÂ¥ **ForêÂ§a** ê¢â¬â explosêÂ£o, gravidade, empurrêÂ£o, salto
+💥 **Força** — explosão, gravidade, empurrão, salto
 
-ê°Å¸ââ **SequêÂªncia** ê¢â¬â o que acontece primeiro ê¢â â por êÂºltimo
+🔄 **Sequência** — o que acontece primeiro → por último
 
-ê¢ÂÂ³ **Atrasos** ê¢â¬â diferenêÂ§as de timing entre as aêÂ§êÂµes
+⏳ **Atrasos** — diferenças de timing entre as ações
 
-ê°Å¸âÂê¯Â¸Â **PercepêÂ§êÂ£o** ê¢â¬â o que o espectador vivencia
+👁️ **Percepção** — o que o espectador vivencia
 
-**Movimento = sequêÂªncia controlada de eventos**
+**Movimento = sequência controlada de eventos**
 
-## ê°Å¸Å½Â¥ Sistema Central ê¢â¬â Como Construir uma Cena
+## 🎥 Sistema Central — Como Construir uma Cena
 
 Todo prompt forte segue esta estrutura:
 
-## 1. ê¢Å¡Â¡ ForêÂ§a
+## 1. ⚡ Força
 
 O que inicia o movimento?
 
 Impacto
 
-AceleraêÂ§êÂ£o
+Aceleração
 
 Gravidade
 
-InteraêÂ§êÂ£o
+Interação
 
-## 2. ê°Å¸ââ SequêÂªncia
+## 2. 🔄 Sequência
 
 Ordem dos eventos no tempo:
 
-AêÂ§êÂ£o principal primeiro
+Ação principal primeiro
 
-Movimento secundêÂ¡rio depois
+Movimento secundário depois
 
-Efeitos residuais por êÂºltimo
+Efeitos residuais por último
 
-**Regra:** grande ê¢â â pequeno ê¢â â partêÂ­culas, como poeira, fumaêÂ§a e detritos.
+**Regra:** grande → pequeno → partículas, como poeira, fumaça e detritos.
 
-## 3. ê°Å¸âÂ· CêÂ¢mera
+## 3. 📷 Câmera
 
-A cêÂ¢mera define a percepêÂ§êÂ£o:
+A câmera define a percepção:
 
-PosiêÂ§êÂ£o: baixa, aberta, close-up
+Posição: baixa, aberta, close-up
 
 Movimento: pan, tilt, dolly, orbit, tremor
 
-Comportamento: estêÂ¡vel vs. handheld
+Comportamento: estável vs. handheld
 
-## 4. ê°Å¸Â§Â ReaêÂ§êÂ£o Humana
+## 4. 🧍 Reação Humana
 
-A emoêÂ§êÂ£o êÂ© mostrada fisicamente:
+A emoção é mostrada fisicamente:
 
-RespiraêÂ§êÂ£o
+Respiração
 
 Micromovimentos
 
 Foco dos olhos
 
-TensêÂ£o corporal
+Tensão corporal
 
-Nunca diga a emoêÂ§êÂ£o ê¢â¬â mostre-a atravêÂ©s do movimento.
+Nunca diga a emoção — mostre-a através do movimento.
 
-## ê°Å¸Â§Âª O Que os Exemplos Demonstram
+## 🧪 O Que os Exemplos Demonstram
 
-## ê°Å¸Å½Â¥ Movimento de CêÂ¢mera
+## 🎥 Movimento de Câmera
 
 Helmet cam
 
@@ -818,11 +818,11 @@ Tracking shots
 
 Drone follow
 
-êârbita contêÂ­nua
+Órbita contínua
 
 Pull-back constante
 
-## ê¢Å¡âê¯Â¸Â Camadas de FêÂ­sica
+## ⚖️ Camadas de Física
 
 Movimento grande primeiro
 
@@ -832,37 +832,37 @@ Depois efeitos atrasados
 
 Exemplos:
 
-Detritos ê¢â â poeira ê¢â â fumaêÂ§a
+Detritos → poeira → fumaça
 
-Respingo ê¢â â gotas ê¢â â nêÂ©voa
+Respingo → gotas → névoa
 
-## ê¢ÂÂ±ê¯Â¸Â Controle de Timing
+## ⏱️ Controle de Timing
 
-AêÂ§êÂ£o em tempo real
+Ação em tempo real
 
-30% em cêÂ¢mera lenta
+30% em câmera lenta
 
-DuraêÂ§êÂµes precisas, como 0,3s, 1,2s etc.
+Durações precisas, como 0,3s, 1,2s etc.
 
 O timing cria realismo.
 
-## ê°Å¸âÂ Movimento SecundêÂ¡rio
+## 🔁 Movimento Secundário
 
-Tudo continua depois da aêÂ§êÂ£o principal:
+Tudo continua depois da ação principal:
 
 A poeira permanece no ar
 
-A fumaêÂ§a deixa rastros
+A fumaça deixa rastros
 
-A êÂ¡gua fica suspensa no ar
+A água fica suspensa no ar
 
 Essas camadas criam profundidade e realismo.
 
-## ê°Å¸ËÂ¶ EmoêÂ§êÂ£o AtravêÂ©s do Movimento
+## 😶 Emoção Através do Movimento
 
 Em vez de:
 
-ê¢ÂÅ ê¢â¬ÅEle estêÂ¡ assustadoê¢â¬Â
+❌ “Ele está assustado”
 
 Mostre:
 
@@ -870,277 +870,277 @@ Dedos escorregando
 
 Olhos se arregalando
 
-RespiraêÂ§êÂ£o mudando
+Respiração mudando
 
-## ê°Å¸âÅ Regras-Chave
+## 📌 Regras-Chave
 
-ê¢Ââ Sem descriêÂ§êÂµes vagas
+❗ Sem descrições vagas
 
-ê°Å¸âÂ Use detalhes mensurêÂ¡veis, como tempo, distêÂ¢ncia e êÂ¢ngulo
+📏 Use detalhes mensuráveis, como tempo, distância e ângulo
 
-ê°Å¸Å½Â¯ Foque em aêÂ§êÂµes observêÂ¡veis
+🎯 Foque em ações observáveis
 
-ê°Å¸ââ Pense sempre em sequêÂªncias
+🔄 Pense sempre em sequências
 
-ê°Å¸Å½Â¥ Sempre defina o comportamento da cêÂ¢mera
+🎥 Sempre defina o comportamento da câmera
 
-## ê°Å¸Â§Â  ConclusêÂ£o Final
+## 🧠 Conclusão Final
 
-VocêÂª nêÂ£o precisa descrever tudo.
+Você não precisa descrever tudo.
 
-VocêÂª sêÂ³ precisa de:
+Você só precisa de:
 
-ForêÂ§a
+Força
 
-SequêÂªncia
+Sequência
 
-CêÂ¢mera
+Câmera
 
-ReaêÂ§êÂ£o humana
+Reação humana
 
 O Seedance converte isso em movimento.
 
-## ê°Å¸âÂ Tarefa
+## 📝 Tarefa
 
-Crie sua prêÂ³pria cena usando este mêÂ©todo.
+Crie sua própria cena usando este método.
 
 Inclua:
 
-ê¢Å¡Â¡ ForêÂ§a
+⚡ Força
 
-ê°Å¸ââ SequêÂªncia
+🔄 Sequência
 
-ê°Å¸âÂ· CêÂ¢mera
+📷 Câmera
 
-ê°Å¸Â§Â ReaêÂ§êÂ£o humana
+🧍 Reação humana
 
 Depois explique:
 
 Por que essa velocidade?
 
-Por que essa cêÂ¢mera?
+Por que essa câmera?
 
-O que o espectador sente, sem nomear emoêÂ§êÂµes?
+O que o espectador sente, sem nomear emoções?
 
-Mostre tudo atravêÂ©s do movimento e do timing.
+Mostre tudo através do movimento e do timing.
 
 ---
 
-# Aula 9 ê¢â¬â Controle de CêÂ¢mera no Kling
+# Aula 9 — Controle de Câmera no Kling
 
 **13:42**
 
-## ê¢Å¡Â¡ê¯Â¸Â Movimento de CêÂ¢mera CARCKHÉtogrêÂ¡fico ê¢â¬â AnêÂ¡lise Profissional
+## ⚡️ Movimento de Câmera Cinematográfico — Análise Profissional
 
-OlêÂ¡, pessoal. Hoje vamos analisar de forma estruturada e profissional o movimento de cêÂ¢mera cARCKHÉtogrêÂ¡fico e como aplicêÂ¡-lo com intenêÂ§êÂ£o.
+Olá, pessoal. Hoje vamos analisar de forma estruturada e profissional o movimento de câmera cinematográfico e como aplicá-lo com intenção.
 
-Nesta aula, vocêÂª vai entender nêÂ£o apenas a diferenêÂ§a têÂ©cnica entre **dolly**, **zoom** e **dolly zoom**, mas ê¢â¬â mais importante ainda ê¢â¬â o propêÂ³sito narrativo de cada um.
+Nesta aula, você vai entender não apenas a diferença técnica entre **dolly**, **zoom** e **dolly zoom**, mas — mais importante ainda — o propósito narrativo de cada um.
 
-O objetivo nêÂ£o êÂ© apenas saber o que usar, mas quando e por que usar, para alcanêÂ§ar resultados verdadeiramente cARCKHÉtogrêÂ¡ficos.
+O objetivo não é apenas saber o que usar, mas quando e por que usar, para alcançar resultados verdadeiramente cinematográficos.
 
-## ê°Å¸Å½Â¬ PrincêÂ­pio Central
+## 🎬 Princípio Central
 
-**Dolly** ê¢â¬â a cêÂ¢mera se move fisicamente pelo espaêÂ§o.  
-Isso introduz paralaxe, profundidade e uma forte sensaêÂ§êÂ£o de realismo.
+**Dolly** — a câmera se move fisicamente pelo espaço.  
+Isso introduz paralaxe, profundidade e uma forte sensação de realismo.
 
-**Zoom** ê¢â¬â a lente muda a distêÂ¢ncia focal sem movimento da cêÂ¢mera.  
+**Zoom** — a lente muda a distância focal sem movimento da câmera.  
 O resultado parece mais plano, mais observacional e menos imersivo.
 
-**Dolly Zoom** ê¢â¬â um efeito combinado em que o movimento da cêÂ¢mera e o zoom se opêÂµem.  
-Isso cria distorêÂ§êÂ£o espacial, frequentemente usada para provocar tensêÂ£o ou desconforto psicolêÂ³gico.
+**Dolly Zoom** — um efeito combinado em que o movimento da câmera e o zoom se opõem.  
+Isso cria distorção espacial, frequentemente usada para provocar tensão ou desconforto psicológico.
 
-## ê°Å¸ââ° Regra de Ouro
+## 👉 Regra de Ouro
 
-Use **dolly** para criar imersêÂ£o e profundidade cARCKHÉtogrêÂ¡fica.
+Use **dolly** para criar imersão e profundidade cinematográfica.
 
 Use **zoom** para enquadramento observacional ou com estilo documental.
 
-Use **dolly zoom** para introduzir desorientaêÂ§êÂ£o e tensêÂ£o emocional.
+Use **dolly zoom** para introduzir desorientação e tensão emocional.
 
-## ê¢Å¡Â¡ê¯Â¸Â O Que VocêÂª Vai Aprender Nesta Aula
+## ⚡️ O Que Você Vai Aprender Nesta Aula
 
-Uma anêÂ¡lise completa de mais de 25 movimentos de cêÂ¢mera, como dolly, truck, pan, tilt, crane, orbit e outros.
+Uma análise completa de mais de 25 movimentos de câmera, como dolly, truck, pan, tilt, crane, orbit e outros.
 
-A intenêÂ§êÂ£o cARCKHÉtogrêÂ¡fica por trêÂ¡s de cada movimento e como ele êÂ© usado no cARCKHÉ profissional.
+A intenção cinematográfica por trás de cada movimento e como ele é usado no cinema profissional.
 
-Como o movimento de cêÂ¢mera molda a percepêÂ§êÂ£o emocional:
+Como o movimento de câmera molda a percepção emocional:
 
-**Intimidade** ê¢â â dolly in
+**Intimidade** → dolly in
 
-**Isolamento** ê¢â â dolly out
+**Isolamento** → dolly out
 
-**TensêÂ£o** ê¢â â dutch angle / dolly zoom
+**Tensão** → dutch angle / dolly zoom
 
-**Escala** ê¢â â crane shots / movimento espacial amplo
+**Escala** → crane shots / movimento espacial amplo
 
-Como a paralaxe aumenta a profundidade por meio da separaêÂ§êÂ£o entre primeiro plano, sujeito e fundo.
+Como a paralaxe aumenta a profundidade por meio da separação entre primeiro plano, sujeito e fundo.
 
-A distinêÂ§êÂ£o crêÂ­tica entre movimento de cêÂ¢mera e movimento de lente.
+A distinção crítica entre movimento de câmera e movimento de lente.
 
-TêÂ©cnicas para alcanêÂ§ar uma aparêÂªncia cARCKHÉtogrêÂ¡fica premium em vêÂ­deos gerados por IA.
+Técnicas para alcançar uma aparência cinematográfica premium em vídeos gerados por IA.
 
-## ê°Å¸Å½Â¥ Sistema de DemonstraêÂ§êÂ£o
+## 🎥 Sistema de Demonstração
 
-Todos os movimentos sêÂ£o ilustrados dentro de uma êÂºnica cena controlada ê¢â¬â um esqueleto dentro de uma suêÂ­te de hotel de luxo.
+Todos os movimentos são ilustrados dentro de uma única cena controlada — um esqueleto dentro de uma suíte de hotel de luxo.
 
-Isso permite observar com precisêÂ£o:
+Isso permite observar com precisão:
 
-VariaêÂ§êÂ£o de profundidade
+Variação de profundidade
 
 Movimento relativo dos objetos
 
 Comportamento do fundo
 
-PercepêÂ§êÂ£o cARCKHÉtogrêÂ¡fica geral
+Percepção cinematográfica geral
 
-## ê°Å¸Å½Â¬ Guia PrêÂ¡tico de ReferêÂªncia
+## 🎬 Guia Prático de Referência
 
-Para criar proximidade emocional ê¢â â **dolly in**
+Para criar proximidade emocional → **dolly in**
 
-Para enfatizar escala ou solidêÂ£o ê¢â â **dolly out**
+Para enfatizar escala ou solidão → **dolly out**
 
-Para revelar verticalmente, de baixo para cima ê¢â â **tilt up**
+Para revelar verticalmente, de baixo para cima → **tilt up**
 
-Para conectar elementos visuais ê¢â â **rack focus**
+Para conectar elementos visuais → **rack focus**
 
-Para alcanêÂ§ar uma sensaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica premium ê¢â â **arc shot**
+Para alcançar uma sensação cinematográfica premium → **arc shot**
 
-Para introduzir realismo ou energia documental ê¢â â **handheld**
+Para introduzir realismo ou energia documental → **handheld**
 
-Para criar desconforto ou instabilidade ê¢â â **dutch angle**
+Para criar desconforto ou instabilidade → **dutch angle**
 
-Para adicionar impacto ou choque ê¢â â **fast dolly in / crash zoom**
+Para adicionar impacto ou choque → **fast dolly in / crash zoom**
 
-Para revelar o ambiente lateralmente ê¢â â **truck movement**
+Para revelar o ambiente lateralmente → **truck movement**
 
-Para fazer uma transiêÂ§êÂ£o dinêÂ¢mica ê¢â â **whip pan**
+Para fazer uma transição dinâmica → **whip pan**
 
-Para distorcer a percepêÂ§êÂ£o e induzir tensêÂ£o ê¢â â **dolly zoom**
+Para distorcer a percepção e induzir tensão → **dolly zoom**
 
-## ê°Å¸ÂÂ  Tarefa
+## 🏠 Tarefa
 
-Crie 3 vêÂ­deos curtos usando diferentes movimentos de cêÂ¢mera:
+Crie 3 vídeos curtos usando diferentes movimentos de câmera:
 
-Selecione um movimento de cêÂ¢mera especêÂ­fico.
+Selecione um movimento de câmera específico.
 
 Escreva um prompt preciso.
 
-Explique seu raciocêÂ­nio:
+Explique seu raciocínio:
 
 Por que esse movimento?
 
-Qual propêÂ³sito emocional ou cARCKHÉtogrêÂ¡fico ele serve?
+Qual propósito emocional ou cinematográfico ele serve?
 
-ê°Å¸Å½Â¬ Foque na intencionalidade ê¢â¬â nêÂ£o apenas em como o plano parece, mas por que exatamente aquele movimento foi escolhido.
+🎬 Foque na intencionalidade — não apenas em como o plano parece, mas por que exatamente aquele movimento foi escolhido.
 
 ---
 
-# Aula 10 ê¢â¬â IntegraêÂ§êÂ£o com Luma e Runway
+# Aula 10 — Integração com Luma e Runway
 
 **7:15**
 
-OlêÂ¡, pessoal.
+Olá, pessoal.
 
 Hoje vamos analisar como criar filmes com o **Uni-1 da Luma AI**.
 
-Isto nêÂ£o êÂ© apenas mais um gerador de imagem ou vêÂ­deo ê¢â¬â êÂ© um ambiente criativo de filmmaking,
+Isto não é apenas mais um gerador de imagem ou vídeo — é um ambiente criativo de filmmaking,
 
-onde vocêÂª atua como diretor, nêÂ£o como engenheiro de prompt.
+onde você atua como diretor, não como engenheiro de prompt.
 
-## ê°Å¸Å½Â¥ Por Que Isso Funciona para Filmmaking
+## 🎥 Por Que Isso Funciona para Filmmaking
 
-ê¢ÅÂ¨ Chega de alternar entre ferramentas
+✨ Chega de alternar entre ferramentas
 
-ê¢ÅÂ¨ Personagens consistentes entre os planos
+✨ Personagens consistentes entre os planos
 
-ê¢ÅÂ¨ IluminaêÂ§êÂ£o, estilo e tom estêÂ¡veis
+✨ Iluminação, estilo e tom estáveis
 
-O Uni-1 usa um sistema de InteligêÂªncia Unificada que lembra o contexto do seu projeto ê¢â¬â entêÂ£o seu filme
+O Uni-1 usa um sistema de Inteligência Unificada que lembra o contexto do seu projeto — então seu filme
 
 permanece visual e narrativamente coerente.
 
-ê°Å¸ââ° VocêÂª nêÂ£o escreve comandos.
+👉 Você não escreve comandos.
 
-ê°Å¸ââ° VocêÂª conversa, descreve e dirige.
+👉 Você conversa, descreve e dirige.
 
-## ê°Å¸Â§Â  O Fluxo PrêÂ¡tico de Filmmaking
+## 🧠 O Fluxo Prático de Filmmaking
 
 ## Etapa 1: Crie Seu Personagem
 
-PeêÂ§a uma ficha completa de personagem para garantir consistêÂªncia:
+Peça uma ficha completa de personagem para garantir consistência:
 
-ê°Å¸âÂ¬ **Exemplo:**
+💬 **Exemplo:**
 
-ê¢â¬ÅEi, vamos criar nosso personagem principal... cowboy cARCKHÉtogrêÂ¡fico e fotorrealista... inêÂ­cio dos 40 anos... aparêÂªncia rêÂºstica...
+“Ei, vamos criar nosso personagem principal... cowboy cinematográfico e fotorrealista... início dos 40 anos... aparência rústica...
 
-ficha de corpo inteiro com vistas frontal, lateral e traseira... mesmo rosto, mesma roupa...ê¢â¬Â
+ficha de corpo inteiro com vistas frontal, lateral e traseira... mesmo rosto, mesma roupa...”
 
-ê¢Å¡Â ê¯Â¸Â **Dica:**
+⚠️ **Dica:**
 
-ê¢âÂ A IA pode comeêÂ§ar com apenas uma vista primeiro
+● A IA pode começar com apenas uma vista primeiro
 
-ê¢âÂ Guie passo a passo ê¢â¬â a iteraêÂ§êÂ£o êÂ© essencial
+● Guie passo a passo — a iteração é essencial
 
-## ê°Å¸Å½Â¬ Etapa 2: Dirija um Plano CARCKHÉtogrêÂ¡fico
+## 🎬 Etapa 2: Dirija um Plano Cinematográfico
 
 Agora pense como um diretor:
 
-ê°Å¸âÂ¬ **Exemplo:**
+💬 **Exemplo:**
 
-ê¢â¬ÅMe dêÂª um plano ultra-aberto de drone... visêÂ£o de cima sobre colinas douradas... descendo atêÂ© o cowboy cavalgando
+“Me dê um plano ultra-aberto de drone... visão de cima sobre colinas douradas... descendo até o cowboy cavalgando
 
-em velocidade mêÂ¡xima... saltando entre penhascos...ê¢â¬Â
+em velocidade máxima... saltando entre penhascos...”
 
-ê°Å¸Å½Â¯ **VocêÂª controla:**
+🎯 **Você controla:**
 
-ê¢âÂ Movimento de cêÂ¢mera
+● Movimento de câmera
 
-ê¢âÂ ComposiêÂ§êÂ£o
+● Composição
 
-ê¢âÂ IluminaêÂ§êÂ£o
+● Iluminação
 
-ê¢âÂ EmoêÂ§êÂ£o
+● Emoção
 
 Refine naturalmente:
 
-ê¢â¬ÅManter tudo igual, apenas adicionar um cowboy êÂ  esquerda...ê¢â¬Â
+“Manter tudo igual, apenas adicionar um cowboy à esquerda...”
 
-## ê°Å¸Å¡â¬ Etapa 3: Anime o Plano
+## 🚀 Etapa 3: Anime o Plano
 
-DêÂª vida êÂ  cena:
+Dê vida à cena:
 
-ê°Å¸âÂ¬ **Exemplo:**
+💬 **Exemplo:**
 
-ê¢â¬ÅFaêÂ§a a cêÂ¢mera parecer um drone rêÂ¡pido... contornando o cavaleiro... alta energia... movimento realista...ê¢â¬Â
+“Faça a câmera parecer um drone rápido... contornando o cavaleiro... alta energia... movimento realista...”
 
 Depois refine:
 
-ê¢âÂ ê¢â¬ÅDeixe o salto mais realistaê¢â¬Â
+● “Deixe o salto mais realista”
 
-ê¢âÂ ê¢â¬ÅMelhore o fluxo cARCKHÉtogrêÂ¡ficoê¢â¬Â
+● “Melhore o fluxo cinematográfico”
 
-ê°Å¸âÂ¥ VocêÂª pode comparar resultados, por exemplo, **Kling vs Ray 3.14**, e escolher o que melhor se encaixa na sua visêÂ£o.
+🔥 Você pode comparar resultados, por exemplo, **Kling vs Ray 3.14**, e escolher o que melhor se encaixa na sua visão.
 
-## ê°Å¸âÂ¡ Por Que Essa Abordagem Funciona
+## 💡 Por Que Essa Abordagem Funciona
 
-Quando vocêÂª fala de forma natural:
+Quando você fala de forma natural:
 
-1ê¢ÆÂ£ A IA entende intenêÂ§êÂ£o, nêÂ£o apenas palavras-chave
+1⃣ A IA entende intenção, não apenas palavras-chave
 
-2ê¢ÆÂ£ Ela lembra o contexto entre as etapas
+2⃣ Ela lembra o contexto entre as etapas
 
-3ê¢ÆÂ£ VocêÂª permanece em uma mentalidade criativa
+3⃣ Você permanece em uma mentalidade criativa
 
-ê°Å¸ââ° VocêÂª nêÂ£o estêÂ¡ apenas criando prompts.
+👉 Você não está apenas criando prompts.
 
-ê°Å¸ââ° VocêÂª estêÂ¡ dirigindo seu parceiro criativo.
+👉 Você está dirigindo seu parceiro criativo.
 
-## ê°Å¸âÅ¡ Tarefa
+## 📚 Tarefa
 
-FaêÂ§a estas trêÂªs coisas com o assistente:
+Faça estas três coisas com o assistente:
 
-1ê¢ÆÂ£ Crie sua ficha de personagem
+1⃣ Crie sua ficha de personagem
 
-2ê¢ÆÂ£ Gere um plano cARCKHÉtogrêÂ¡fico
+2⃣ Gere um plano cinematográfico
 
-3ê¢ÆÂ£ Anime o plano
+3⃣ Anime o plano

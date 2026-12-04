@@ -1,486 +1,486 @@
-# Bloco 1 ê¢â¬â TraduêÂ§êÂµes
+# Bloco 1 — Traduções
 
 ## Link do projeto
 
 Projeto no Magnific: https://www.magnific.com/app/spaces/a18e3886-f90d-4d97-9585-0ac53886ec54?page=1
 
-ObservaêÂ§êÂ£o: quando o material mencionar **Freepik Spaces**, considere como **Magnific Spaces / antigo Freepik Spaces**, pois o link do projeto estêÂ¡ no Magnific.
+Observação: quando o material mencionar **Freepik Spaces**, considere como **Magnific Spaces / antigo Freepik Spaces**, pois o link do projeto está no Magnific.
 
 ---
 
 ## AI FILMMAKING: A Estrutura do Diretor!
 
-OlêÂ¡, pessoal! O MêÂ³dulo 0 do curso **AI FILMMAKING** estêÂ¡ oficialmente no ar. Vamos direto para a execuêÂ§êÂ£o cARCKHÉtogrêÂ¡fica.
+Olá, pessoal! O Módulo 0 do curso **AI FILMMAKING** está oficialmente no ar. Vamos direto para a execução cinematográfica.
 
-ê¢Å¡Â ê¯Â¸Â **A REGRA CENTRAL:** ferramentas de IA nêÂ£o criam intenêÂ§êÂ£o ê¢â¬â elas executam direêÂ§êÂ£o.
+⚠️ **A REGRA CENTRAL:** ferramentas de IA não criam intenção — elas executam direção.
 
-Se uma cena nêÂ£o tem raciocêÂ­nio de cêÂ¢mera, o resultado sempre vai parecer um caos aleatêÂ³rio gerado por IA.
+Se uma cena não tem raciocínio de câmera, o resultado sempre vai parecer um caos aleatório gerado por IA.
 
 **Nesta aula:**
 
-**LêÂ³gica e Hierarquia de CêÂ¢mera** ê¢â¬â Controle de movimento e enquadramento.
+**Lógica e Hierarquia de Câmera** — Controle de movimento e enquadramento.
 
-**O Conceito de êâncora** ê¢â¬â MudanêÂ§a de foco com base no formato:  
-Filme = personagem, AnêÂºncios = produto, Videoclipes = ritmo.
+**O Conceito de Âncora** — Mudança de foco com base no formato:  
+Filme = personagem, Anúncios = produto, Videoclipes = ritmo.
 
-**O Conjunto de Ferramentas** ê¢â¬â As funêÂ§êÂµes exatas de Seedance, Kling, Runway, Midjourney e Freepik.
+**O Conjunto de Ferramentas** — As funções exatas de Seedance, Kling, Runway, Midjourney e Freepik.
 
-ê°Å¸âÅ¡ **TAREFA: O Teste do Diretor**
+📚 **TAREFA: O Teste do Diretor**
 
-Crie uma sequêÂªncia curta de 2 planos, com 3 a 5 segundos por plano, para um Filme, AnêÂºncio ou Videoclipe.
+Crie uma sequência curta de 2 planos, com 3 a 5 segundos por plano, para um Filme, Anúncio ou Videoclipe.
 
-ê°Å¸Å½Â¯ **Defina sua êâncora:** Qual êÂ© o foco principal? EmoêÂ§êÂ£o, produto ou ritmo?
+🎯 **Defina sua Âncora:** Qual é o foco principal? Emoção, produto ou ritmo?
 
-ê°Å¸Å½Â¬ **Justifique seus planos:** Escreva apenas uma frase para cada plano respondendo: por que esse movimento de cêÂ¢mera e esse enquadramento?
+🎬 **Justifique seus planos:** Escreva apenas uma frase para cada plano respondendo: por que esse movimento de câmera e esse enquadramento?
 
-ê°Å¸Å½Â¯ **Objetivo:** Provar que sua cena êÂ© guiada por uma escolha deliberada de direêÂ§êÂ£o, e nêÂ£o por uma geraêÂ§êÂ£o aleatêÂ³ria.
+🎯 **Objetivo:** Provar que sua cena é guiada por uma escolha deliberada de direção, e não por uma geração aleatória.
 
 ---
 
-## MêÂ³dulo 0 ê¢â¬â A Estrutura do Diretor
+## Módulo 0 — A Estrutura do Diretor
 
-A prêÂ³xima aula avanêÂ§a diretamente para a execuêÂ§êÂ£o prêÂ¡tica.
+A próxima aula avança diretamente para a execução prática.
 
-Este curso se concentra no pensamento cARCKHÉtogrêÂ¡fico ê¢â¬â como construir cenas estruturadas com IA para linguagem de cARCKHÉ, publicidade, videoclipes e visuais de marca.
+Este curso se concentra no pensamento cinematográfico — como construir cenas estruturadas com IA para linguagem de cinema, publicidade, videoclipes e visuais de marca.
 
-Ferramentas de IA nêÂ£o criam intenêÂ§êÂ£o.  
-Elas executam direêÂ§êÂ£o.
+Ferramentas de IA não criam intenção.  
+Elas executam direção.
 
-Se uma cena nêÂ£o tem lêÂ³gica interna, ponto focal definido ou raciocêÂ­nio de cêÂ¢mera, o resultado sempre parecerêÂ¡ inconsistente, nêÂ£o importa quêÂ£o avanêÂ§ado seja o modelo.
+Se uma cena não tem lógica interna, ponto focal definido ou raciocínio de câmera, o resultado sempre parecerá inconsistente, não importa quão avançado seja o modelo.
 
 Dentro deste programa, focamos em:
 
-ê¢â¬Â¢ Hierarquia visual  
-ê¢â¬Â¢ LêÂ³gica de cêÂ¢mera  
-ê¢â¬Â¢ Controle de movimento  
-ê¢â¬Â¢ êâncora emocional  
-ê¢â¬Â¢ Leitura da cena
+• Hierarquia visual  
+• Lógica de câmera  
+• Controle de movimento  
+• Âncora emocional  
+• Leitura da cena
 
-Cada ferramenta ê¢â¬â Seedance, Kling, Runway, Midjourney, Luma, Freepik ê¢â¬â tem uma funêÂ§êÂ£o definida dentro do fluxo de trabalho, desde a geraêÂ§êÂ£o de cenas individuais atêÂ© sequêÂªncias cARCKHÉtogrêÂ¡ficas completas.
+Cada ferramenta — Seedance, Kling, Runway, Midjourney, Luma, Freepik — tem uma função definida dentro do fluxo de trabalho, desde a geração de cenas individuais até sequências cinematográficas completas.
 
-No cARCKHÉ, a êÂ¢ncora êÂ© o personagem.  
-Na publicidade, a êÂ¢ncora êÂ© o produto, a ideia ou a transformaêÂ§êÂ£o.  
-Nos videoclipes, a êÂ¢ncora êÂ© o ritmo e a escalada emocional.
+No cinema, a âncora é o personagem.  
+Na publicidade, a âncora é o produto, a ideia ou a transformação.  
+Nos videoclipes, a âncora é o ritmo e a escalada emocional.
 
 Antes de gerar qualquer coisa, perguntamos:
 
-Por que este êÂ¢ngulo?  
+Por que este ângulo?  
 Por que este movimento?  
-Por que esta duraêÂ§êÂ£o?  
-Por que esta escolha de iluminaêÂ§êÂ£o?
+Por que esta duração?  
+Por que esta escolha de iluminação?
 
-Se a decisêÂ£o nêÂ£o pode ser justificada, ela enfraquece a cena.
+Se a decisão não pode ser justificada, ela enfraquece a cena.
 
-Esta estrutura define como abordamos todos os mêÂ³dulos prêÂ¡ticos que vêÂªm a seguir.
+Esta estrutura define como abordamos todos os módulos práticos que vêm a seguir.
 
-O nêÂ­vel Comunidade Profissional recebe pipelines completos de produêÂ§êÂ£o dentro de cada aula.
+O nível Comunidade Profissional recebe pipelines completos de produção dentro de cada aula.
 
-PrêÂ³xima aula: construêÂ§êÂ£o aplicada de cena.
+Próxima aula: construção aplicada de cena.
 
 ---
 
-## Aula 1 ê¢â¬â Controle Espacial CARCKHÉtogrêÂ¡fico
+## Aula 1 — Controle Espacial Cinematográfico
 
-A prêÂ³xima aula avanêÂ§a diretamente para a execuêÂ§êÂ£o prêÂ¡tica.
+A próxima aula avança diretamente para a execução prática.
 
-Este curso se concentra no pensamento cARCKHÉtogrêÂ¡fico ê¢â¬â como construir cenas estruturadas com IA para linguagem de cARCKHÉ, publicidade, videoclipes e visuais de marca.
+Este curso se concentra no pensamento cinematográfico — como construir cenas estruturadas com IA para linguagem de cinema, publicidade, videoclipes e visuais de marca.
 
-Ferramentas de IA nêÂ£o criam intenêÂ§êÂ£o.  
-Elas executam direêÂ§êÂ£o.
+Ferramentas de IA não criam intenção.  
+Elas executam direção.
 
-Se uma cena nêÂ£o tem lêÂ³gica interna, ponto focal definido ou raciocêÂ­nio de cêÂ¢mera, o resultado sempre parecerêÂ¡ inconsistente, nêÂ£o importa quêÂ£o avanêÂ§ado seja o modelo.
+Se uma cena não tem lógica interna, ponto focal definido ou raciocínio de câmera, o resultado sempre parecerá inconsistente, não importa quão avançado seja o modelo.
 
 Dentro deste programa, focamos em:
 
-ê¢â¬Â¢ Hierarquia visual  
-ê¢â¬Â¢ LêÂ³gica de cêÂ¢mera  
-ê¢â¬Â¢ Controle de movimento  
-ê¢â¬Â¢ êâncora emocional  
-ê¢â¬Â¢ Leitura da cena
+• Hierarquia visual  
+• Lógica de câmera  
+• Controle de movimento  
+• Âncora emocional  
+• Leitura da cena
 
-Cada ferramenta ê¢â¬â Seedance, Kling, Runway, Midjourney, Luma, Freepik ê¢â¬â tem uma funêÂ§êÂ£o definida dentro do fluxo de trabalho, desde a geraêÂ§êÂ£o de cenas individuais atêÂ© sequêÂªncias cARCKHÉtogrêÂ¡ficas completas.
+Cada ferramenta — Seedance, Kling, Runway, Midjourney, Luma, Freepik — tem uma função definida dentro do fluxo de trabalho, desde a geração de cenas individuais até sequências cinematográficas completas.
 
-No cARCKHÉ, a êÂ¢ncora êÂ© o personagem.  
-Na publicidade, a êÂ¢ncora êÂ© o produto, a ideia ou a transformaêÂ§êÂ£o.  
-Nos videoclipes, a êÂ¢ncora êÂ© o ritmo e a escalada emocional.
+No cinema, a âncora é o personagem.  
+Na publicidade, a âncora é o produto, a ideia ou a transformação.  
+Nos videoclipes, a âncora é o ritmo e a escalada emocional.
 
 Antes de gerar qualquer coisa, perguntamos:
 
-Por que este êÂ¢ngulo?  
+Por que este ângulo?  
 Por que este movimento?  
-Por que esta duraêÂ§êÂ£o?  
-Por que esta escolha de iluminaêÂ§êÂ£o?
+Por que esta duração?  
+Por que esta escolha de iluminação?
 
-Se a decisêÂ£o nêÂ£o pode ser justificada, ela enfraquece a cena.
+Se a decisão não pode ser justificada, ela enfraquece a cena.
 
-Esta estrutura define como abordamos todos os mêÂ³dulos prêÂ¡ticos que vêÂªm a seguir.
+Esta estrutura define como abordamos todos os módulos práticos que vêm a seguir.
 
-O nêÂ­vel Comunidade Profissional recebe pipelines completos de produêÂ§êÂ£o dentro de cada aula.
+O nível Comunidade Profissional recebe pipelines completos de produção dentro de cada aula.
 
-PrêÂ³xima aula: construêÂ§êÂ£o aplicada de cena.
+Próxima aula: construção aplicada de cena.
 
 ---
 
-## Aula 2 ê¢â¬â Do Roteiro êÂ  Cena (Light)
+## Aula 2 — Do Roteiro à Cena (Light)
 
 **9:18**
 
-### Do Fragmento de Roteiro êÂ  SequêÂªncia Visual
+### Do Fragmento de Roteiro à Sequência Visual
 
-No cARCKHÉ profissional, toda cena comeêÂ§a muito antes de a cêÂ¢mera comeêÂ§ar a gravar.
+No cinema profissional, toda cena começa muito antes de a câmera começar a gravar.
 
-Diretores, diretores de fotografia, designers de produêÂ§êÂ£o e artistas conceituais colaboram para transformar uma simples ideia escrita em um plano visual.
+Diretores, diretores de fotografia, designers de produção e artistas conceituais colaboram para transformar uma simples ideia escrita em um plano visual.
 
 Nesta aula, vamos replicar esse mesmo fluxo de trabalho usando ferramentas modernas de IA.
 
-Nosso objetivo nêÂ£o êÂ© simplesmente gerar imagens.
+Nosso objetivo não é simplesmente gerar imagens.
 
-Nosso objetivo êÂ© simular um pipeline real de produêÂ§êÂ£o cARCKHÉtogrêÂ¡fica ê¢â¬â da interpretaêÂ§êÂ£o do roteiro aos frames cARCKHÉtogrêÂ¡ficos finais.
+Nosso objetivo é simular um pipeline real de produção cinematográfica — da interpretação do roteiro aos frames cinematográficos finais.
 
-Ao final desta aula, vocêÂª entenderêÂ¡ como um êÂºnico criador pode realizar o trabalho de uma equipe inteira de prêÂ©-produêÂ§êÂ£o com a ajuda da IA.
+Ao final desta aula, você entenderá como um único criador pode realizar o trabalho de uma equipe inteira de pré-produção com a ajuda da IA.
 
-### O Que VocêÂª Vai Aprender
+### O Que Você Vai Aprender
 
-Nesta aula, vamos construir uma cena cARCKHÉtogrêÂ¡fica completa a partir de um pequeno fragmento de roteiro.
+Nesta aula, vamos construir uma cena cinematográfica completa a partir de um pequeno fragmento de roteiro.
 
-VocêÂª aprenderêÂ¡ como:
+Você aprenderá como:
 
-ê¢â¬Â¢ interpretar uma cena como um diretor  
-ê¢â¬Â¢ dividir a tensêÂ£o narrativa em elementos visuais  
-ê¢â¬Â¢ construir um storyboard usando IA  
-ê¢â¬Â¢ desenhar um personagem cARCKHÉtogrêÂ¡fico  
-ê¢â¬Â¢ desenvolver figurino e objetos de cena para consistêÂªncia visual  
-ê¢â¬Â¢ criar um ambiente com atmosfera narrativa  
-ê¢â¬Â¢ converter o storyboard em uma lista de planos  
-ê¢â¬Â¢ gerar frames cARCKHÉtogrêÂ¡ficos finais prontos para produêÂ§êÂ£o em vêÂ­deo
+• interpretar uma cena como um diretor  
+• dividir a tensão narrativa em elementos visuais  
+• construir um storyboard usando IA  
+• desenhar um personagem cinematográfico  
+• desenvolver figurino e objetos de cena para consistência visual  
+• criar um ambiente com atmosfera narrativa  
+• converter o storyboard em uma lista de planos  
+• gerar frames cinematográficos finais prontos para produção em vídeo
 
 Em outras palavras, vamos construir um pipeline visual completo para uma cena de filme.
 
-### O Fluxo CARCKHÉtogrêÂ¡fico
+### O Fluxo Cinematográfico
 
-O cARCKHÉ profissional sempre segue um processo estruturado.
+O cinema profissional sempre segue um processo estruturado.
 
-**Roteiro ê¢â â Storyboard ê¢â â Personagem ê¢â â Figurino ê¢â â Ambiente ê¢â â Lista de Planos ê¢â â Frames Finais**
+**Roteiro → Storyboard → Personagem → Figurino → Ambiente → Lista de Planos → Frames Finais**
 
-Cada etapa informa a prêÂ³xima.
+Cada etapa informa a próxima.
 
-Essa estrutura remove a aleatoriedade e a substitui por intenêÂ§êÂ£o cARCKHÉtogrêÂ¡fica.
+Essa estrutura remove a aleatoriedade e a substitui por intenção cinematográfica.
 
-Nesta aula, seguiremos a mesma sequêÂªncia usando ferramentas de IA.
+Nesta aula, seguiremos a mesma sequência usando ferramentas de IA.
 
-### Etapa 1 ê¢â¬â AnêÂ¡lise do Roteiro
+### Etapa 1 — Análise do Roteiro
 
-Toda cena cARCKHÉtogrêÂ¡fica comeêÂ§a com um roteiro.
+Toda cena cinematográfica começa com um roteiro.
 
-Dentro do **Magnific Spaces ê¢â¬â antigo Freepik Spaces**, comeêÂ§amos criando um NêÂ³ de Texto e escrevendo uma breve descriêÂ§êÂ£o da cena.
+Dentro do **Magnific Spaces — antigo Freepik Spaces**, começamos criando um Nó de Texto e escrevendo uma breve descrição da cena.
 
 **Exemplo de cena:**
 
-Um samurai solitêÂ¡rio caminha por uma longa ponte suspensa entre duas montanhas.  
-Chuva e neblina preenchem o cêÂ¢nion abaixo.  
-Ele segura uma katana e sente que alguêÂ©m ê¢â¬â ou alguma coisa ê¢â¬â pode estar observando.
+Um samurai solitário caminha por uma longa ponte suspensa entre duas montanhas.  
+Chuva e neblina preenchem o cânion abaixo.  
+Ele segura uma katana e sente que alguém — ou alguma coisa — pode estar observando.
 
 Antes de criar qualquer imagem, um diretor sempre faz uma pergunta fundamental:
 
-**O que o pêÂºblico deve sentir neste momento?**
+**O que o público deve sentir neste momento?**
 
-Nesta cena, as emoêÂ§êÂµes sêÂ£o:
+Nesta cena, as emoções são:
 
-ê¢â¬Â¢ isolamento  
-ê¢â¬Â¢ tensêÂ£o  
-ê¢â¬Â¢ antecipaêÂ§êÂ£o de confronto
+• isolamento  
+• tensão  
+• antecipação de confronto
 
-Essas emoêÂ§êÂµes vêÂ£o determinar êÂ¢ngulos de cêÂ¢mera, iluminaêÂ§êÂ£o e composiêÂ§êÂ£o.
+Essas emoções vão determinar ângulos de câmera, iluminação e composição.
 
-### Etapa 2 ê¢â¬â Desenvolvimento do Storyboard
+### Etapa 2 — Desenvolvimento do Storyboard
 
-O storyboard êÂ© a primeira linguagem visual da direêÂ§êÂ£o.
+O storyboard é a primeira linguagem visual da direção.
 
 Ele define:
 
-ê¢â¬Â¢ enquadramento  
-ê¢â¬Â¢ perspectiva de cêÂ¢mera  
-ê¢â¬Â¢ ritmo visual  
-ê¢â¬Â¢ escalada da tensêÂ£o
+• enquadramento  
+• perspectiva de câmera  
+• ritmo visual  
+• escalada da tensão
 
-Usando o Assistente de IA, convertemos o roteiro em um esboêÂ§o de storyboard com seis planos, mostrando a progressêÂ£o cARCKHÉtogrêÂ¡fica da cena.
+Usando o Assistente de IA, convertemos o roteiro em um esboço de storyboard com seis planos, mostrando a progressão cinematográfica da cena.
 
 Esse storyboard inicial permite entender como a cena se desenvolve visualmente antes de criar imagens detalhadas.
 
-### Etapa 3 ê¢â¬â Design do Personagem
+### Etapa 3 — Design do Personagem
 
-No cARCKHÉ tradicional, essa etapa pertence aos departamentos de casting e arte conceitual.
+No cinema tradicional, essa etapa pertence aos departamentos de casting e arte conceitual.
 
-No nosso fluxo de trabalho, geramos um personagem cARCKHÉtogrêÂ¡fico usando IA.
+No nosso fluxo de trabalho, geramos um personagem cinematográfico usando IA.
 
-O personagem deve ser criado em um ambiente de estêÂºdio neutro para isolar o design.
+O personagem deve ser criado em um ambiente de estúdio neutro para isolar o design.
 
 Focamos em:
 
-ê¢â¬Â¢ proporêÂ§êÂµes realistas  
-ê¢â¬Â¢ base de roupas convincente  
-ê¢â¬Â¢ iluminaêÂ§êÂ£o natural  
-ê¢â¬Â¢ pose neutra
+• proporções realistas  
+• base de roupas convincente  
+• iluminação natural  
+• pose neutra
 
-Isso cria um personagem de referêÂªncia limpo, que depois poderêÂ¡ ser vestido e colocado no ambiente.
+Isso cria um personagem de referência limpo, que depois poderá ser vestido e colocado no ambiente.
 
-### Etapa 4 ê¢â¬â Figurino e Objetos de Cena
+### Etapa 4 — Figurino e Objetos de Cena
 
-Em seguida, construêÂ­mos a identidade visual do personagem.
+Em seguida, construímos a identidade visual do personagem.
 
-Na produêÂ§êÂ£o cARCKHÉtogrêÂ¡fica, isso êÂ© feito pelos departamentos de figurino e objetos de cena.
+Na produção cinematográfica, isso é feito pelos departamentos de figurino e objetos de cena.
 
-No nosso pipeline, geramos as roupas e armas como objetos de referêÂªncia separados em estêÂºdio.
+No nosso pipeline, geramos as roupas e armas como objetos de referência separados em estúdio.
 
 Isso inclui:
 
-ê¢â¬Â¢ roupa de samurai  
-ê¢â¬Â¢ chapêÂ©u kasa tradicional  
-ê¢â¬Â¢ espada katana
+• roupa de samurai  
+• chapéu kasa tradicional  
+• espada katana
 
-Cada objeto êÂ© renderizado com iluminaêÂ§êÂ£o de estêÂºdio para depois poder ser combinado com o personagem.
+Cada objeto é renderizado com iluminação de estúdio para depois poder ser combinado com o personagem.
 
-### Etapa 5 ê¢â¬â Design do Ambiente
+### Etapa 5 — Design do Ambiente
 
-Em pipelines profissionais de VFX, personagens e ambientes sêÂ£o criados separadamente.
+Em pipelines profissionais de VFX, personagens e ambientes são criados separadamente.
 
-Seguimos o mesmo princêÂ­pio.
+Seguimos o mesmo princípio.
 
 O ambiente da cena se torna:
 
-Uma ponte suspensa estreita entre penhascos, acima de um cêÂ¢nion profundo.
+Uma ponte suspensa estreita entre penhascos, acima de um cânion profundo.
 
 Elementos de atmosfera:
 
-ê¢â¬Â¢ chuva forte  
-ê¢â¬Â¢ neblina em movimento  
-ê¢â¬Â¢ vento intenso
+• chuva forte  
+• neblina em movimento  
+• vento intenso
 
-O design do ambiente define escala e tensêÂ£o dramêÂ¡tica.
+O design do ambiente define escala e tensão dramática.
 
 Uma ponte estreita cria vulnerabilidade.  
-Um cêÂ¢nion gigantesco cria escala cARCKHÉtogrêÂ¡fica.
+Um cânion gigantesco cria escala cinematográfica.
 
-### Etapa 6 ê¢â¬â Lista de Planos
+### Etapa 6 — Lista de Planos
 
-Depois de entender a cena visualmente, traduzimos isso em um plano de cARCKHÉtografia.
+Depois de entender a cena visualmente, traduzimos isso em um plano de cinematografia.
 
 Uma lista de planos define:
 
-ê¢â¬Â¢ tipo de plano  
-ê¢â¬Â¢ posiêÂ§êÂ£o da cêÂ¢mera  
-ê¢â¬Â¢ movimento de cêÂ¢mera  
-ê¢â¬Â¢ propêÂ³sito narrativo
+• tipo de plano  
+• posição da câmera  
+• movimento de câmera  
+• propósito narrativo
 
-Nesta etapa, a IA atua efetivamente como diretora e diretora de fotografia, ajudando a desenhar como o pêÂºblico vivencia a cena.
+Nesta etapa, a IA atua efetivamente como diretora e diretora de fotografia, ajudando a desenhar como o público vivencia a cena.
 
-### Etapa 7 ê¢â¬â GeraêÂ§êÂ£o dos Frames
+### Etapa 7 — Geração dos Frames
 
-Depois que a lista de planos êÂ© estabelecida, geramos os frames cARCKHÉtogrêÂ¡ficos finais.
+Depois que a lista de planos é estabelecida, geramos os frames cinematográficos finais.
 
-As imagens do storyboard sêÂ£o separadas em planos individuais.
+As imagens do storyboard são separadas em planos individuais.
 
-Cada frame se torna um still cARCKHÉtogrêÂ¡fico pronto para produêÂ§êÂ£o.
+Cada frame se torna um still cinematográfico pronto para produção.
 
 Esses frames podem ser usados posteriormente para:
 
-ê¢â¬Â¢ geraêÂ§êÂ£o de vêÂ­deo com IA  
-ê¢â¬Â¢ pipelines de animaêÂ§êÂ£o  
-ê¢â¬Â¢ prêÂ©-visualizaêÂ§êÂ£o de filme  
-ê¢â¬Â¢ apresentaêÂ§êÂµes de pitch
+• geração de vídeo com IA  
+• pipelines de animação  
+• pré-visualização de filme  
+• apresentações de pitch
 
 ### Resultado Final
 
 Ao final deste fluxo de trabalho, temos:
 
-ê¢â¬Â¢ um roteiro  
-ê¢â¬Â¢ um storyboard  
-ê¢â¬Â¢ um personagem desenhado  
-ê¢â¬Â¢ figurino e objetos de cena  
-ê¢â¬Â¢ um ambiente  
-ê¢â¬Â¢ uma lista de planos cARCKHÉtogrêÂ¡ficos  
-ê¢â¬Â¢ frames cARCKHÉtogrêÂ¡ficos finais
+• um roteiro  
+• um storyboard  
+• um personagem desenhado  
+• figurino e objetos de cena  
+• um ambiente  
+• uma lista de planos cinematográficos  
+• frames cinematográficos finais
 
 Em outras palavras:
 
-um pacote completo de prêÂ©-produêÂ§êÂ£o para uma cena de filme.
+um pacote completo de pré-produção para uma cena de filme.
 
-### Tarefa ê¢â¬â Estilo Escola de CARCKHÉ
+### Tarefa — Estilo Escola de Cinema
 
-Crie sua prêÂ³pria cena cARCKHÉtogrêÂ¡fica curta usando o pipeline desta aula.
+Crie sua própria cena cinematográfica curta usando o pipeline desta aula.
 
 **Requisitos:**
 
-ê¢â¬Â¢ Escreva uma breve descriêÂ§êÂ£o da cena, com 3 a 4 frases  
-ê¢â¬Â¢ Identifique o tom emocional da cena  
-ê¢â¬Â¢ Gere um storyboard com 5 a 6 planos  
-ê¢â¬Â¢ Crie o design de um personagem em um ambiente de estêÂºdio neutro  
-ê¢â¬Â¢ Crie pelo menos uma referêÂªncia de figurino ou objeto de cena  
-ê¢â¬Â¢ Gere um ambiente para a cena  
-ê¢â¬Â¢ Produza frames cARCKHÉtogrêÂ¡ficos finais
+• Escreva uma breve descrição da cena, com 3 a 4 frases  
+• Identifique o tom emocional da cena  
+• Gere um storyboard com 5 a 6 planos  
+• Crie o design de um personagem em um ambiente de estúdio neutro  
+• Crie pelo menos uma referência de figurino ou objeto de cena  
+• Gere um ambiente para a cena  
+• Produza frames cinematográficos finais
 
 Ao publicar seu resultado, explique:
 
-ê¢â¬Â¢ que emoêÂ§êÂ£o vocêÂª queria que o pêÂºblico sentisse  
-ê¢â¬Â¢ por que escolheu determinados êÂ¢ngulos de cêÂ¢mera  
-ê¢â¬Â¢ como o ambiente apoia a tensêÂ£o da cena
+• que emoção você queria que o público sentisse  
+• por que escolheu determinados ângulos de câmera  
+• como o ambiente apoia a tensão da cena
 
 Lembre-se:
 
-O objetivo nêÂ£o sêÂ£o imagens perfeitas.
+O objetivo não são imagens perfeitas.
 
-### Projeto da Aula ê¢â¬â Pipeline Completo de ProduêÂ§êÂ£o
+### Projeto da Aula — Pipeline Completo de Produção
 
-Este êÂ© o projeto completo criado durante a aula.
+Este é o projeto completo criado durante a aula.
 
-Dentro dele, vocêÂª encontrarêÂ¡ o Space completo, incluindo prompts, nêÂ³s e fluxo de trabalho usados para construir a cena.
+Dentro dele, você encontrará o Space completo, incluindo prompts, nós e fluxo de trabalho usados para construir a cena.
 
 ---
 
-## Aula 3 ê¢â¬â Do Frame ao Movimento (Light)
+## Aula 3 — Do Frame ao Movimento (Light)
 
 **3:27**
 
-Hoje levamos o projeto para o prêÂ³ximo nêÂ­vel.
+Hoje levamos o projeto para o próximo nível.
 
-SaêÂ­mos dos frames estêÂ¡ticos e entramos em uma sequêÂªncia cARCKHÉtogrêÂ¡fica totalmente animada.
+Saímos dos frames estáticos e entramos em uma sequência cinematográfica totalmente animada.
 
-ê°Å¸ââ° **Projeto desta aula:** https://www.magnific.com/app/spaces/a18e3886-f90d-4d97-9585-0ac53886ec54?page=1
+👉 **Projeto desta aula:** https://www.magnific.com/app/spaces/a18e3886-f90d-4d97-9585-0ac53886ec54?page=1
 
-Abra e explore o fluxo de trabalho completo baseado em nêÂ³s usado nesta aula.
+Abra e explore o fluxo de trabalho completo baseado em nós usado nesta aula.
 
-### Sobre o Que êâ° Esta Etapa
+### Sobre o Que É Esta Etapa
 
-NêÂ£o estamos gerando clipes aleatêÂ³rios.
+Não estamos gerando clipes aleatórios.
 
-Estamos construindo uma sequêÂªncia cARCKHÉtogrêÂ¡fica controlada, onde cada plano se conecta, flui e apoia a histêÂ³ria.
+Estamos construindo uma sequência cinematográfica controlada, onde cada plano se conecta, flui e apoia a história.
 
-êâ° aqui que seu projeto comeêÂ§a a parecer um filme.
+É aqui que seu projeto começa a parecer um filme.
 
 ### O Fluxo de Trabalho
 
-### Etapa 1 ê¢â¬â SequêÂªncia Primeiro
+### Etapa 1 — Sequência Primeiro
 
 Voltamos ao storyboard e organizamos todos os planos na ordem correta.
 
 Isso define o fluxo narrativo.
 
-Se a sequêÂªncia estiver errada, o vêÂ­deo inteiro parecerêÂ¡ desconectado.
+Se a sequência estiver errada, o vídeo inteiro parecerá desconectado.
 
-### Etapa 2 ê¢â¬â Assistente (CriaêÂ§êÂ£o de Prompt)
+### Etapa 2 — Assistente (Criação de Prompt)
 
-Em seguida, adicionamos um nêÂ³ de Assistente.
+Em seguida, adicionamos um nó de Assistente.
 
-Aqui geramos prompts de vêÂ­deo com base no roteiro e na lista de planos.
+Aqui geramos prompts de vídeo com base no roteiro e na lista de planos.
 
-VocêÂª pode usar o ChatGPT externamente ou diretamente dentro do nêÂ³.
+Você pode usar o ChatGPT externamente ou diretamente dentro do nó.
 
-### Etapa 3 ê¢â¬â NêÂ³ de Lista (Prompts Plano a Plano)
+### Etapa 3 — Nó de Lista (Prompts Plano a Plano)
 
-Agora criamos um prompt de animaêÂ§êÂ£o separado para cada plano.
+Agora criamos um prompt de animação separado para cada plano.
 
-Esta êÂ© a etapa mais importante do pipeline.
+Esta é a etapa mais importante do pipeline.
 
-Prompts melhores = vêÂ­deos melhores.
+Prompts melhores = vídeos melhores.
 
-### Etapa 4 ê¢â¬â Gerador de VêÂ­deo
+### Etapa 4 — Gerador de Vídeo
 
-Conectamos tudo ao nêÂ³ Gerador de VêÂ­deo.
+Conectamos tudo ao nó Gerador de Vídeo.
 
 Dentro dele, escolhemos:
 
-ê¢â¬Â¢ Kling 3.0  
-ê¢â¬Â¢ resoluêÂ§êÂ£o  
-ê¢â¬Â¢ duraêÂ§êÂ£o
+• Kling 3.0  
+• resolução  
+• duração
 
-Depois geramos a sequêÂªncia.
+Depois geramos a sequência.
 
-### Etapa 5 ê¢â¬â IteraêÂ§êÂ£o
+### Etapa 5 — Iteração
 
-O primeiro resultado nêÂ£o serêÂ¡ perfeito.
+O primeiro resultado não será perfeito.
 
 Gere novamente, refine os prompts e melhore o movimento.
 
 Isso faz parte do processo.
 
-### Etapa 6 ê¢â¬â RevisêÂ£o dos Clipes
+### Etapa 6 — Revisão dos Clipes
 
 Baixe e revise cada clipe.
 
 Mantenha os planos fortes. Remova os fracos.
 
-### Etapa 7 ê¢â¬â Montagem Final
+### Etapa 7 — Montagem Final
 
 Para melhores resultados, edite manualmente no Premiere Pro.
 
-êâ° aqui que sua sequêÂªncia se transforma em um filme.
+É aqui que sua sequência se transforma em um filme.
 
 ### Tarefa
 
 Anime seu storyboard usando este pipeline.
 
-Foque em continuidade, movimento e fluxo cARCKHÉtogrêÂ¡fico.
+Foque em continuidade, movimento e fluxo cinematográfico.
 
-Nos vemos na prêÂ³xima aula.
+Nos vemos na próxima aula.
 
 ### Antes de Gerar
 
-Neste ponto, vocêÂª jêÂ¡ tem:
+Neste ponto, você já tem:
 
-ê¢â¬Â¢ uma sequêÂªncia de planos  
-ê¢â¬Â¢ prompts estruturados  
-ê¢â¬Â¢ um pipeline funcionando
+• uma sequência de planos  
+• prompts estruturados  
+• um pipeline funcionando
 
 Agora tudo se resume a uma coisa:
 
-o quêÂ£o claramente vocêÂª descreve o movimento.
+o quão claramente você descreve o movimento.
 
-A maioria dos resultados fracos nêÂ£o vem de ideias ruins ê¢â¬â
+A maioria dos resultados fracos não vem de ideias ruins —
 
-vem de uma direêÂ§êÂ£o de cêÂ¢mera pouco clara.
+vem de uma direção de câmera pouco clara.
 
-A IA nêÂ£o ê¢â¬Åtorna algo cARCKHÉtogrêÂ¡ficoê¢â¬Â sozinha.
+A IA não “torna algo cinematográfico” sozinha.
 
-Ela executa o que vocêÂª diz.
+Ela executa o que você diz.
 
-EntêÂ£o, antes de gerar seus planos, vocêÂª precisa de uma compreensêÂ£o simples de como o movimento de cêÂ¢mera realmente funciona.
+Então, antes de gerar seus planos, você precisa de uma compreensão simples de como o movimento de câmera realmente funciona.
 
 ---
 
-## Movimento de CêÂ¢mera CARCKHÉtogrêÂ¡fico ê¢â¬â Guia PrêÂ¡tico
+## Movimento de Câmera Cinematográfico — Guia Prático
 
-Pense em cada plano como uma combinaêÂ§êÂ£o de apenas trêÂªs coisas:
+Pense em cada plano como uma combinação de apenas três coisas:
 
-ê¢â¬Â¢ onde a cêÂ¢mera estêÂ¡  
-ê¢â¬Â¢ como ela se move  
-ê¢â¬Â¢ o que o sujeito estêÂ¡ fazendo
+• onde a câmera está  
+• como ela se move  
+• o que o sujeito está fazendo
 
 Se isso estiver claro, seu resultado vai funcionar.
 
-### 1. Movimento de CêÂ¢mera ê¢â¬â Principal Condutor
+### 1. Movimento de Câmera — Principal Condutor
 
-Esta êÂ© a parte mais importante do seu prompt.
+Esta é a parte mais importante do seu prompt.
 
 Use um movimento claro por plano:
 
-ê¢â¬Â¢ **dolly in** ê¢â â aproxima a cêÂ¢mera do sujeito, adicionando tensêÂ£o  
-ê¢â¬Â¢ **tracking shot** ê¢â â acompanha o movimento, adicionando fluidez  
-ê¢â¬Â¢ **orbit** ê¢â â circula ao redor do sujeito, adicionando profundidade  
-ê¢â¬Â¢ **pan / tilt** ê¢â â deslocamento direcional simples
+• **dolly in** → aproxima a câmera do sujeito, adicionando tensão  
+• **tracking shot** → acompanha o movimento, adicionando fluidez  
+• **orbit** → circula ao redor do sujeito, adicionando profundidade  
+• **pan / tilt** → deslocamento direcional simples
 
-ê°Å¸âÂ¡ Comece com estes trêÂªs:
+💡 Comece com estes três:
 
 **dolly in + tracking + orbit**
 
-Isso jêÂ¡ cobre a maioria dos planos cARCKHÉtogrêÂ¡ficos.
+Isso já cobre a maioria dos planos cinematográficos.
 
-### 2. DistêÂ¢ncia e Enquadramento
+### 2. Distância e Enquadramento
 
-Isso define o quêÂ£o prêÂ³ximo o espectador estêÂ¡:
+Isso define o quão próximo o espectador está:
 
-ê¢â¬Â¢ **close-up** ê¢â â emoêÂ§êÂ£o, detalhe  
-ê¢â¬Â¢ **plano mêÂ©dio** ê¢â â foco no personagem  
-ê¢â¬Â¢ **plano aberto** ê¢â â ambiente e escala
+• **close-up** → emoção, detalhe  
+• **plano médio** → foco no personagem  
+• **plano aberto** → ambiente e escala
 
 Pergunte a si mesmo:
 
@@ -488,52 +488,52 @@ O que o espectador deve sentir neste momento?
 
 ### 3. Profundidade e Ambiente
 
-Planos cARCKHÉtogrêÂ¡ficos parecem reais por causa da profundidade:
+Planos cinematográficos parecem reais por causa da profundidade:
 
-ê¢â¬Â¢ primeiro plano ê¢â¬â objetos, cabos, elementos  
-ê¢â¬Â¢ fundo ê¢â¬â neblina, distêÂ¢ncia, luz  
-ê¢â¬Â¢ paralaxe ê¢â¬â camadas se movendo de formas diferentes
+• primeiro plano — objetos, cabos, elementos  
+• fundo — neblina, distância, luz  
+• paralaxe — camadas se movendo de formas diferentes
 
-Movimentos como tracking e orbit realêÂ§am isso naturalmente.
+Movimentos como tracking e orbit realçam isso naturalmente.
 
 ### 4. Estilo de Movimento
 
-Isso define a sensaêÂ§êÂ£o do plano:
+Isso define a sensação do plano:
 
-ê¢â¬Â¢ **steadycam** ê¢â â suave, controlado  
-ê¢â¬Â¢ **handheld** ê¢â â cru, instêÂ¡vel  
-ê¢â¬Â¢ **slow motion** ê¢â â pesado, dramêÂ¡tico
+• **steadycam** → suave, controlado  
+• **handheld** → cru, instável  
+• **slow motion** → pesado, dramático
 
-Mantenha simples ê¢â¬â um estilo êÂ© suficiente.
+Mantenha simples — um estilo é suficiente.
 
 ### Estrutura Simples de Prompt
 
 Use esta estrutura:
 
-**sujeito + ambiente + movimento de cêÂ¢mera + estilo**
+**sujeito + ambiente + movimento de câmera + estilo**
 
 Exemplo:
 
-samurai solitêÂ¡rio caminhando por uma ponte chuvosa, tracking shot lento, steadycam, iluminaêÂ§êÂ£o cARCKHÉtogrêÂ¡fica
+samurai solitário caminhando por uma ponte chuvosa, tracking shot lento, steadycam, iluminação cinematográfica
 
 ### Erro Comum
 
-Muitos movimentos em um êÂºnico prompt:
+Muitos movimentos em um único prompt:
 
-orbit + dolly + pan + zoomê¢â¬Â¦
+orbit + dolly + pan + zoom…
 
-Resultado ê¢â â vêÂ­deo instêÂ¡vel e caêÂ³tico.
+Resultado → vídeo instável e caótico.
 
 Melhor abordagem:
 
 **um plano = uma ideia clara**
 
-### ConclusêÂ£o Final
+### Conclusão Final
 
-VocêÂª nêÂ£o precisa de prompts complexos.
+Você não precisa de prompts complexos.
 
-VocêÂª precisa de direêÂ§êÂ£o clara.
+Você precisa de direção clara.
 
-Se o movimento de cêÂ¢mera for intencional,
+Se o movimento de câmera for intencional,
 
-seu vêÂ­deo jêÂ¡ vai parecer cARCKHÉtogrêÂ¡fico.
+seu vídeo já vai parecer cinematográfico.

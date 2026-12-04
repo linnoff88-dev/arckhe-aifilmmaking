@@ -1,60 +1,60 @@
-# Bloco 2 ê¢â¬â TraduêÂ§êÂµes
+# Bloco 2 — Traduções
 
 ---
 
-## MêÂ³dulo 1 ê¢â¬â Pensamento Visual
+## Módulo 1 — Pensamento Visual
 
-Um prompt profissional nêÂ£o apenas descreve uma cena ê¢â¬â ele controla como o espectador a vivencia ao longo do tempo.
+Um prompt profissional não apenas descreve uma cena — ele controla como o espectador a vivencia ao longo do tempo.
 
-## 1. Formato = Comportamento da CêÂ¢mera
+## 1. Formato = Comportamento da Câmera
 
-Define como a cena êÂ© sentida:
+Define como a cena é sentida:
 
-ê¢âÂ ProporêÂ§êÂ£o de tela, lente, profundidade de campo ê¢â â composiêÂ§êÂ£o e espaêÂ§o
+● Proporção de tela, lente, profundidade de campo → composição e espaço
 
-ê¢âÂ Desfoque de movimento, taxa de quadros ê¢â â realismo
+● Desfoque de movimento, taxa de quadros → realismo
 
-ê¢âÂ Movimento de cêÂ¢mera ê¢â â energia
+● Movimento de câmera → energia
 
-ê°Å¸ââ° Resultado: nêÂ£o êÂ© estêÂ¡tico, mas sim movimento cARCKHÉtogrêÂ¡fico controlado.
+👉 Resultado: não é estático, mas sim movimento cinematográfico controlado.
 
-## 2. Ambiente = HistêÂ³ria Sem Palavras
+## 2. Ambiente = História Sem Palavras
 
-O mundo jêÂ¡ conta uma histêÂ³ria:
+O mundo já conta uma história:
 
-ê¢âÂ Megacidade em ruêÂ­nas ê¢â â civilizaêÂ§êÂ£o perdida
+● Megacidade em ruínas → civilização perdida
 
-ê¢âÂ Arquitetura misturada ê¢â â histêÂ³ria em camadas
+● Arquitetura misturada → história em camadas
 
-ê¢âÂ Poeira, destroêÂ§os ê¢â â movimento constante
+● Poeira, destroços → movimento constante
 
-ê°Å¸ââ° O espectador entende que algo estêÂ¡ errado sem precisar de explicaêÂ§êÂ£o.
+👉 O espectador entende que algo está errado sem precisar de explicação.
 
-## 3. IluminaêÂ§êÂ£o = EmoêÂ§êÂ£o
+## 3. Iluminação = Emoção
 
-ê¢âÂ Luz quente ê¢â â humanidade, beleza
+● Luz quente → humanidade, beleza
 
-ê¢âÂ Sombras frias ê¢â â perigo, vazio
+● Sombras frias → perigo, vazio
 
-ê°Å¸ââ° O contraste cria tensêÂ£o emocional.
+👉 O contraste cria tensão emocional.
 
-## 4. Personagem = ContradiêÂ§êÂ£o
+## 4. Personagem = Contradição
 
-Mulher elegante em um mundo destruêÂ­do.
+Mulher elegante em um mundo destruído.
 
-ê¢âÂ Vestido vermelho ê¢â â foco visual
+● Vestido vermelho → foco visual
 
-ê¢âÂ Saltos altos ê¢â â domêÂ­nio, nêÂ£o sobrevivêÂªncia
+● Saltos altos → domínio, não sobrevivência
 
-ê¢âÂ êâculos escuros ê¢â â mistêÂ©rio
+● Óculos escuros → mistério
 
-ê¢âÂ Arma enorme ê¢â â poder
+● Arma enorme → poder
 
-ê°Å¸ââ° A contradiêÂ§êÂ£o cria intriga e perguntas.
+👉 A contradição cria intriga e perguntas.
 
-## 5. Estrutura da Cena = SequêÂªncia
+## 5. Estrutura da Cena = Sequência
 
-NêÂ£o êÂ© um êÂºnico plano ê¢â¬â êÂ© uma progressêÂ£o:
+Não é um único plano — é uma progressão:
 
 1. Mostrar o mundo
 
@@ -64,200 +64,200 @@ NêÂ£o êÂ© um êÂºnico plano ê¢â¬â êÂ© uma progress
 
 4. Adicionar ruptura
 
-5. Mostrar intenêÂ§êÂ£o
+5. Mostrar intenção
 
-ê°Å¸ââ° O espectador descobre, nêÂ£o apenas recebe a informaêÂ§êÂ£o.
+👉 O espectador descobre, não apenas recebe a informação.
 
-## Por Que Parece CARCKHÉtogrêÂ¡fico
+## Por Que Parece Cinematográfico
 
 Porque usa:
 
-ê¢âÂ Escala vs. intimidade
+● Escala vs. intimidade
 
-ê¢âÂ Caos vs. controle
+● Caos vs. controle
 
-ê¢âÂ Beleza vs. destruiêÂ§êÂ£o
+● Beleza vs. destruição
 
 E controla:
 
-ê¢âÂ O que vocêÂª vêÂª
+● O que você vê
 
-ê¢âÂ Para onde vocêÂª olha
+● Para onde você olha
 
-ê¢âÂ Como as coisas se movem
+● Como as coisas se movem
 
-ê¢âÂ Quando a informaêÂ§êÂ£o êÂ© revelada
+● Quando a informação é revelada
 
 ## Ideia Central
 
-VocêÂª nêÂ£o estêÂ¡ criando uma cena.
+Você não está criando uma cena.
 
-VocêÂª estêÂ¡ criando uma pergunta na mente do espectador.
+Você está criando uma pergunta na mente do espectador.
 
 ## Tarefa
 
-Crie sua prêÂ³pria versêÂ£o:
+Crie sua própria versão:
 
-ê¢âÂ Mantenha a estrutura
+● Mantenha a estrutura
 
-ê¢âÂ Mude a contradiêÂ§êÂ£o
+● Mude a contradição
 
-ê¢âÂ Defina: contraste, tensêÂ£o, pergunta
+● Defina: contraste, tensão, pergunta
 
-ê°Å¸ââ° Objetivo: fazer o espectador sentir algo e se perguntar por quêÂª.
+👉 Objetivo: fazer o espectador sentir algo e se perguntar por quê.
 
 ---
 
-# ê°Å¸Å½Â¬ Aula 4 ê¢â¬â ComposiêÂ§êÂ£o para CARCKHÉ
+# 🎬 Aula 4 — Composição para Cinema
 
-OlêÂ¡, pessoal. Hoje vamos criar um vêÂ­deo cARCKHÉtogrêÂ¡fico no CapCut usando o Seedance 2.0 ê¢â¬â e, ao mesmo tempo, aprender composiêÂ§êÂ£o na prêÂ¡tica.
+Olá, pessoal. Hoje vamos criar um vídeo cinematográfico no CapCut usando o Seedance 2.0 — e, ao mesmo tempo, aprender composição na prática.
 
 A ideia principal:
 
-**O prompt se torna uma sequêÂªncia, nêÂ£o uma êÂºnica ideia.**
+**O prompt se torna uma sequência, não uma única ideia.**
 
-Mesmo que vocêÂª escreva um prompt estruturado, o resultado sempre serêÂ¡ uma cadeia de planos separados.
+Mesmo que você escreva um prompt estruturado, o resultado sempre será uma cadeia de planos separados.
 
 Cada plano tem:
 
-ê¢âÂ sua prêÂ³pria composiêÂ§êÂ£o  
-ê¢âÂ seu prêÂ³prio propêÂ³sito  
-ê¢âÂ sua prêÂ³pria funêÂ§êÂ£o dentro da sequêÂªncia
+● sua própria composição  
+● seu próprio propósito  
+● sua própria função dentro da sequência
 
-Cada composiêÂ§êÂ£o resolve uma tarefa diferente.
+Cada composição resolve uma tarefa diferente.
 
 Ao longo dos planos, usamos:
 
-ê¢âÂ **Diagonal** ê¢â â energia e movimento  
-ê¢âÂ **Linhas de conduêÂ§êÂ£o** ê¢â â guiam o olhar  
-ê¢âÂ **Regra dos terêÂ§os** ê¢â â equilêÂ­brio e direêÂ§êÂ£o  
-ê¢âÂ **EspaêÂ§o negativo** ê¢â â isola momentos-chave  
-ê¢âÂ **Centro / simetria** ê¢â â controle e estabilidade  
-ê¢âÂ **Macro** ê¢â â detalhe e realismo  
-ê¢âÂ **Plano aberto / escala** ê¢â â atmosfera e espaêÂ§o  
-ê¢âÂ **Enquadramento + profundidade** ê¢â â camadas cARCKHÉtogrêÂ¡ficas  
-ê¢âÂ **Contraste** ê¢â â foco e intensidade
+● **Diagonal** → energia e movimento  
+● **Linhas de condução** → guiam o olhar  
+● **Regra dos terços** → equilíbrio e direção  
+● **Espaço negativo** → isola momentos-chave  
+● **Centro / simetria** → controle e estabilidade  
+● **Macro** → detalhe e realismo  
+● **Plano aberto / escala** → atmosfera e espaço  
+● **Enquadramento + profundidade** → camadas cinematográficas  
+● **Contraste** → foco e intensidade
 
-A cena evolui, nêÂ£o se repete.
+A cena evolui, não se repete.
 
-## Por que parece cARCKHÉtogrêÂ¡fico
+## Por que parece cinematográfico
 
 Porque usa:
 
-ê¢âÂ composiêÂ§êÂ£o por plano  
-ê¢âÂ mudanêÂ§as de escala, do detalhe ao plano aberto  
-ê¢âÂ movimento contêÂ­nuo  
-ê¢âÂ hierarquia visual clara  
-ê¢âÂ timing controlado
+● composição por plano  
+● mudanças de escala, do detalhe ao plano aberto  
+● movimento contínuo  
+● hierarquia visual clara  
+● timing controlado
 
 E, o mais importante:
 
-**A composiêÂ§êÂ£o êÂ© usada no momento certo.**
+**A composição é usada no momento certo.**
 
 ## Ideia central
 
-VocêÂª nêÂ£o estêÂ¡ apenas escrevendo um prompt.
+Você não está apenas escrevendo um prompt.
 
-VocêÂª estêÂ¡ desenhando uma sequêÂªncia de composiêÂ§êÂµes ao longo do tempo.
+Você está desenhando uma sequência de composições ao longo do tempo.
 
-Essa êÂ© a diferenêÂ§a entre:
+Essa é a diferença entre:
 
-ê¢âÂ um vêÂ­deo bonito
+● um vídeo bonito
 
 e
 
-ê¢âÂ uma sequêÂªncia cARCKHÉtogrêÂ¡fica
+● uma sequência cinematográfica
 
-## ê°Å¸âÂ Tarefa
+## 📝 Tarefa
 
-Crie sua prêÂ³pria versêÂ£o:
+Crie sua própria versão:
 
-ê¢âÂ Pegue qualquer assunto simples  
-ê¢âÂ Construa de 5 a 7 planos  
-ê¢âÂ Use pelo menos 3 composiêÂ§êÂµes: centro, regra dos terêÂ§os e espaêÂ§o negativo  
-ê¢âÂ Verifique para onde seu olhar vai em cada plano
+● Pegue qualquer assunto simples  
+● Construa de 5 a 7 planos  
+● Use pelo menos 3 composições: centro, regra dos terços e espaço negativo  
+● Verifique para onde seu olhar vai em cada plano
 
 ## Objetivo
 
-ê°Å¸ââ° Controlar nêÂ£o apenas os visuais ê¢â¬â mas tambêÂ©m a atenêÂ§êÂ£o, o ritmo e o timing.
+👉 Controlar não apenas os visuais — mas também a atenção, o ritmo e o timing.
 
 ---
 
-# ê°Å¸Å½Â¬ Aula 5 ê¢â¬â IluminaêÂ§êÂ£o e Atmosfera
+# 🎬 Aula 5 — Iluminação e Atmosfera
 
 **9:04**
 
-Hoje vocêÂª nêÂ£o estêÂ¡ apenas aprendendo sobre luz.  
-VocêÂª estêÂ¡ aprendendo como controlar emoêÂ§êÂ£o.
+Hoje você não está apenas aprendendo sobre luz.  
+Você está aprendendo como controlar emoção.
 
-Porque, no cARCKHÉ, luz nêÂ£o êÂ© visibilidade.  
-Luz êÂ© sentimento.
+Porque, no cinema, luz não é visibilidade.  
+Luz é sentimento.
 
-## Negative Fill ê¢â¬â Controle da EscuridêÂ£o
+## Negative Fill — Controle da Escuridão
 
-Grande cARCKHÉtografia nêÂ£o êÂ© sobre adicionar luzê¢â¬Â¦
+Grande cinematografia não é sobre adicionar luz…
 
-êÂ© sobre removêÂª-la.
+é sobre removê-la.
 
-Quando vocêÂª tira a luz, as sombras ficam mais profundas ê¢â¬â
+Quando você tira a luz, as sombras ficam mais profundas —
 
 e, de repente, o quadro parece misterioso, convidativo, vivo.
 
-## Edge Contrast ê¢â¬â Guiar o Olhar
+## Edge Contrast — Guiar o Olhar
 
-VocêÂª nêÂ£o precisa iluminar tudo.
+Você não precisa iluminar tudo.
 
-Uma fina borda de luz êÂ© suficiente para definir um sujeito.
+Uma fina borda de luz é suficiente para definir um sujeito.
 
-O olho naturalmente segue o contraste ê¢â¬â nêÂ£o o brilho.
+O olho naturalmente segue o contraste — não o brilho.
 
-## Suavidade pela DistêÂ¢ncia
+## Suavidade pela Distância
 
-Luz suave nêÂ£o tem a ver apenas com fontes grandes ê¢â¬â
+Luz suave não tem a ver apenas com fontes grandes —
 
-tem a ver com distêÂ¢ncia.
+tem a ver com distância.
 
-Aproxime uma luz pequenaê¢â¬Â¦
+Aproxime uma luz pequena…
 
-e ela envolve o sujeito como emoêÂ§êÂ£o.
+e ela envolve o sujeito como emoção.
 
-## IluminaêÂ§êÂ£o Motivada
+## Iluminação Motivada
 
 Toda luz precisa vir de algum lugar real.
 
-O sol. Uma lêÂ¢mpada. Uma tela.
+O sol. Uma lâmpada. Uma tela.
 
-Se o espectador acredita na fonte ê¢â¬â
+Se o espectador acredita na fonte —
 
 ele acredita na cena.
 
 ## Regra 80/20
 
-Apenas 20% da sua luz deve estar visêÂ­vel.
+Apenas 20% da sua luz deve estar visível.
 
 Os outros 80% permanecem escondidos.
 
-êâ° isso que cria profundidadeê¢â¬Â¦
+É isso que cria profundidade…
 
-e faz a imagem parecer cARCKHÉtogrêÂ¡fica em vez de plana.
+e faz a imagem parecer cinematográfica em vez de plana.
 
 ## Camadas de Atmosfera
 
 A profundidade vem das camadas.
 
-Primeiro plano. Plano mêÂ©dio. Fundo.
+Primeiro plano. Plano médio. Fundo.
 
-Adicione nêÂ©voa ê¢â¬â
+Adicione névoa —
 
-e a luz se torna visêÂ­vel no espaêÂ§o.
+e a luz se torna visível no espaço.
 
 ## Contraste de Cor
 
-Tons quentes e frios criam tensêÂ£o.
+Tons quentes e frios criam tensão.
 
-EquilêÂ­brio. EmoêÂ§êÂ£o.
+Equilíbrio. Emoção.
 
-Esse contraste êÂ© o que faz o quadro parecer vivo.
+Esse contraste é o que faz o quadro parecer vivo.
 
 ## Apenas Luz de Recorte
 
@@ -265,167 +265,167 @@ Remova completamente a luz frontal.
 
 Deixe apenas a borda iluminada.
 
-Agora seu sujeito se torna misterioso ê¢â¬â
+Agora seu sujeito se torna misterioso —
 
-mas ainda legêÂ­vel.
+mas ainda legível.
 
-## Contraste de ExposiêÂ§êÂ£o
+## Contraste de Exposição
 
 Exponha para o que importa.
 
-Deixe o resto cair na escuridêÂ£oê¢â¬Â¦
+Deixe o resto cair na escuridão…
 
 ou estourar na luz.
 
-êâ° assim que vocêÂª cria foco.
+É assim que você cria foco.
 
-## Luz DinêÂ¢mica
+## Luz Dinâmica
 
 A luz deve se mover.
 
-Fogo, tochas, tremulaêÂ§êÂ£o ê¢â¬â
+Fogo, tochas, tremulação —
 
 eles trazem vida ao quadro.
 
-Luz estêÂ¡tica parece morta.
+Luz estática parece morta.
 
 Luz em movimento parece real.
 
-## ê°Å¸Å½Â¯ Ideia Central
+## 🎯 Ideia Central
 
-Luz êÂ© emoêÂ§êÂ£o.
+Luz é emoção.
 
-Ela direciona a atenêÂ§êÂ£o.
+Ela direciona a atenção.
 
 Molda a profundidade.
 
 Define o clima.
 
-NêÂ£o apenas o que vemos ê¢â¬â
+Não apenas o que vemos —
 
 mas o que sentimos.
 
-## ê°Å¸âÂ Tarefa
+## 📝 Tarefa
 
-Agora êÂ© a sua vez.
+Agora é a sua vez.
 
-Crie um prompt de vêÂ­deo de 5 a 15 segundos.
+Crie um prompt de vídeo de 5 a 15 segundos.
 
-Descreva seu sujeito, ambiente, fontes de luz, cores e movimento de cêÂ¢mera.
+Descreva seu sujeito, ambiente, fontes de luz, cores e movimento de câmera.
 
 Adicione de 3 a 5 palavras-chave fortes de clima.
 
-## Explique sua iluminaêÂ§êÂ£o
+## Explique sua iluminação
 
-Por que a luz estêÂ¡ posicionada dessa forma?
+Por que a luz está posicionada dessa forma?
 
 Como ela molda o sujeito?
 
-Que contraste vocêÂª estêÂ¡ usando?
+Que contraste você está usando?
 
 ## Explique a atmosfera
 
-O que o espectador sente ê¢â¬â e por quêÂª?
+O que o espectador sente — e por quê?
 
-Quais palavras exatas no seu prompt criam essa sensaêÂ§êÂ£o?
+Quais palavras exatas no seu prompt criam essa sensação?
 
-Seu objetivo êÂ© simples:
+Seu objetivo é simples:
 
-Controlar o quadro atravêÂ©s da luzê¢â¬Â¦
+Controlar o quadro através da luz…
 
 e fazer o espectador sentir algo real.
 
 ---
 
-# ê°Å¸Å½Â¬ Aula 6 ê¢â¬â Profundidade e Estrutura Espacial
+# 🎬 Aula 6 — Profundidade e Estrutura Espacial
 
 **5:21**
 
-Nesta aula, vocêÂª aprende como construir profundidade cARCKHÉtogrêÂ¡fica e transformar imagens planas em cenas visuais imersivas.
+Nesta aula, você aprende como construir profundidade cinematográfica e transformar imagens planas em cenas visuais imersivas.
 
-## ê¢ÅÂ¨ Ideia Central
+## ✨ Ideia Central
 
-Profundidade êÂ© a ilusêÂ£o de espaêÂ§o tridimensional.
+Profundidade é a ilusão de espaço tridimensional.
 
-Ela êÂ© criada organizando:
+Ela é criada organizando:
 
-ê¢âÂ ê°Å¸Â§Â± **Primeiro plano** ê¢â¬â onde o espectador estêÂ¡  
-ê¢âÂ ê°Å¸Å½Â¯ **Plano mêÂ©dio** ê¢â¬â onde o sujeito estêÂ¡  
-ê¢âÂ ê°Å¸Åâ **Fundo** ê¢â¬â onde o contexto vive
+● 🧱 **Primeiro plano** — onde o espectador está  
+● 🎯 **Plano médio** — onde o sujeito está  
+● 🌄 **Fundo** — onde o contexto vive
 
-## ê°Å¸Å½Â¥ PrincêÂ­pios-Chave
+## 🎥 Princípios-Chave
 
-### 1. Regra das TrêÂªs Camadas
+### 1. Regra das Três Camadas
 
-Todo quadro deve ter primeiro plano, plano mêÂ©dio e fundo.
+Todo quadro deve ter primeiro plano, plano médio e fundo.
 
-### 2. SeparaêÂ§êÂ£o
+### 2. Separação
 
 As camadas precisam ser visualmente distintas usando foco, luz ou cor.
 
 ### 3. Profundidade de Campo
 
-Controla o que estêÂ¡ nêÂ­tido ê¢â â guia a atenêÂ§êÂ£o.
+Controla o que está nítido → guia a atenção.
 
-### 4. IluminaêÂ§êÂ£o
+### 4. Iluminação
 
-Contraste e contraluz separam o espaêÂ§o.
+Contraste e contraluz separam o espaço.
 
 ### 5. Atmosfera
 
-NêÂ©voa e bruma empurram os elementos para a distêÂ¢ncia.
+Névoa e bruma empurram os elementos para a distância.
 
 ### 6. Escolha da Lente
 
-ê¢ââ¹ **Grande-angular** ê¢â â expande o espaêÂ§o  
-ê¢ââ¹ **Teleobjetiva** ê¢â â comprime o espaêÂ§o
+○ **Grande-angular** → expande o espaço  
+○ **Teleobjetiva** → comprime o espaço
 
 ### 7. Movimento e Paralaxe
 
 O movimento revela profundidade conforme as camadas se deslocam em velocidades diferentes.
 
-## ê°Å¸Å½Â­ Profundidade = EmoêÂ§êÂ£o
+## 🎭 Profundidade = Emoção
 
-Profundidade nêÂ£o êÂ© apenas visual ê¢â¬â êÂ© emocional:
+Profundidade não é apenas visual — é emocional:
 
-ê¢âÂ ê¢ÂÂ¤ê¯Â¸Â DistêÂ¢ncia prêÂ³xima ê¢â â intimidade  
-ê¢âÂ ê°Å¸Â§Å  DistêÂ¢ncia longa ê¢â â isolamento  
-ê¢âÂ ê°Å¸ââ Movimento ê¢â â mudanêÂ§a  
-ê¢âÂ ê¢ÂÂ¸ Imobilidade ê¢â â tensêÂ£o
+● ❤️ Distância próxima → intimidade  
+● 🧊 Distância longa → isolamento  
+● 🔄 Movimento → mudança  
+● ⏸ Imobilidade → tensão
 
-Personagens posicionados em camadas diferentes mostram relaêÂ§êÂµes sem diêÂ¡logo.
+Personagens posicionados em camadas diferentes mostram relações sem diálogo.
 
-## ê°Å¸Â§Â  Abordagem Profissional
+## 🧠 Abordagem Profissional
 
-Um plano cARCKHÉtogrêÂ¡fico combina:
+Um plano cinematográfico combina:
 
-ê¢âÂ composiêÂ§êÂ£o  
-ê¢âÂ cêÂ¢mera e lente  
-ê¢âÂ iluminaêÂ§êÂ£o  
-ê¢âÂ movimento  
-ê¢âÂ posicionamento dos personagens
+● composição  
+● câmera e lente  
+● iluminação  
+● movimento  
+● posicionamento dos personagens
 
-Todos os elementos trabalham juntos como um êÂºnico sistema.
+Todos os elementos trabalham juntos como um único sistema.
 
-## ê°Å¸Å¡â¬ Resultado
+## 🚀 Resultado
 
-VocêÂª deixa de apenas criar imagens e passa a dirigir cenas:
+Você deixa de apenas criar imagens e passa a dirigir cenas:
 
-ê¢âÂ moldando o espaêÂ§o  
-ê¢âÂ controlando a atenêÂ§êÂ£o  
-ê¢âÂ contando histêÂ³rias atravêÂ©s da profundidade
+● moldando o espaço  
+● controlando a atenção  
+● contando histórias através da profundidade
 
-## ê°Å¸âÂ Tarefa
+## 📝 Tarefa
 
-Crie 3 cenas cARCKHÉtogrêÂ¡ficas, com um plano cada:
+Crie 3 cenas cinematográficas, com um plano cada:
 
-ê¢âÂ inclua primeiro plano, plano mêÂ©dio e fundo  
-ê¢âÂ use iluminaêÂ§êÂ£o e movimento de cêÂ¢mera  
-ê¢âÂ adicione 2 personagens em camadas diferentes  
-ê¢âÂ mostre emoêÂ§êÂ£o apenas pela posiêÂ§êÂ£o e pelo olhar
+● inclua primeiro plano, plano médio e fundo  
+● use iluminação e movimento de câmera  
+● adicione 2 personagens em camadas diferentes  
+● mostre emoção apenas pela posição e pelo olhar
 
-ê°Å¸Å¡Â« Sem diêÂ¡logo
+🚫 Sem diálogo
 
-ê°Å¸Å¡Â« Sem aêÂ§êÂ£o
+🚫 Sem ação
 
-ê°Å¸Å½Â¯ Foque na atmosfera e na narrativa visual.
+🎯 Foque na atmosfera e na narrativa visual.
