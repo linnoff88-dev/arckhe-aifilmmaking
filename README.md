@@ -24,4 +24,4 @@ Cobre: linguagem e lógica de câmera, roteiro→storyboard→frames, direção 
 HTML estático (Tailwind via CDN), dark/light mode, diagramas SVG inline e exemplos cinematográficos ilustrativos. Sem build — abra `index.html`.
 
 ---
-🎬 [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aifilmmaking)
+🎬 [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-aifilmmaking/)
