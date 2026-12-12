@@ -9,12 +9,12 @@
 ## Identidade
 - **Curso:** AI FILMMAKING — Do Conceito ao Filme Final
 - **Emoji:** 🎬
-- **Repo / Pages:** `https://linnoff88-dev.github.io/arckhe-aifilmmaking/
+- **Repo / Pages:** `https://linnoff88-dev.github.io/arckhe-aifilmmaking/`
 - **Estrutura:** 7 trilhas (= blocos), 31 módulos no roadmap (= lições). Conteúdo real escrito p/ ~22; restantes entram como cards "EM CONSTRUÇÃO".
 
 ## Mapa de cores das 7 trilhas
 
-| T | Nome trilha | Cor ARCKHÉ | text / bg / border | Light-mode acento | SVG primário / forte / fill |
+| T | Nome trilha | Cor ARCKHÉ AI | text / bg / border | Light-mode acento | SVG primário / forte / fill |
 |---|-------------|-----------|--------------------|-------------------|------------------------------|
 | 1 | Fundamentos do Cinema | amber | `text-amber-400` `bg-amber-500/20` `border-amber-500/30` `from-amber-900/30` | `#92400e` rgb `217,119,6` | `#fbbf24` / `#f59e0b` / `#1f1604` |
 | 2 | Pré-Produção e Roteiro | orange | `text-orange-400` `bg-orange-500/20` `border-orange-500/30` `from-orange-900/30` | `#c2410c` rgb `234,88,12` | `#fb923c` / `#f97316` / `#241405` |
@@ -24,7 +24,7 @@
 | 6 | Som, Edição e Pós-Produção | emerald | `text-emerald-400` `bg-emerald-500/20` `border-emerald-500/30` `from-emerald-900/30` | `#059669` rgb `5,150,105` | `#34d399` / `#10b981` / `#0e2018` |
 | 7 | Produção e Carreira | purple | `text-purple-400` `bg-purple-500/20` `border-purple-500/30` `from-purple-900/30` | `#7c3aed` rgb `124,58,237` | `#c084fc` / `#a855f7` / `#1a1230` |
 
-Cor secundária dos SVGs = ciano `#697B93` (sempre). Botões "Ver Completo"/CTA usam `bg-<cor>-600 hover:bg-<cor>-500`.
+Cor secundária dos SVGs = ciano `#38bdf8` (sempre). Botões "Ver Completo"/CTA usam `bg-<cor>-600 hover:bg-<cor>-500`.
 
 ## NAV global (IDÊNTICO em todas as páginas, só muda o caminho e a trilha ativa)
 
@@ -41,7 +41,7 @@ A trilha ATIVA: `text-<cor>-400 bg-<cor>-500/10`. Inativas: `text-neutral-400 ho
 
 ## Conteúdo por módulo (FONTE = arquivos em `doc/`)
 
-Cada módulo real: **6–8 tópicos**, **500–800 linhas**, **≥1 SVG inline** (cor da trilha + ciano), VARIEDADE de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip box, code/mono box quando útil — ex.: YAML, prompts), e termina com **Resumo do Módulo** + nav p/ próximo. Reaproveite os **prompts e exemplos reais** do material (não invente exemplos genéricos). Toda página de módulo inclui um box "ê°Å¸âÂ Tarefa" com o exercício do material-fonte. Tom: direto, prático, confiante (PT-BR).
+Cada módulo real: **6–8 tópicos**, **500–800 linhas**, **≥1 SVG inline** (cor da trilha + ciano), VARIEDADE de componentes (≥2 grids ✓/✗, ≥1 timeline, ≥2 tip box, code/mono box quando útil — ex.: YAML, prompts), e termina com **Resumo do Módulo** + nav p/ próximo. Reaproveite os **prompts e exemplos reais** do material (não invente exemplos genéricos). Toda página de módulo inclui um box "📝 Tarefa" com o exercício do material-fonte. Tom: direto, prático, confiante (PT-BR).
 
 ### Trilha 1 — Fundamentos do Cinema (amber) · fonte `doc/bloco1.md` (+ `bloco3.md` §1-4)
 - **1-1 A Estrutura do Diretor** — IA executa direção, não cria intenção; o conceito de Âncora (filme=personagem, anúncio=produto, clipe=ritmo); hierarquia e lógica de câmera; as 4 perguntas (por que ângulo/movimento/duração/luz); o conjunto de ferramentas. *(REFERÊNCIA-OURO — já construído)*
